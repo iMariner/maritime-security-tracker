@@ -1,6 +1,47 @@
 [
   {
     "region": "Strait of Hormuz",
+    "date_utc": "2026-11-28T06:11:28Z",
+    "summary": "The Times of India headline says the US Navy struck a Chinese-owned vessel in the Strait of Hormuz. No vessel name, date, weapon, damage or casualty details are given.",
+    "official_source_cited": null,
+    "conflicting": false,
+    "confidence": 0.4,
+    "vessel_name": null,
+    "imo": null,
+    "flag": null,
+    "vessel_type": null,
+    "vessel_category": "merchant",
+    "lat": 26.55,
+    "lon": 56.35,
+    "location_text": "Strait of Hormuz",
+    "attack_type": "other",
+    "damage": null,
+    "casualties": null,
+    "attribution_claimed": "US Navy",
+    "independent_evidence": false,
+    "date_approx": true,
+    "id": "INC-20261128-008",
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNS2F4UzU5TjZnMEt3U1FMTDV6RXlfUGJmWndFeHdOel9VU2N1VjZhTmMzNy1BVGhiQWRiNW1xa3V4X2M2X3FSY3dSVlFqaDl6aDRuQTB4TTFOQzROMEpwUklGZmxkaVJjM0l5d0trVDRibXA3TDJrZUZiR09QYngxWW9GV1dobGJvUXB1NE1LaHlTYW56Mmo0bHZybTAzLU5ERlpPa1AxdTZIMWJsZXlSaVJWRXJJLUJjNXh3eVZjX050R3JCbDhuZ1lUemgzdmtrV0UzQkRUdGxaVkZ4cUYtQ1RTYTgzenB2UkFLbDdtYVQzRlpTRFp1Ymc2Ql96X0hw0gGGAkFVX3lxTFBwY1hCQnhvS012OXBGdDFCY3UwT2xuRGVMbzk0R0taMlhRaHJrMDRkZXZBSG43NWQyeWJybW4zUERyaXVHWXdULWxnRl9GUnlqbVpwa1dtb290RVZTN0Zab21fQ2NON1BUVEN6aGxSYXRFVDFBUktDRFVqYTNYTXVQbTl2OThfeFZkSFp1TnZhRDVtXzlIekk0dHMzU1c3amp0a0dUeDFWMV9NbVktTnY3Y1FQc3BZenM0QVFsQ0xRRzBtUUtyMllyM3BTa0NaRlNXRFN2QUJUbUlTRG1pSjlxc3k3Rnd4Ums5MF9jS2g2NWR5UlFyZ0FUWW45dkdYNnVlU25DWHc?oc=5",
+        "source": "The Times of India",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T06:11:28Z",
+        "title": "Xi To Enter Iran War? US Navy Strikes Chinese-Owned Vessel In Hormuz; 'Trump Crosses Red Line' - The Times of India"
+      }
+    ],
+    "first_seen": "2026-11-28T21:52:13Z",
+    "last_updated": "2026-11-28T21:52:13Z",
+    "verification_issue": 502,
+    "verdict": null,
+    "published_in": [],
+    "status": "claimed",
+    "position_approx": true
+  },
+  {
+    "region": "Strait of Hormuz",
     "date_utc": "2026-11-28T03:06:49Z",
     "summary": "The US military rejected Iranian claims of tanker seizures, an attack on a carrier and Hormuz tolls. The item does not name any vessel or give dates, and it disputes the Iranian account.",
     "official_source_cited": "US military",
@@ -48,10 +89,19 @@
         "kind": "media",
         "published_at": "2026-11-28T07:48:54Z",
         "title": "US blasts Tehran over ‘fabricated’ tanker, carrier, $2.5m Hormuz toll claims - The Sun Nigeria"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSE9JbnVwUE82cXpGLV9WZnZNR21NUlY2eTVQcVBMdFNZX2RTaGlYTW9IMmhLdXNUYzJocXdCcXZOdDBqWG8ySTA2Y1NucGhOUERiLUFCQmpnUWRyek8wQnVRZklITU5MU3R1d0d0akEtOGNwR0N0T3VUc0RIZnhlTW5zS2owdVBBSFpaWEZkdDFPTGl3ZVBGYl9fZnBGMmJELTJmYkxZWmVTcnktLWZIVkd3UFdZaWZIbVEtV3o1TVRiQkJGNFRJM3B3RFgtb01WalNwY25IaDRRVDjSAeABQVVfeXFMUDg2QmgzLWFibWhDX0hZbXpYa19BckMtNmIyZEZyNHNzdHFzR3l4RWFvZlZ1SDYxX3JlN3JvUVpjU1duQkFubXhJdjlsOUdFMHRqVjVGamZFWkxfaUJCeTZFbi1uUDY4R0pMVzFkSy01YzdfbEhXZk1Kbjd6a3dadkREOUxMTXplRGJyQTg1UVFhOWNaQ0lGb2czaTJORlBaQUJwU3NtelRVdldhcjYyZmc1Q1ZuTHFmVmVHMGh1QjBuYy1jbXVnRE5meThqdzNlZFZJbEpLd2drdDNVZ2tmMGQ?oc=5",
+        "source": "Middle East Monitor",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T09:47:00Z",
+        "title": "US Central Command denies Iranian commander’s claims about seized tankers, carrier strike, Hormuz toll - Middle East Monitor"
       }
     ],
     "first_seen": "2026-11-28T04:55:48Z",
-    "last_updated": "2026-11-28T14:29:21Z",
+    "last_updated": "2026-11-28T21:52:13Z",
     "verification_issue": 495,
     "verdict": null,
     "published_in": [],
@@ -143,7 +193,7 @@
   {
     "region": "Red Sea",
     "date_utc": "2026-11-28",
-    "summary": "UKMTO reported that a cargo ship was hijacked in the Gulf of Aden off Yemen. No vessel name, flag, crew details or attacker were given.",
+    "summary": "Reuters reports that armed individuals who boarded and took over a cargo ship off Yemen have vacated the vessel and the crew are safe, citing a UK maritime monitoring agency. No vessel name or attacker is given.",
     "official_source_cited": "UKMTO",
     "conflicting": false,
     "confidence": 0.85,
@@ -157,7 +207,7 @@
     "location_text": "Gulf of Aden off Yemen",
     "attack_type": "boarding/seizure",
     "damage": null,
-    "casualties": null,
+    "casualties": "all crew safe",
     "attribution_claimed": "Somali pirates",
     "independent_evidence": true,
     "id": "INC-20261128-004",
@@ -314,10 +364,100 @@
         "kind": "media",
         "published_at": "2026-11-28T08:06:29Z",
         "title": "Somali pirates hijack UAE ship from Yemen: security officials - Arab News"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVlRvU0h5N0FwNUs3aE1HN19GdTY2YXdOQm9qV2VnZFdKRjZMdERvMVhERjQ5OGJmRk1FZnpwd0JCNDU4Z1dmU1lPWmZjcU1RRnA0b2lpc3poblZlcmpiaHZQODNSN2s1RmxVTUN4QlVOWTNwWmNEYmppd21sN3RSQnNjVTc1NzNDcjRuZlpyY2FYUWxjb19LdFNMclh0OFRQVnkzYmdGWEtId3JXVFpvRTdLTEJmNC15R2FZMFI2YVNpUnVzclU1eXNpekdCeFXSAdQBQVVfeXFMT1p5WDd0U2xGUTZkeEU5NDlhWnYzYmg4cWxBbmoxNWhfMmlzNE5DUDNBWENjYkdiNWktOHpWaks1YW1LSWliRjVrOU1TaDJKdnVwTHhCVk1iQmNnckRPZGNiWEQtTl9ZemFwNTl2LXNPMDlBYVItWWVTdGI4REtMb3FTTkM3LTd0Mkgzd3llOG9ickZqYk5vRDdKeEpoWEh4SjdhQlJXdHExc3B1RG55eGFqSEtpa1h1UlUzaEhHYlJYeTNYR2VRYnhpTUV3dWJEcGF4U1U?oc=5",
+        "source": "Times Now",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T20:46:42Z",
+        "title": "Armed Pirates Hijack UAE-Owned Cargo Ship in Gulf of Aden, Six Gunmen Seize Vessel - Times Now"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOHBPcVM1bl82S0M3MUl1VVJ6VU14NHNpdVRfLURfTkhEVFViZmpidzI2bk50dVV6dkdqeDNKOVZrdjMtWDVTMXJjN092N05Cc3JRa0RBa2NoOW02UkxNQVB6N2V4anpZUW1lb1MyN09sNFJUSkdhN0c3bm1lMzlnVWtKazc4bXM2OXJUZUhndTlZd2RZS0VEY3JhZXd3RHBfbEdfYWszZnBJQnFSZHRnc1JLWTJJSk9K0gG-AUFVX3lxTE92MlJmbndPZmhRV29ER2Y5OWJsZlBnaEE0ZTRKUHI4cFlkcHBTSVYxVmp6VzZEa0JhN09OZ3VkX3l3UEFHUG1QOHNNaF92RkZoMl9JMkh1NG0yTVBOSS1Ga1drUG1Mb3ZsbkZHWFRiYVQxYThHckdPeFF4cTNZZS0tb0xsMEVmM09ZTUZfYUN4TmtxVDJMazdLWHd6S195OWNsN0lIdk56S1RGV1dGS2o3bEgzaVMyZEJpNy04RHc?oc=5",
+        "source": "WION",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T19:38:00Z",
+        "title": "Armed men abandon hijacked cargo ship off Yemen coast, all crew safe: UKMTO - WION"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNalpPVlR1bU5xWnlLcl9wU3pwQTJ3bC1zc2d5WV95Z3JpNHFPQWdHc1lOdUNZeG8ya2FDcUYxSFJkazc0VGNnOUVsU2pfMEtoLWpFQXVMWWd2Y25JNmV4Ty1wZHRDbDRxekVwbXA1ZkxRcDR0OG8tc0lPZEdxZjFXSUFLSmhsdXZHcXFMVHV6Zl9EZVdfQWtELVA3TWU?oc=5",
+        "source": "The Eastleigh Voice",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T19:35:32Z",
+        "title": "Armed men abandon cargo ship after hijacking off Yemen - The Eastleigh Voice"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV1ZWdFhla1l0QmVzOV9YRzVjTy1ITWRianpjY05OcGxsdTJWYlJoaXBIWndNN1V4ZVN4SHpITjByZlcyQ3JpekI3VDZCMUNLc1UzVXNJLVdzZi1xbUNMVmhJTFZPT0lMMWRmTWxYUmlnSzJHb2F2bXVXUTJGQ3ZpczVMZnVtMEFoZlE3RFlOQjFBTzlWSkM3a1MwN3Ytdw?oc=5",
+        "source": "Sada Elbalad English",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T19:32:10Z",
+        "title": "Somali Pirates Briefly Seized UAE-Owned Cargo Ship off Yemen Coast, UKMTO Reports - Sada Elbalad English"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZXpFWGpsaVQzYWg0dnRndzBPV0tGRjNfRHZ4aFB4Y1J4TDR5ZlhHRlM0OTNJQ2F1aXJrSDFYcVRYZ3Nvb2JwZk9Ba0tmOFJSdGJhdEdhcFh0cFY0eXBiQXJhWEoxelQteUZNbXJXM0x0Y1FGVUx5VnEtNVJqcWVSYTlkREhlTTFvSVMzRUtreExrRnJBUUNGdg?oc=5",
+        "source": "India's News.Net",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T18:42:00Z",
+        "title": "Cargo ship hijacked in Gulf of Aden off Yemen: UKMTO - India's News.Net"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX2JtazJrRlRWRmNfQ2lrVmhpMDFFM3h4eTExZUxJd0hMemlFazdsSmN2Ty1sWTJmMGdXbE41TW5Bbk40REg3MWFGNkU1ZWRIeTVFV1JDQkhzTWdla3YxdUt0d3NwSklWbnB2RWVvTnNZUGVEdjhzQktQUmtsaXhuejhISEo3Y2pFOHJhYU9QZm5McjNZZGfSAZYBQVVfeXFMTV9ibWsya0ZUVkZjX0Npa1ZoaTAxRTN4eHkxMWVMSXdITHppRWs3bEpjdk8tbFkyZjBnV2xONU1uQW5ONERINzFhRjZFNWVkSHk1RVdSQ0JIc01nZWt2MXVLdHdzcEpJVm5wdkVlb05zWVBlRHY4c0JLUFJrbGl4bno4SEhKN2NqRThyYWFPUGZuTHIzWWRn?oc=5",
+        "source": "Social News XYZ",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T17:47:13Z",
+        "title": "Hijackers leave cargo ship off Yemen, crew safe: UKMTO - Social News XYZ"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSlJIdnloMG1JeUlsU3JTZFprUUFSR0FJbEpQRkMyQ0VRMWljSUF5TGNNR1lFR0NvREx5RTFFZ3VxSDJUQTF1ckVQdU5DTzhHa3JMVHZhalBnY0pweTJBQlVJaE1ycmN5aThKbV85Ry1FRFFtTWk5cy1QNGxRMnh4aW5ZZWx4WFZpRHBzQ2R2U0ptRWxwY2hWcDZrZVlYelJw0gGzAUFVX3lxTE9wY0o4N3Y0dzZGTHFnYTdVc1RBaWNpcFo4Z0MxRmplWGZCX3lsV18zSkRKbTV4WW9RQnFLZE5WUVZpWjNTd0F3em82X1JDX0dIMGk1ZGtKNTYxQ3VnWWJEZHMtS1lKcjlJTnZwR1g3SVJvRVV0d1UxZmdKTngwUnZvWUl4cWpvSHVTY2RNMGVYOUdQeGFIc0R5R3AxNVdIb1FVczZIbkpqSFBYZ0dybFU4WWdn?oc=5",
+        "source": "Gulf News",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T15:33:04Z",
+        "title": "Armed men leave hijacked cargo ship off Yemen, crew safe - Gulf News"
+      },
+      {
+        "url": "https://gcaptain.com/armed-individuals-exit-ship-off-yemen-with-crew-safe/",
+        "source": "gCaptain",
+        "source_type": "news",
+        "side": "neutral",
+        "kind": "media",
+        "published_at": "2026-11-28T15:12:48Z",
+        "title": "Armed Individuals Exit Ship Off Yemen With Crew Safe"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOajl6a05yX1pleWpYc3o5aFlvZ0NMZHIwVV81RUo1MUNWcWR6MUxNN05XQTQ0S3dWSlZfajV4WGFpdzN2UUNjblBSYVB6Mm5uX3hFLTdzSEtZX21UVmxTQThjaThvUjRybHhyRDZGUEtyc2FpcmJNX210T1ZHUVlENlR3?oc=5",
+        "source": "Al-Bawaba",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T13:51:01Z",
+        "title": "Gunmen hijack cargo ship off Yemen's Shabwa coast - Al-Bawaba"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTFhCa1MtcmtyeFdxOWFkSWRKTkg1bEJGSklOdGlLSmNSdWJzaHNCdDRvcHJOcVpwaEZDUWpqTFFLTmhTMjRwWGdoR3MzVUxKd1E3dXZBRzlHcHM1NDdlTHBmS1pWZkFFc0t5RVQ1Z2w5UXhSMzF5c25oV1ljVXk5OWxWckIwU2lqc3dmTVZiVUZDcmlzX3MtNV9yMVFFT0E1ZVREUU1XaXhyV2VhMmxFaDNmNXdoLXJvYXRDb2F0R2E3NnBNaTZyYkZQN3lTYzDSAdYBQVVfeXFMTkdRV3VEQmhDUkVSWGFTc0hnUDJjWURCOU5MOWk1eF9nR2pRalQtbmVjZlhtSEptSXM0ekoyWFh1MElSNGRsSzFBdDdlTndJek1iOXMxSGszUG9XY2JfQTA5dnlMNUpuTjdScEViT3ExOUo0Q0hzVnhrS0plc3E0dk1jcEQ5TDludHNWR2E2RXJFOFFBZ3U4QVE0SDNINDcxM2JMbUxyV3lLbDJPVzN0MWk4WFVIRnJVWWh5MzhmRk9RX2c0azZmM09ka0dTc3BvX09Db2tKUQ?oc=5",
+        "source": "Lokmat Times",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T12:28:10Z",
+        "title": "Cargo ship hijacked by armed individuals in Gulf of Aden off Yemen coast, says UKMTO - Lokmat Times"
       }
     ],
     "first_seen": "2026-11-28T14:29:03Z",
-    "last_updated": "2026-11-28T14:29:21Z",
+    "last_updated": "2026-11-28T21:52:13Z",
     "verification_issue": 499,
     "verdict": null,
     "published_in": [],
@@ -439,6 +579,183 @@
     "published_in": [],
     "status": "merged",
     "merged_into": "INC-20261126-002",
+    "position_approx": true
+  },
+  {
+    "region": "Red Sea",
+    "date_utc": "2026-11-28",
+    "summary": "Somali pirates launched an attack from Yemeni territory to seize the UAE-owned vessel MV Marsa Virgo, according to an ftlsomalia headline. No further details on crew, damage or the vessel's flag are given.",
+    "official_source_cited": "security officials",
+    "conflicting": false,
+    "confidence": 0.75,
+    "vessel_name": "MARSA VIRGO",
+    "imo": null,
+    "flag": "UAE",
+    "vessel_type": "general cargo",
+    "vessel_category": "merchant",
+    "lat": 12.7,
+    "lon": 45.2,
+    "location_text": "Gulf of Aden off Yemen",
+    "attack_type": "boarding/seizure",
+    "damage": null,
+    "casualties": null,
+    "attribution_claimed": "Somali pirates",
+    "independent_evidence": true,
+    "id": "INC-20261128-007",
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeXdWMTNiTl9QQzFVenRCbzNEeVZ4YVNkZU1zSEhJSEVKX0g0TnptZjlaTHE0a0dRWVBzSnAydndnOFc0My1PTFdoR1RKVjBJTXdCbEcxTWNhRTVOY20waFljWWpuX29QcHZXYjY3a0ctMXhiaDExeTRoSmN0XzVkTnhMMXU4azg2NGR4a2UyRHo4OHo3R3M1c2FaZW5NSVozVjViZFAwREdHWWI0bDN2SG9FV01ib1ljeklmb1RVeTM3MFNjeklIbnhyZUVTQQ?oc=5",
+        "source": "www.ftlsomalia.com",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T20:17:15Z",
+        "title": "Somali Pirates Launch Unprecedented Attack From Yemeni Territory to Seize UAE-Owned Vessel MV Marsa Virgo - www.ftlsomalia.com"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOGxvcERoRFJEVHdQTXdhanRaM2sxcGRaZGtkV0laSzRYQnNIRUJDdlUwS3VxNzF5N0VQbngweldjc0d6alRqejFMdl9qTlUzZGRFOXVqZFdsNEdCcUhrY2RIQXhEYU02c1MtM2RKOFQ2VXhLNlc0a3ZaZjlNTVRsQ1FLQms5bmc3bGUxcVFlc3gwY3BaX1JGUU53c9IBoAFBVV95cUxOcWR3N2pGdHdYTHd2a2lPYXZGZmozOG9NZ2IwWE1Ca0NoSWkxVXd1T0NRVjBzR2RlUkI3OENSS1hNeEU2N2thdDcyaW82NTc2VFk5WS1nTWNrZ1duR1BkTEY0bC1BYmY3dUd3cERKdENjbkUxdEZLbFFmM0RXejFjTFVPcG1Kb2ptSm5UXzNsRHR0MWRuczBreF9ZQzlKcGhj?oc=5",
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T17:51:58Z",
+        "title": "Armed men hijack UAE-owned cargo ship off Somali coast heightening diplomatic tensions - ABC News - Breaking News, Latest News and Videos"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS0x5Y3Rlclg3MDBvSmp1bjhGMEZkbXBFLWRZRVd4YkYzUFNqaERYWFk0cHZ5QmpuT3BzR1ZwREQ1emR6dHNsc0V3OWhGT0JOSmJCOWo1ekdLWE5jTm1rUUlMeEgxZHdGaklXRlcxejJ4eUZCaFlORkJLZUtWZlRma1l3cXk4WUl2UFVUMEE1TXUxVnFVNXZEUVR3ckg3WlRialZDdUFaSWlWNHRhU2FGRXBkZmltVDF5TEpiSnB4OENXOUZkV3VxTkdscVo2d9IBzgFBVV95cUxOS0x5Y3Rlclg3MDBvSmp1bjhGMEZkbXBFLWRZRVd4YkYzUFNqaERYWFk0cHZ5QmpuT3BzR1ZwREQ1emR6dHNsc0V3OWhGT0JOSmJCOWo1ekdLWE5jTm1rUUlMeEgxZHdGaklXRlcxejJ4eUZCaFlORkJLZUtWZlRma1l3cXk4WUl2UFVUMEE1TXUxVnFVNXZEUVR3ckg3WlRialZDdUFaSWlWNHRhU2FGRXBkZmltVDF5TEpiSnB4OENXOUZkV3VxTkdscVo2dw?oc=5",
+        "source": "The Hindu",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T17:09:37Z",
+        "title": "Somali pirates hijack UAE ship from Yemen, say security officials - The Hindu"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUkY3SDRHTG9PVExpRmNIOGZnYTl2elZvalNxWFFmRmMzVnFoTkUzbjBmZ2pkN0V1S3BXaDFtVVd0YW9PaFhKa2kxd3hNV3ZZQzdWNG5WZi1qT3diV1g1TlV3Ymw2NDl1bUZ5czZnTkV1NERScWxqOUV4Tm96YVJ4V1FuX0RweUw5SjNNaDdMcUF4LXdOYi13MkRaWXJQSVE2XzNpcks4T1RneTFUY2p3NG14em9VenNzVGlFek0tcERpUlNtNDlEVWpUMnN6Z9IB0wFBVV95cUxPbWZnMGw3bkl2eTM1VjBScnNTSFYyXzdmT1JKWE5kUE5hODM3MkhfZEx3eXVueTUzVWppaFBkNWJ1LXRxS3lVRXVxbXdUdDBBSnZvWi0tR0paZWczNWNXWm01b3ZzVkpRdFduR0R6ZVdLRHE5Q2JlRmJsM0d2NUN3c09QQ01wV2NISkpQS1d5eEtZSFlRNUlrZHpFeTNicUhoQzhWNVBRT3RXR2FzX0ZCRWR2dnh6ZVB6SHowMGlEOWNTN0JLN3lfMzlPMW1TWEVBMXlN?oc=5",
+        "source": "Vartha Bharati",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T17:01:04Z",
+        "title": "Armed men hijack UAE-owned cargo ship off Somali coast heightening diplomatic tensions - Vartha Bharati"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdG1RN3JOcmhXb0Rnd1ppU2hCalNNVTNGMnBEaHM1czMzZUNkNUktby0tbHhDTjBrbW1Pb1BEYWl1NkxHR2VoYV8zZ3VhYXRPZmNuVlJycWZURFQzVk5MTTlfNUp1dkxmNVIyOG5SdVprS2U3bXYwWWZ4Nk1OeG5MNFRGVjFPNi02TERuZVBud0NMd1MtTWJCNkVrSHlIbGpBdE1teFNiR0ZrTTZaUXg1a3hkdWdpOWNuTlMxcHpUQW02Q1QzNW9yWV9B0gHKAUFVX3lxTE10bVE3ck5yaFdvRGd3WmlTaEJqU01VM0YycERoczVzMzNlQ2Q1SS1vLS1seENOMGttbU9vUERhaXU2TEdHZWhhXzNndWFhdE9mY25WUnJxZlREVDNWTkxNOV81SnV2TGY1UjI4blJ1WmtLZTdtdjBZZng2TU54bkw0VEZWMU82LTZMRG5lUG53Q0x3Uy1NYkI2RWtIeUhsakF0TW14U2JHRmtNNlpReDVreGR1Z2k5Y25OUzFwelRBbTZDVDM1b3JZX0E?oc=5",
+        "source": "TAG24 NEWS USA INC",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T14:49:20Z",
+        "title": "Somali pirates hijack UAE ship off Yemen's coast as Middle East tensions skyrocket - TAG24 NEWS USA INC"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9jaHB3SlIyT3BOcGJVYmtIX3piZEk3Y293eFg5eHlVcF90cHpQWGdlV2E3WEpRRlUycnlyV3haZURyc1Y2NGhmOFVR?oc=5",
+        "source": "Daily Observer",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T14:42:00Z",
+        "title": "Somali pirates hijack UAE ship off Yemen - Daily Observer"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMHBpdnozZ29DLV9PVjVxYUlDdjg1SHZEaHVJb3VES1JmT1A3YW1xTElfNENnT0JtcUIxelNadkNPcTBhYUNwdUFnbzlFaFVrX2hIbmFpQVlGOTZKd0FrRVhXeDg5Yi1rQTJLY2YwTXQ2ZmJjYXJoQk1KSEJmRzF3Mzl4UXVESUc3TlBwM2VST09MMGpXWVZKUHptNkJtWjBwdGFmYmQ4ZmZxYUJhTmpZ?oc=5",
+        "source": "Arab News",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T08:06:29Z",
+        "title": "Somali pirates hijack UAE ship off Yemen coast: security officials - Arab News"
+      }
+    ],
+    "first_seen": "2026-11-28T21:51:57Z",
+    "last_updated": "2026-11-28T21:52:13Z",
+    "verification_issue": 501,
+    "verdict": null,
+    "published_in": [],
+    "status": "reported",
+    "status_changed_at": "2026-11-28T21:52:13Z",
+    "position_approx": true
+  },
+  {
+    "region": "Black Sea",
+    "date_utc": "2026-11-27T19:27:57Z",
+    "summary": "The Indian Embassy said all nine Indian seafarers are safe after a drone-hit tanker reached a Romanian port. No vessel name, date or attacker is given.",
+    "official_source_cited": "Indian Embassy",
+    "conflicting": false,
+    "confidence": 0.6,
+    "vessel_name": null,
+    "imo": null,
+    "flag": null,
+    "vessel_type": "tanker",
+    "vessel_category": "merchant",
+    "lat": 43.4,
+    "lon": 34.5,
+    "location_text": "Romanian port, Black Sea",
+    "attack_type": "drone (UAV)",
+    "damage": null,
+    "casualties": "all 9 Indian seafarers safe",
+    "attribution_claimed": null,
+    "independent_evidence": true,
+    "date_approx": true,
+    "id": "INC-20261127-007",
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeWlfcFJLc3dWRjYzZ2JXZnF1SWIzNWZIa1U3Y0xqM3JNa29qdV9oVGY0VmxUcjd2dm1BM25MYWpwTlVSdmpMcXd2aG44OHhabkQwaWQyNnZkV2pMR3hMM09oZ3g0dEZYd1M5XzkxTGQzbHVEZTZidDNaVkt6S25rRzNMclVmZ3hYM09fV3NSVmFfakEwNVZzaXVGMFNpM3Z4NDRnWW1n?oc=5",
+        "source": "DD News",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-27T19:27:57Z",
+        "title": "All 9 Indian seafarers safe as drone-hit tanker reaches Romanian port: Embassy - DD News"
+      }
+    ],
+    "first_seen": "2026-11-28T21:52:13Z",
+    "last_updated": "2026-11-28T21:52:13Z",
+    "verification_issue": 503,
+    "verdict": null,
+    "published_in": [],
+    "status": "reported",
+    "position_approx": true
+  },
+  {
+    "region": "Strait of Hormuz",
+    "date_utc": "2026-11-27T19:23:00Z",
+    "summary": "dikGAZETE reports that the US carried out an air strike on a cargo ship attempting to break a blockade. No vessel name, date, damage or casualty details are given.",
+    "official_source_cited": null,
+    "conflicting": false,
+    "confidence": 0.4,
+    "vessel_name": null,
+    "imo": null,
+    "flag": null,
+    "vessel_type": "general cargo",
+    "vessel_category": "merchant",
+    "lat": 26.55,
+    "lon": 56.35,
+    "location_text": "Strait of Hormuz",
+    "attack_type": "other",
+    "damage": null,
+    "casualties": null,
+    "attribution_claimed": "US",
+    "independent_evidence": false,
+    "date_approx": true,
+    "id": "INC-20261127-008",
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaTIwN1RzUHdlVlFfRTlXZ1prUVZLUXJtVzhXX3FhVTB5NjZPTzZ5M0NMX0JhOUxmOGhuZzc1YWhxRUF6dVRmaTZKajRwakpaZjhieXMycV8zcHRwNWJoeWRHNDVRaEFDb19OUzZCeUZoMDZjVmg5ODlOYk9zdXlwaldBOEZZLWl5UEx6LTdGbkl4U283Nm9KRmxTY0ZLU0hRd3hMamlmYTUzajQ4N2ZpUlc1U1VtWHB6TWs2NWRWVHRXcTVwZ01OeG9rcS0?oc=5",
+        "source": "dikGAZETE.com",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-27T19:23:00Z",
+        "title": "ABD, Ablukayı Aşmaya Çalışan Yük Gemisine Hava Saldırısı Düzenledi - dikGAZETE.com"
+      }
+    ],
+    "first_seen": "2026-11-28T21:52:13Z",
+    "last_updated": "2026-11-28T21:52:13Z",
+    "verification_issue": 504,
+    "verdict": null,
+    "published_in": [],
+    "status": "claimed",
     "position_approx": true
   },
   {
@@ -701,12 +1018,13 @@
       }
     ],
     "first_seen": "2026-11-28T04:55:53Z",
-    "last_updated": "2026-11-28T04:55:53Z",
+    "last_updated": "2026-11-28T21:52:16Z",
     "verification_issue": 497,
     "verdict": null,
     "published_in": [],
-    "status": "claimed",
-    "position_approx": true
+    "status": "merged",
+    "position_approx": true,
+    "merged_into": "INC-20261126-004"
   },
   {
     "region": "Strait of Hormuz",
@@ -748,6 +1066,46 @@
     "status": "merged",
     "position_approx": true,
     "merged_into": "INC-20261126-006"
+  },
+  {
+    "region": "Red Sea",
+    "date_utc": "2026-11-27",
+    "summary": "The Houthis said they targeted two Saudi tankers, and a source said the vessel Encelia was hit by a missile. No date, location, damage or casualty details are given.",
+    "official_source_cited": null,
+    "conflicting": false,
+    "confidence": 0.5,
+    "vessel_name": "ENCELIA",
+    "imo": null,
+    "flag": null,
+    "vessel_type": "tanker",
+    "vessel_category": "merchant",
+    "lat": 19.5,
+    "lon": 39.5,
+    "location_text": null,
+    "attack_type": "missile",
+    "damage": null,
+    "casualties": null,
+    "attribution_claimed": "Houthis said they targeted two Saudi tankers; a source said Encelia was hit by a missile",
+    "independent_evidence": false,
+    "id": "INC-20261127-009",
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZG1OcTg0NEFPbHlyVUxuNWxCWEZYR3FYRURlZ3dXb2d6UnJWVkQ0Qk8xRWJuY2R5ZVVvZHdUak0tQk05TFhybHNzckg5b1BXNTVIRy1XVE93ZndlOVV4LWFIVGlJM3dtX0tvaDY1OVJ0a2o1dlZ2Zzh4V242el9VbFliaFA5OVktMHNBUmQxMHFiRDlybUNpRmNpM1B1SUl0dDV2SmpnYkZGMk5qbDdGZ01INlk1Rk0?oc=5",
+        "source": "EnergyNow.com",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-27T16:27:55Z",
+        "title": "Yemen’s Houthis Say They Targeted Two Saudi Tankers; Source Says Encelia Hit by Missile - EnergyNow.com"
+      }
+    ],
+    "first_seen": "2026-11-28T21:52:16Z",
+    "last_updated": "2026-11-28T21:52:16Z",
+    "verification_issue": 505,
+    "verdict": null,
+    "published_in": [],
+    "status": "claimed",
+    "position_approx": true
   },
   {
     "region": "Strait of Hormuz",
@@ -845,8 +1203,8 @@
   },
   {
     "region": "Black Sea",
-    "date_utc": "2026-11-26T11:03:00Z",
-    "summary": "A Turkish outlet reports that a large Russian dry cargo ship heavily damaged in a UAV attack in the Black Sea has passed through the Istanbul Strait. The item gives no date, attacker or casualty details.",
+    "date_utc": "2026-11-26",
+    "summary": "A Russian dry cargo ship, the FORTIS, was heavily damaged in a UAV attack in the Black Sea and later transited the Istanbul Strait with traffic halted. A separate headline reports a drone sank a ship off Bulgaria amid fears of hybrid attacks, with no name or date given.",
     "official_source_cited": null,
     "conflicting": false,
     "confidence": 0.7,
@@ -863,7 +1221,7 @@
     "casualties": null,
     "attribution_claimed": null,
     "independent_evidence": false,
-    "date_approx": true,
+    "date_approx": false,
     "id": "INC-20261126-004",
     "sources": [
       {
@@ -928,10 +1286,19 @@
         "kind": "media",
         "published_at": "2026-11-26T08:47:58Z",
         "title": "Karadeniz'de İHA saldırısında hasar gören Fortis gemisi Boğaz'dan geçiyor - A Haber"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN1JGS3djNDJ6UGFmNXp2QjJZaDlDUkhJcGNOdzBVNEk0b0h3RjJxSDVNWGxqcEpCeG9vVEF0TERoby1GS0lhRFFwSmRjbHBmdnQ0NUswSElxVlhZOUtycWV0cWRWcDZveHd0Q3Vpa1BfY0FlUEFCOEk5NzFqZkdoWU5QZm9yUDkzNmo2V2ZCNW4taGVVOHg5NkFRbks3ZS0zUkE?oc=5",
+        "source": "DD News",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-27T19:01:56Z",
+        "title": "Drone sinks ship off Bulgaria, as fears grow about hybrid attacks by Russia - DD News"
       }
     ],
     "first_seen": "2026-11-26T13:04:50Z",
-    "last_updated": "2026-11-27T14:14:40Z",
+    "last_updated": "2026-11-28T21:52:16Z",
     "verification_issue": 488,
     "verdict": null,
     "published_in": [],
@@ -1379,10 +1746,55 @@
         "kind": "media",
         "published_at": "2026-11-28T05:49:55+00:00",
         "title": null
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWUdhVFBiY3IxNGlwM1hkNTZYVHJiS0h1bTI2ZHFid0czTkpRQnNOeE01ZXpHbkVxNWRCUHBxeUV6TnVwcnE4QlQ3MVNtendxMWxMTVV5aVJzTDBqTDVaaC1tTnBEdjd6VVdjajBSWjFYZG5zdVVmV01hWDZEckgwcmRjaTU4VWVfRi14Y3Q3RXNfck9EdWJBQlM2MTNWZE9hZGFfVUNvR3VqUTUxMUhDOGpHY3l4cGVuakxrbzdNbHluOGluU3c?oc=5",
+        "source": "İlke Haber Ajansı",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T20:28:44Z",
+        "title": "Russia says it struck military cargo vessel in Black Sea and energy facilities near Kyiv - İlke Haber Ajansı"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQ3p6RHJka3FQYlF4NzhFaTM4TlNUTWJWd1FOdVlESGhiWkZIQ1AzR2JKLU4xMEhKVlVtZC1OQUpZRUxEQkRLSXZoMEFCM1FNZE1UVm42WmJsSEF4aHVfVFp3eEVTWGwzMkY2VGFzdlJ3dEpXQUZUOU4zN0NSZTNwc0xfSzJWV2V3NS1Bb2RJb0lFSFJBLXNGSFdORmY0M3NVN2NuZUxzX0RublR5b0hBbWRVWnFmSmQxZTVBU1RIT2lqY3dqSUloSjhxak9wREowSnFIc3o1c3dJeDhR?oc=5",
+        "source": "Business Upturn",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T16:35:55Z",
+        "title": "Russia says it struck Kyiv power infrastructure and a military cargo ship in Black Sea - Business Upturn"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSnA2MlViXzZlYUZtY0hNZ1drYjlIeThjTnRVak00VzhBbkFISlROaXd6NzRJSmoxVmJjWjdiZ2JnOXlaX3hyYThMbjdXNGFuc1dBNVJhZUlBMWw2UUQ4bzRZTGtvYjZQUXVDdGlwUjVrczNEdm9GQ1QyY0VQQVNjUkRSa1A3Nkl4X0ZINGxCc01LZE03dnFKNklZbVl0aU5oQVVwMHJSYXVFZ0lrNUpmUW41bWlfdnVmN3oxVnBCT3pCWkpFOEprb1hSR2Q?oc=5",
+        "source": "Business Upturn",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T15:00:48Z",
+        "title": "Russia says it hit Black Sea cargo ship carrying military supplies for Ukraine - Business Upturn"
+      },
+      {
+        "url": "https://t.me/mod_russia/69409",
+        "source": "Russian Ministry of Defence",
+        "source_type": "telegram",
+        "side": "ru",
+        "kind": "official",
+        "published_at": "2026-11-28T14:38:42+00:00",
+        "title": null
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMlZfUjVoRWlpRmtiYmZsNmYtQ1kxWnZraEUxX09hNWIyZGc1UmRFZ3ZzX2xIVWZkWWtWUk1UdnZnVURWcU5ONkJXNU1XVEw5ZDVmU3hFRi1WZTZIZ3ZGQkZqNkJUQ3AtRS1rOUlsU3Z3bUNZN0lGN0tOSURwMmxpSEw2U2laR0p4NXdyeDRiZ2pfLUtCUXNLZWR3RlRRNjNQMmJfUjd0QQ?oc=5",
+        "source": "Data Portuaria",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-27T11:05:20Z",
+        "title": "Russia Drone-Strikes Two Foreign Bulk Carriers Near Odesa - Data Portuaria"
       }
     ],
     "first_seen": "2026-11-26T13:04:41Z",
-    "last_updated": "2026-11-28T14:29:29Z",
+    "last_updated": "2026-11-28T21:52:16Z",
     "verification_issue": 487,
     "verdict": null,
     "published_in": [],
@@ -1554,7 +1966,7 @@
     "confidence": 0.75,
     "vessel_name": null,
     "imo": null,
-    "flag": null,
+    "flag": "Saudi Arabia",
     "vessel_type": "tanker",
     "vessel_category": "merchant",
     "lat": 26.3,
@@ -1935,10 +2347,37 @@
         "kind": "media",
         "published_at": "2026-11-27T18:56:46Z",
         "title": "LPG tanker hit by debris in Strait of Hormuz; crew safe: UKMTO - DD News"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS01rTXJuOXBpSlB0amlZNkM5ckpJM09RU1NiekR1S1RuMWVnX3Z6NEY3SGZCWi1wSTQ4SEZ4UEs4RmFLSkdoYTNzUnFmNktRajMxdXMwRVlyQW5qUXNHOTR4NVdzN1BjX0J3Qzd2WEd5QXU1VVZKWk5kQlhHelBQejZDeUI0RTZTZ1Z6TktoSnVyMVM5aWNUWHlPNnFnRllWVmRz?oc=5",
+        "source": "Haber365",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T07:09:00Z",
+        "title": "Hürmüz Boğazı'nda tanker alarmı: İki petrol tankeri mayına çarptı - Haber365"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ0p0TmgtV2h1NW8wNlBwblk5Vmh1NS1uMTRmcnNjNlBESHNfRmxnSFNQRWxZZVlpeWoya0N4LWtCa2lTOW9GTURUd2hvOEFnaGpJMnVubWl1YjN0WjFuRERlcDE3TkRzdnVWLVNua01ObVZic3duS2tvYV83R3ZJOUJiUDd2WWV5QUs4X05VSF80X2NuSjFuczJB?oc=5",
+        "source": "SSBCrack",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-27T14:01:19Z",
+        "title": "Iran Claims Another Oil Tanker Hit a Sea Mine Near Strait of Hormuz - SSBCrack"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcVlZWWNOaUp5QUJIaEQ2MDBMMk1XTC04dVAzNlJtWm5GNllER0VkdmN1QlBiZkpPRERzc212REFEMEp6QUdPMFhmSk13N255N3Zybmk5eTJsTHd5VHJzcVVGYTJsOWtScWl4VGs1ZkNjQWtFbTRZSktMdG1WcEpGSE14WllfbUQxMXpZS1JlUDVSVW1uMURfNQ?oc=5",
+        "source": "EnergyNow",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-25T23:28:00Z",
+        "title": "Oil Prices Rebound After Houthis Say They Attacked Saudi Tanker - EnergyNow"
       }
     ],
     "first_seen": "2026-11-26T22:33:28Z",
-    "last_updated": "2026-11-28T14:29:29Z",
+    "last_updated": "2026-11-28T21:52:16Z",
     "verification_issue": 489,
     "verdict": null,
     "published_in": [],
@@ -2122,12 +2561,13 @@
       }
     ],
     "first_seen": "2026-11-26T22:33:54Z",
-    "last_updated": "2026-11-26T22:33:54Z",
+    "last_updated": "2026-11-28T21:52:16Z",
     "verification_issue": 490,
     "verdict": null,
     "published_in": [],
-    "status": "claimed",
-    "position_approx": true
+    "status": "merged",
+    "position_approx": true,
+    "merged_into": "INC-20261126-006"
   },
   {
     "region": "Strait of Hormuz",
