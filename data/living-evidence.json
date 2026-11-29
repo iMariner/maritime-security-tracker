@@ -22636,6 +22636,69 @@
           ]
         }
       ]
+    },
+    "INC-20261118-024": {
+      "casualties": {
+        "status": "confirmed",
+        "deaths": 0,
+        "nationalities": [],
+        "sources": [
+          {
+            "url": "https://www.cwdynamics.com/alerts/alert/33652",
+            "source": "Clearwater Dynamics alert from UKMTO: all crew members reported to be safe and accounted for"
+          },
+          {
+            "url": "https://vda.org.tr/upload/duyuru/20261126_Security_Brief_SoH.pdf",
+            "source": "German Navy Shipping Centre brief, 26 November 2026: the crew was reportedly unharmed"
+          }
+        ]
+      },
+      "verification": {
+        "status": "verified",
+        "checked_at": "2026-11-29T17:48:51Z",
+        "vessel_name": "BAHRA",
+        "imo": "9595008",
+        "date_utc": "2026-11-18",
+        "vessel_type": "Crude oil tanker",
+        "region": "Strait of Hormuz",
+        "location_text": "6 nautical miles north of Khasab, Oman",
+        "attack_type": "projectile (cause unknown)",
+        "summary": "BAHRA, a Kuwait flagged crude oil tanker, was struck by an unknown projectile in the engine room about 6 nautical miles north of Khasab, Oman, at 1645 UTC on 18 November 2026 while transiting outbound through the Strait of Hormuz. UKMTO reported all crew safe and accounted for. The IMO lists BAHRA, IMO 9595008, at 6NM north of Khasab on 18 November 2026 as damaged with no pollution. No group had claimed the attack in the reports read here.",
+        "sources": [
+          {
+            "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+            "source": "IMO, Middle East highlighted confirmed incidents, as at 27 November 2026: BAHRA, IMO 9595008, 18 November, 6NM north of Khasab, Oman, damaged, no pollution"
+          },
+          {
+            "url": "https://www.cwdynamics.com/alerts/alert/33652",
+            "source": "Clearwater Dynamics alert 029A (November 2026), from UKMTO: time-late report of a tanker about 6NM north of Khasab struck in the engine room by an unknown projectile while transiting outbound, all crew reported safe and accounted for, later identified as the Kuwait flagged crude oil tanker BAHRA, IMO 9595008"
+          },
+          {
+            "url": "https://vda.org.tr/upload/duyuru/20261126_Security_Brief_SoH.pdf",
+            "source": "German Navy Shipping Centre, Security Update Brief Persian Gulf, 26 November 2026, annex entry 129: BAHRA, IMO 9595008, tanker, Kuwait, hit on 18 November by an unidentified projectile in the engine room, crew reportedly unharmed"
+          }
+        ]
+      },
+      "updates": [
+        {
+          "at": "2026-11-29T17:48:51Z",
+          "text": "First structured review of this record, which the IMO printed on 23 November 2026 with a day-precision date that carried a midnight timestamp in the corpus. BAHRA is a separate attack from NAVIG8 MESSI: the MESSI was hit about 13 nautical miles north of Khasab on 17 November, while BAHRA was hit about 6 nautical miles north of Khasab at 1645 UTC on 18 November, and the IMO lists both as separate rows. The 18 November report was time-late, which is why the Clearwater alert built on UKMTO reporting carries it after the event. UKMTO said all crew were safe and accounted for, and the German Navy Shipping Centre brief records the crew as reportedly unharmed, so deaths are recorded as a confirmed zero. That zero rests on those two crew-safety statements and not on silence: no injury has been reported and no nationalities have been published, so no nationality count is set. Damage assessment and any environmental impact were given as unknown at the time, while the IMO row records no pollution. No group had claimed the attack in the reports read here, so no attribution is recorded.",
+          "sources": [
+            {
+              "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+              "source": "IMO highlighted confirmed incidents, as at 27 November 2026"
+            },
+            {
+              "url": "https://www.cwdynamics.com/alerts/alert/33652",
+              "source": "Clearwater Dynamics alert 029A, quoting UKMTO, with the identification as BAHRA"
+            },
+            {
+              "url": "https://vda.org.tr/upload/duyuru/20261126_Security_Brief_SoH.pdf",
+              "source": "German Navy Shipping Centre Security Update Brief, 26 November 2026, annex entry 129"
+            }
+          ]
+        }
+      ]
     }
   },
   "audit": [
@@ -47642,6 +47705,76 @@
             {
               "url": "https://marineinsight360.com/news/ukmto-tanker-hit-projectile-east-of-khasab-strait-of-hormuz",
               "source": "Marine Insight 360, 27 November 2026, on UKMTO warning 223-26"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "comment_id": 7259984644,
+      "comment_url": "https://github.com/iMariner/maritime-security-tracker/issues/38#issuecomment-7259984644",
+      "author": "iMariner",
+      "received_at": "2026-11-29T17:48:52Z",
+      "incident_id": "INC-20261118-024",
+      "before": {},
+      "change": {
+        "incident_id": "INC-20261118-024",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-11-29T17:48:51Z",
+          "vessel_name": "BAHRA",
+          "imo": "9595008",
+          "date_utc": "2026-11-18",
+          "vessel_type": "Crude oil tanker",
+          "region": "Strait of Hormuz",
+          "location_text": "6 nautical miles north of Khasab, Oman",
+          "attack_type": "projectile (cause unknown)",
+          "summary": "BAHRA, a Kuwait flagged crude oil tanker, was struck by an unknown projectile in the engine room about 6 nautical miles north of Khasab, Oman, at 1645 UTC on 18 November 2026 while transiting outbound through the Strait of Hormuz. UKMTO reported all crew safe and accounted for. The IMO lists BAHRA, IMO 9595008, at 6NM north of Khasab on 18 November 2026 as damaged with no pollution. No group had claimed the attack in the reports read here.",
+          "sources": [
+            {
+              "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+              "source": "IMO, Middle East highlighted confirmed incidents, as at 27 November 2026: BAHRA, IMO 9595008, 18 November, 6NM north of Khasab, Oman, damaged, no pollution"
+            },
+            {
+              "url": "https://www.cwdynamics.com/alerts/alert/33652",
+              "source": "Clearwater Dynamics alert 029A (November 2026), from UKMTO: time-late report of a tanker about 6NM north of Khasab struck in the engine room by an unknown projectile while transiting outbound, all crew reported safe and accounted for, later identified as the Kuwait flagged crude oil tanker BAHRA, IMO 9595008"
+            },
+            {
+              "url": "https://vda.org.tr/upload/duyuru/20261126_Security_Brief_SoH.pdf",
+              "source": "German Navy Shipping Centre, Security Update Brief Persian Gulf, 26 November 2026, annex entry 129: BAHRA, IMO 9595008, tanker, Kuwait, hit on 18 November by an unidentified projectile in the engine room, crew reportedly unharmed"
+            }
+          ]
+        },
+        "casualties": {
+          "status": "confirmed",
+          "deaths": 0,
+          "nationalities": [],
+          "sources": [
+            {
+              "url": "https://www.cwdynamics.com/alerts/alert/33652",
+              "source": "Clearwater Dynamics alert from UKMTO: all crew members reported to be safe and accounted for"
+            },
+            {
+              "url": "https://vda.org.tr/upload/duyuru/20261126_Security_Brief_SoH.pdf",
+              "source": "German Navy Shipping Centre brief, 26 November 2026: the crew was reportedly unharmed"
+            }
+          ]
+        },
+        "update": {
+          "at": "2026-11-29T17:48:51Z",
+          "text": "First structured review of this record, which the IMO printed on 23 November 2026 with a day-precision date that carried a midnight timestamp in the corpus. BAHRA is a separate attack from NAVIG8 MESSI: the MESSI was hit about 13 nautical miles north of Khasab on 17 November, while BAHRA was hit about 6 nautical miles north of Khasab at 1645 UTC on 18 November, and the IMO lists both as separate rows. The 18 November report was time-late, which is why the Clearwater alert built on UKMTO reporting carries it after the event. UKMTO said all crew were safe and accounted for, and the German Navy Shipping Centre brief records the crew as reportedly unharmed, so deaths are recorded as a confirmed zero. That zero rests on those two crew-safety statements and not on silence: no injury has been reported and no nationalities have been published, so no nationality count is set. Damage assessment and any environmental impact were given as unknown at the time, while the IMO row records no pollution. No group had claimed the attack in the reports read here, so no attribution is recorded.",
+          "sources": [
+            {
+              "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+              "source": "IMO highlighted confirmed incidents, as at 27 November 2026"
+            },
+            {
+              "url": "https://www.cwdynamics.com/alerts/alert/33652",
+              "source": "Clearwater Dynamics alert 029A, quoting UKMTO, with the identification as BAHRA"
+            },
+            {
+              "url": "https://vda.org.tr/upload/duyuru/20261126_Security_Brief_SoH.pdf",
+              "source": "German Navy Shipping Centre Security Update Brief, 26 November 2026, annex entry 129"
             }
           ]
         }
