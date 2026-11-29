@@ -22699,6 +22699,53 @@
           ]
         }
       ]
+    },
+    "INC-20261128-005": {
+      "casualties": {
+        "status": "confirmed",
+        "deaths": 0,
+        "sources": [
+          {
+            "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660484/us-forces-disable-commercial-vessel-during-blockade-enforcement-against-iran/",
+            "source": "US Central Command public release, 27 November 2026: the civilian crew was unharmed"
+          }
+        ],
+        "nationalities": []
+      },
+      "verification": {
+        "status": "verified",
+        "checked_at": "2026-11-29T23:56:25Z",
+        "vessel_name": "PACIFIC ARCHER",
+        "date_utc": "2026-11-26",
+        "vessel_type": "Bulk carrier",
+        "region": "Gulf of Oman",
+        "location_text": "Gulf of Oman, after departing Bandar Abbas",
+        "attack_type": "Precision munitions fired by a US military aircraft",
+        "date_note": "US Central Command dates the disablement 26 November 2026 and published the release on 27 November 2026; the corpus record carried 28 November, the date the headlines were collected.",
+        "summary": "Pacific Archer, a Palau flagged bulk carrier, was struck at the stern by precision munitions fired from a US military aircraft in the Gulf of Oman on 26 November 2026, after US Central Command said the ship tried to run the US naval blockade of Iranian ports despite repeated warnings, having left Bandar Abbas. CENTCOM said the ship's propulsion was disabled and that the civilian crew was unharmed. CENTCOM gives no position, no further damage detail, no crew count and no nationality, and no independent account of the crew or the damage was found.",
+        "sources": [
+          {
+            "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660484/us-forces-disable-commercial-vessel-during-blockade-enforcement-against-iran/",
+            "source": "US Central Command public release, 27 November 2026: Palau flagged M/V Pacific Archer, disabled 26 November in the Gulf of Oman after departing Bandar Abbas, stern struck by precision munitions, propulsion disabled, civilian crew unharmed"
+          },
+          {
+            "url": "https://www.hellenicshippingnews.com/us-disables-ship-in-gulf-of-oman-under-iran-blockade/",
+            "source": "Hellenic Shipping News, carrying the CENTCOM account of the disablement of the Pacific Archer under the Iran blockade"
+          }
+        ]
+      },
+      "updates": [
+        {
+          "at": "2026-11-29T23:56:25Z",
+          "text": "New review. The attack date is 26 November 2026, not 28 November: CENTCOM says the ship was disabled on 26 November and issued the release on 27 November, while the corpus record took the date of the news collection. The vessel is named and typed from the CENTCOM release, which calls her a bulk carrier under the Palau flag. The zero death count rests on CENTCOM's own statement that the civilian crew was unharmed; no independent crew count or nationality list has been published, and none is inferred from the flag. The record's attack type is a US military action taken to enforce Washington's blockade, and CENTCOM gives no weapon or aircraft type beyond precision munitions.",
+          "sources": [
+            {
+              "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660484/us-forces-disable-commercial-vessel-during-blockade-enforcement-against-iran/",
+              "source": "US Central Command public release, 27 November 2026"
+            }
+          ]
+        }
+      ]
     }
   },
   "audit": [
@@ -47775,6 +47822,60 @@
             {
               "url": "https://vda.org.tr/upload/duyuru/20261126_Security_Brief_SoH.pdf",
               "source": "German Navy Shipping Centre Security Update Brief, 26 November 2026, annex entry 129"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "comment_id": 7264845621,
+      "comment_url": "https://github.com/iMariner/maritime-security-tracker/issues/38#issuecomment-7264845621",
+      "author": "iMariner",
+      "received_at": "2026-11-29T23:56:47Z",
+      "incident_id": "INC-20261128-005",
+      "before": {},
+      "change": {
+        "incident_id": "INC-20261128-005",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-11-29T23:56:25Z",
+          "vessel_name": "PACIFIC ARCHER",
+          "date_utc": "2026-11-26",
+          "vessel_type": "Bulk carrier",
+          "region": "Gulf of Oman",
+          "location_text": "Gulf of Oman, after departing Bandar Abbas",
+          "attack_type": "Precision munitions fired by a US military aircraft",
+          "date_note": "US Central Command dates the disablement 26 November 2026 and published the release on 27 November 2026; the corpus record carried 28 November, the date the headlines were collected.",
+          "summary": "Pacific Archer, a Palau flagged bulk carrier, was struck at the stern by precision munitions fired from a US military aircraft in the Gulf of Oman on 26 November 2026, after US Central Command said the ship tried to run the US naval blockade of Iranian ports despite repeated warnings, having left Bandar Abbas. CENTCOM said the ship's propulsion was disabled and that the civilian crew was unharmed. CENTCOM gives no position, no further damage detail, no crew count and no nationality, and no independent account of the crew or the damage was found.",
+          "sources": [
+            {
+              "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660484/us-forces-disable-commercial-vessel-during-blockade-enforcement-against-iran/",
+              "source": "US Central Command public release, 27 November 2026: Palau flagged M/V Pacific Archer, disabled 26 November in the Gulf of Oman after departing Bandar Abbas, stern struck by precision munitions, propulsion disabled, civilian crew unharmed"
+            },
+            {
+              "url": "https://www.hellenicshippingnews.com/us-disables-ship-in-gulf-of-oman-under-iran-blockade/",
+              "source": "Hellenic Shipping News, carrying the CENTCOM account of the disablement of the Pacific Archer under the Iran blockade"
+            }
+          ]
+        },
+        "casualties": {
+          "status": "confirmed",
+          "deaths": 0,
+          "sources": [
+            {
+              "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660484/us-forces-disable-commercial-vessel-during-blockade-enforcement-against-iran/",
+              "source": "US Central Command public release, 27 November 2026: the civilian crew was unharmed"
+            }
+          ],
+          "nationalities": []
+        },
+        "update": {
+          "at": "2026-11-29T23:56:25Z",
+          "text": "New review. The attack date is 26 November 2026, not 28 November: CENTCOM says the ship was disabled on 26 November and issued the release on 27 November, while the corpus record took the date of the news collection. The vessel is named and typed from the CENTCOM release, which calls her a bulk carrier under the Palau flag. The zero death count rests on CENTCOM's own statement that the civilian crew was unharmed; no independent crew count or nationality list has been published, and none is inferred from the flag. The record's attack type is a US military action taken to enforce Washington's blockade, and CENTCOM gives no weapon or aircraft type beyond precision munitions.",
+          "sources": [
+            {
+              "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660484/us-forces-disable-commercial-vessel-during-blockade-enforcement-against-iran/",
+              "source": "US Central Command public release, 27 November 2026"
             }
           ]
         }
