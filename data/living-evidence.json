@@ -22572,6 +22572,70 @@
           ]
         }
       ]
+    },
+    "INC-20261125-010": {
+      "human_impact": {
+        "injured": {
+          "count": 1,
+          "as_of": "2026-11-26",
+          "sources": [
+            {
+              "url": "https://www.seatrade-maritime.com/security/seafarer-seriously-injured-in-hormuz-tanker-attack",
+              "source": "Seatrade Maritime, 26 November 2026, citing Vanguard Tech: one crew member severely injured"
+            },
+            {
+              "url": "https://vda.org.tr/upload/duyuru/20261126_Security_Brief_SoH.pdf",
+              "source": "German Navy Shipping Centre brief, 26 November 2026: one crew member injured"
+            }
+          ]
+        }
+      },
+      "verification": {
+        "status": "verified",
+        "checked_at": "2026-11-29T17:46:56Z",
+        "vessel_name": "KUN PENG",
+        "imo": "9272503",
+        "date_utc": "2026-11-25",
+        "vessel_type": "Oil and chemical tanker",
+        "region": "Strait of Hormuz",
+        "location_text": "18 nautical miles east of Khasab, Oman",
+        "attack_type": "projectile (cause unknown)",
+        "summary": "KUN PENG, a Hong Kong flagged oil and chemical tanker built in 2005 and managed from China, was struck by an unknown projectile in the engine room while transiting outbound through the Strait of Hormuz about 18 nautical miles east of Khasab, Oman, on 25 November 2026. The crew put out the fire in the engine room. UKMTO said all crew were accounted for, while Vanguard Tech, which identified the ship, said one crew member was seriously injured.",
+        "sources": [
+          {
+            "url": "https://www.seatrade-maritime.com/security/seafarer-seriously-injured-in-hormuz-tanker-attack",
+            "source": "Seatrade Maritime, 26 November 2026: UKMTO reported an outbound tanker struck off Oman; Vanguard Tech identified it as Kun Peng, IMO 9272503, Hong Kong flagged chemical and products tanker, projectile hit the engine room, fire extinguished, one crew member severely injured"
+          },
+          {
+            "url": "https://vda.org.tr/upload/duyuru/20261126_Security_Brief_SoH.pdf",
+            "source": "German Navy Shipping Centre, Security Update Brief Persian Gulf, 26 November 2026, annex entry 137: KUN PENG, IMO 9272503, oil and chemical tanker, Hong Kong, hit on 25 November in the engine room, fire extinguished, one crew member injured"
+          },
+          {
+            "url": "https://marineinsight360.com/news/ukmto-tanker-hit-projectile-east-of-khasab-strait-of-hormuz",
+            "source": "Marine Insight 360, 27 November 2026: UKMTO warning 223-26, outbound tanker struck about 18 nautical miles east of Khasab on Wednesday 25 November, report received 13:00 UTC, crew accounted for, JMIC listed the tanker as name withheld"
+          }
+        ]
+      },
+      "updates": [
+        {
+          "at": "2026-11-29T17:46:56Z",
+          "text": "First structured review of this record. The strike was on Wednesday 25 November 2026, when UKMTO received the report at 13:00 UTC and issued warning 223-26 the same day: an outbound tanker struck by an unknown projectile about 18 nautical miles east of Khasab, Oman, with the crew accounted for and no pollution reported. 26 November is the date on which Seatrade Maritime and the German Navy Shipping Centre brief reported the attack, not the attack date. Vanguard Tech named the ship as KUN PENG, IMO 9272503, a Hong Kong flagged oil and chemical tanker built in 2005 and managed from China, and said the projectile hit the engine room and started a fire that was put out. The injured count of one rests on Vanguard Tech and the German Navy brief; the UKMTO warning gives no casualty line. No death has been reported by any source read here, so no death count is set and deaths stay unrecorded rather than zero. The record had carried an attack type of gunfire and had folded in separate reports of an Iranian claim about an LNG carrier explosion, a US strike on an Iran bound ship and a mine strike in the Strait of Hormuz; those belong to other reports and are not part of this hull's review. No nationality is recorded for the injured seafarer because none has been published.",
+          "sources": [
+            {
+              "url": "https://www.seatrade-maritime.com/security/seafarer-seriously-injured-in-hormuz-tanker-attack",
+              "source": "Seatrade Maritime, 26 November 2026"
+            },
+            {
+              "url": "https://vda.org.tr/upload/duyuru/20261126_Security_Brief_SoH.pdf",
+              "source": "German Navy Shipping Centre Security Update Brief, 26 November 2026"
+            },
+            {
+              "url": "https://marineinsight360.com/news/ukmto-tanker-hit-projectile-east-of-khasab-strait-of-hormuz",
+              "source": "Marine Insight 360, 27 November 2026, on UKMTO warning 223-26"
+            }
+          ]
+        }
+      ]
     }
   },
   "audit": [
@@ -47507,6 +47571,77 @@
             {
               "url": "https://www.rivieramm.com/news-content-hub/11-injured-one-missing-from-adnoc-tanker-following-strike-in-strait-of-hormuz-90615",
               "source": "Riviera Maritime Media, 18 November 2026"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "comment_id": 7259960197,
+      "comment_url": "https://github.com/iMariner/maritime-security-tracker/issues/38#issuecomment-7259960197",
+      "author": "iMariner",
+      "received_at": "2026-11-29T17:46:57Z",
+      "incident_id": "INC-20261125-010",
+      "before": {},
+      "change": {
+        "incident_id": "INC-20261125-010",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-11-29T17:46:56Z",
+          "vessel_name": "KUN PENG",
+          "imo": "9272503",
+          "date_utc": "2026-11-25",
+          "vessel_type": "Oil and chemical tanker",
+          "region": "Strait of Hormuz",
+          "location_text": "18 nautical miles east of Khasab, Oman",
+          "attack_type": "projectile (cause unknown)",
+          "summary": "KUN PENG, a Hong Kong flagged oil and chemical tanker built in 2005 and managed from China, was struck by an unknown projectile in the engine room while transiting outbound through the Strait of Hormuz about 18 nautical miles east of Khasab, Oman, on 25 November 2026. The crew put out the fire in the engine room. UKMTO said all crew were accounted for, while Vanguard Tech, which identified the ship, said one crew member was seriously injured.",
+          "sources": [
+            {
+              "url": "https://www.seatrade-maritime.com/security/seafarer-seriously-injured-in-hormuz-tanker-attack",
+              "source": "Seatrade Maritime, 26 November 2026: UKMTO reported an outbound tanker struck off Oman; Vanguard Tech identified it as Kun Peng, IMO 9272503, Hong Kong flagged chemical and products tanker, projectile hit the engine room, fire extinguished, one crew member severely injured"
+            },
+            {
+              "url": "https://vda.org.tr/upload/duyuru/20261126_Security_Brief_SoH.pdf",
+              "source": "German Navy Shipping Centre, Security Update Brief Persian Gulf, 26 November 2026, annex entry 137: KUN PENG, IMO 9272503, oil and chemical tanker, Hong Kong, hit on 25 November in the engine room, fire extinguished, one crew member injured"
+            },
+            {
+              "url": "https://marineinsight360.com/news/ukmto-tanker-hit-projectile-east-of-khasab-strait-of-hormuz",
+              "source": "Marine Insight 360, 27 November 2026: UKMTO warning 223-26, outbound tanker struck about 18 nautical miles east of Khasab on Wednesday 25 November, report received 13:00 UTC, crew accounted for, JMIC listed the tanker as name withheld"
+            }
+          ]
+        },
+        "human_impact": {
+          "injured": {
+            "count": 1,
+            "as_of": "2026-11-26",
+            "sources": [
+              {
+                "url": "https://www.seatrade-maritime.com/security/seafarer-seriously-injured-in-hormuz-tanker-attack",
+                "source": "Seatrade Maritime, 26 November 2026, citing Vanguard Tech: one crew member severely injured"
+              },
+              {
+                "url": "https://vda.org.tr/upload/duyuru/20261126_Security_Brief_SoH.pdf",
+                "source": "German Navy Shipping Centre brief, 26 November 2026: one crew member injured"
+              }
+            ]
+          }
+        },
+        "update": {
+          "at": "2026-11-29T17:46:56Z",
+          "text": "First structured review of this record. The strike was on Wednesday 25 November 2026, when UKMTO received the report at 13:00 UTC and issued warning 223-26 the same day: an outbound tanker struck by an unknown projectile about 18 nautical miles east of Khasab, Oman, with the crew accounted for and no pollution reported. 26 November is the date on which Seatrade Maritime and the German Navy Shipping Centre brief reported the attack, not the attack date. Vanguard Tech named the ship as KUN PENG, IMO 9272503, a Hong Kong flagged oil and chemical tanker built in 2005 and managed from China, and said the projectile hit the engine room and started a fire that was put out. The injured count of one rests on Vanguard Tech and the German Navy brief; the UKMTO warning gives no casualty line. No death has been reported by any source read here, so no death count is set and deaths stay unrecorded rather than zero. The record had carried an attack type of gunfire and had folded in separate reports of an Iranian claim about an LNG carrier explosion, a US strike on an Iran bound ship and a mine strike in the Strait of Hormuz; those belong to other reports and are not part of this hull's review. No nationality is recorded for the injured seafarer because none has been published.",
+          "sources": [
+            {
+              "url": "https://www.seatrade-maritime.com/security/seafarer-seriously-injured-in-hormuz-tanker-attack",
+              "source": "Seatrade Maritime, 26 November 2026"
+            },
+            {
+              "url": "https://vda.org.tr/upload/duyuru/20261126_Security_Brief_SoH.pdf",
+              "source": "German Navy Shipping Centre Security Update Brief, 26 November 2026"
+            },
+            {
+              "url": "https://marineinsight360.com/news/ukmto-tanker-hit-projectile-east-of-khasab-strait-of-hormuz",
+              "source": "Marine Insight 360, 27 November 2026, on UKMTO warning 223-26"
             }
           ]
         }
