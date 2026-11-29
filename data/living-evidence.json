@@ -22746,6 +22746,66 @@
           ]
         }
       ]
+    },
+    "INC-20261128-004": {
+      "casualties": {
+        "status": "confirmed",
+        "deaths": 0,
+        "sources": [
+          {
+            "url": "https://maritime-executive.com/article/somali-pirates-abort-piracy-attempt-off-yemen-s-southern-coast",
+            "source": "The Maritime Executive, 28 November 2026: the 19 crew secured themselves in the citadel, the pirates left, and the ship resumed passage"
+          },
+          {
+            "url": "https://abcnews.com/International/wireStory/armed-men-hijack-uae-owned-cargo-ship-off-138500176",
+            "source": "Associated Press via ABC News, 28 November 2026: armed men hijacked the Marsa Virgo; no injury or death reported"
+          }
+        ],
+        "nationalities": []
+      },
+      "verification": {
+        "status": "verified",
+        "checked_at": "2026-11-29T23:56:25Z",
+        "vessel_name": "MARSA VIRGO",
+        "imo": "9324954",
+        "date_utc": "2026-11-28",
+        "vessel_type": "Container ship",
+        "region": "Gulf of Aden",
+        "location_text": "About 64 nautical miles south-west of Balhaf, Yemen, in position 12 55N 048 04E",
+        "attack_type": "Boarding and brief seizure by armed men",
+        "date_note": "UKMTO times the boarding at 0630 UTC on 28 November 2026, a Saturday, and the master's report to UKMTO and to a nearby ship in the Maritime Security Transit Corridor followed at once.",
+        "summary": "Marsa Virgo, a Panama flagged container ship with 19 crew, was boarded by six armed men at about 06:30 UTC on 28 November 2026, 64 nautical miles south-west of Balhaf on Yemen's southern coast. The crew withdrew into the ship's citadel and the master reported the boarding to UKMTO. The armed men left the ship after a short time and she resumed passage to her destination. No death or injury was reported. The crew's nationalities are not given by the sources read and are not inferred from the flag.",
+        "sources": [
+          {
+            "url": "https://maritime-executive.com/article/somali-pirates-abort-piracy-attempt-off-yemen-s-southern-coast",
+            "source": "The Maritime Executive, 28 November 2026: Panama flagged container ship Marsa Virgo (IMO 9324954), six pirates, 19 crew in the citadel, boarders left, ship resumed passage"
+          },
+          {
+            "url": "https://abcnews.com/International/wireStory/armed-men-hijack-uae-owned-cargo-ship-off-138500176",
+            "source": "Associated Press report carried by ABC News, 28 November 2026: UKMTO recorded armed men boarding at 0630 GMT about 64 nautical miles south-west of Balhaf, Yemen"
+          },
+          {
+            "url": "https://en.mehrnews.com/news/249740/Armed-persons-hijacked-cargo-vessel-SW-Balhaf-Yemen-UKMTO",
+            "source": "Mehr News Agency, quoting the UKMTO warning: boarded at 0630 UTC in position 12 55N 048 04E, 64 nautical miles south-west of Balhaf"
+          }
+        ]
+      },
+      "updates": [
+        {
+          "at": "2026-11-29T23:56:25Z",
+          "text": "Identity correction and casualty review. 'SW BALHAF' is not a ship name: UKMTO placed the boarding 64 nautical miles south-west of Balhaf, Yemen, and the abbreviation was read as part of a name when the record was built. The vessel is the Panama flagged container ship Marsa Virgo (IMO 9324954), managed by Marsa Ocean Shipping of Dubai, so the UAE attribution in this record describes ownership rather than flag. The crew of 19 took shelter in the citadel and the boarders left without holding the ship, so no captive snapshot is recorded. Deaths are confirmed as zero because the crew were reported secure and no injury was reported; no crew nationality has been published and none is inferred. INC-20261128-007 describes the same boarding of the same ship and should be merged into this record. A separate EU Maritime Security Centre Indian Ocean alert the same morning, about 120 nautical miles north-west of Bosaso, concerned a different merchant vessel and is not this event.",
+          "sources": [
+            {
+              "url": "https://maritime-executive.com/article/somali-pirates-abort-piracy-attempt-off-yemen-s-southern-coast",
+              "source": "The Maritime Executive, 28 November 2026"
+            },
+            {
+              "url": "https://abcnews.com/International/wireStory/armed-men-hijack-uae-owned-cargo-ship-off-138500176",
+              "source": "Associated Press via ABC News, 28 November 2026"
+            }
+          ]
+        }
+      ]
     }
   },
   "audit": [
@@ -47876,6 +47936,73 @@
             {
               "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660484/us-forces-disable-commercial-vessel-during-blockade-enforcement-against-iran/",
               "source": "US Central Command public release, 27 November 2026"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "comment_id": 7264855439,
+      "comment_url": "https://github.com/iMariner/maritime-security-tracker/issues/38#issuecomment-7264855439",
+      "author": "iMariner",
+      "received_at": "2026-11-29T23:57:35Z",
+      "incident_id": "INC-20261128-004",
+      "before": {},
+      "change": {
+        "incident_id": "INC-20261128-004",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-11-29T23:56:25Z",
+          "vessel_name": "MARSA VIRGO",
+          "imo": "9324954",
+          "date_utc": "2026-11-28",
+          "vessel_type": "Container ship",
+          "region": "Gulf of Aden",
+          "location_text": "About 64 nautical miles south-west of Balhaf, Yemen, in position 12 55N 048 04E",
+          "attack_type": "Boarding and brief seizure by armed men",
+          "date_note": "UKMTO times the boarding at 0630 UTC on 28 November 2026, a Saturday, and the master's report to UKMTO and to a nearby ship in the Maritime Security Transit Corridor followed at once.",
+          "summary": "Marsa Virgo, a Panama flagged container ship with 19 crew, was boarded by six armed men at about 06:30 UTC on 28 November 2026, 64 nautical miles south-west of Balhaf on Yemen's southern coast. The crew withdrew into the ship's citadel and the master reported the boarding to UKMTO. The armed men left the ship after a short time and she resumed passage to her destination. No death or injury was reported. The crew's nationalities are not given by the sources read and are not inferred from the flag.",
+          "sources": [
+            {
+              "url": "https://maritime-executive.com/article/somali-pirates-abort-piracy-attempt-off-yemen-s-southern-coast",
+              "source": "The Maritime Executive, 28 November 2026: Panama flagged container ship Marsa Virgo (IMO 9324954), six pirates, 19 crew in the citadel, boarders left, ship resumed passage"
+            },
+            {
+              "url": "https://abcnews.com/International/wireStory/armed-men-hijack-uae-owned-cargo-ship-off-138500176",
+              "source": "Associated Press report carried by ABC News, 28 November 2026: UKMTO recorded armed men boarding at 0630 GMT about 64 nautical miles south-west of Balhaf, Yemen"
+            },
+            {
+              "url": "https://en.mehrnews.com/news/249740/Armed-persons-hijacked-cargo-vessel-SW-Balhaf-Yemen-UKMTO",
+              "source": "Mehr News Agency, quoting the UKMTO warning: boarded at 0630 UTC in position 12 55N 048 04E, 64 nautical miles south-west of Balhaf"
+            }
+          ]
+        },
+        "casualties": {
+          "status": "confirmed",
+          "deaths": 0,
+          "sources": [
+            {
+              "url": "https://maritime-executive.com/article/somali-pirates-abort-piracy-attempt-off-yemen-s-southern-coast",
+              "source": "The Maritime Executive, 28 November 2026: the 19 crew secured themselves in the citadel, the pirates left, and the ship resumed passage"
+            },
+            {
+              "url": "https://abcnews.com/International/wireStory/armed-men-hijack-uae-owned-cargo-ship-off-138500176",
+              "source": "Associated Press via ABC News, 28 November 2026: armed men hijacked the Marsa Virgo; no injury or death reported"
+            }
+          ],
+          "nationalities": []
+        },
+        "update": {
+          "at": "2026-11-29T23:56:25Z",
+          "text": "Identity correction and casualty review. 'SW BALHAF' is not a ship name: UKMTO placed the boarding 64 nautical miles south-west of Balhaf, Yemen, and the abbreviation was read as part of a name when the record was built. The vessel is the Panama flagged container ship Marsa Virgo (IMO 9324954), managed by Marsa Ocean Shipping of Dubai, so the UAE attribution in this record describes ownership rather than flag. The crew of 19 took shelter in the citadel and the boarders left without holding the ship, so no captive snapshot is recorded. Deaths are confirmed as zero because the crew were reported secure and no injury was reported; no crew nationality has been published and none is inferred. INC-20261128-007 describes the same boarding of the same ship and should be merged into this record. A separate EU Maritime Security Centre Indian Ocean alert the same morning, about 120 nautical miles north-west of Bosaso, concerned a different merchant vessel and is not this event.",
+          "sources": [
+            {
+              "url": "https://maritime-executive.com/article/somali-pirates-abort-piracy-attempt-off-yemen-s-southern-coast",
+              "source": "The Maritime Executive, 28 November 2026"
+            },
+            {
+              "url": "https://abcnews.com/International/wireStory/armed-men-hijack-uae-owned-cargo-ship-off-138500176",
+              "source": "Associated Press via ABC News, 28 November 2026"
             }
           ]
         }
