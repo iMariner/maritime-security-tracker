@@ -22483,6 +22483,59 @@
           ]
         }
       ]
+    },
+    "INC-20261117-003": {
+      "casualties": {
+        "status": "confirmed",
+        "deaths": 0,
+        "sources": [
+          {
+            "url": "https://apnews.com/article/bulgaria-romania-black-sea-gas-tanker-gas-husky-3265b6f9e84eb28b349dceb3223fd37f",
+            "source": "Associated Press, 17 November 2026: all 19 crew rescued, medical checks found them in good health"
+          },
+          {
+            "url": "https://www.seatrade-maritime.com/security/seafarers-injured-as-two-vessels-struck-in-black-sea-off-bulgaria",
+            "source": "Seatrade Maritime News, 17 November 2026: all 19 Filipino seafarers rescued"
+          }
+        ]
+      },
+      "verification": {
+        "status": "verified",
+        "checked_at": "2026-11-29T11:37:00Z",
+        "vessel_name": "GAS HUSKY",
+        "date_utc": "2026-11-17",
+        "vessel_type": "LPG carrier",
+        "region": "Black Sea",
+        "location_text": "Bulgaria's exclusive economic zone, about 50 nautical miles off the Bulgarian coast",
+        "date_note": "Bulgarian officials and AP date the sinking 17 November 2026. The ship disappeared from radar shortly after midnight local time and its emergency beacon activated at 08:02 local time.",
+        "summary": "GAS HUSKY, a Liberian flagged LPG carrier carrying about 3,403 tonnes of propane from Alexandria, Egypt to Midia, Romania, sank in Bulgaria's exclusive economic zone on 17 November 2026 about 50 nautical miles off the coast. Bulgaria's defence ministry said all 19 crew members, all Filipino nationals, were rescued and flown to Varna, where medical checks found them in good health. The rescued master was quoted by maritime.bg as saying the vessel had been hit by four drones. Bulgaria has not confirmed the cause and an investigation is under way. The sinking followed the loss of the Somali flagged cargo ship BETUL in the same area the previous day, when all 12 crew were saved.",
+        "sources": [
+          {
+            "url": "https://apnews.com/article/bulgaria-romania-black-sea-gas-tanker-gas-husky-3265b6f9e84eb28b349dceb3223fd37f",
+            "source": "Associated Press, 17 November 2026, citing Bulgaria's defence ministry"
+          },
+          {
+            "url": "https://www.seatrade-maritime.com/security/seafarers-injured-as-two-vessels-struck-in-black-sea-off-bulgaria",
+            "source": "Seatrade Maritime News, 17 November 2026, citing Vanguard Tech and the Romanian Naval Authority"
+          }
+        ]
+      },
+      "updates": [
+        {
+          "at": "2026-11-29T11:37:00Z",
+          "text": "The Bulgarian defence ministry account through AP confirms the loss of GAS HUSKY with all 19 crew rescued and no death recorded, so the seafarer death count for this event is confirmed as zero rather than left unreported. Reports of minor injuries and of a head injury to the master came from the rescue account, while the ministry said the crew were in good health after checks, so no injury count is recorded. The cause remains unconfirmed: the Romanian Naval Authority attributed the sinking to a drone strike and the master described four drone hits, but Bulgaria's defence ministry has not confirmed the cause.",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/bulgaria-romania-black-sea-gas-tanker-gas-husky-3265b6f9e84eb28b349dceb3223fd37f",
+              "source": "Associated Press, 17 November 2026"
+            },
+            {
+              "url": "https://www.seatrade-maritime.com/security/seafarers-injured-as-two-vessels-struck-in-black-sea-off-bulgaria",
+              "source": "Seatrade Maritime News, 17 November 2026"
+            }
+          ]
+        }
+      ]
     }
   },
   "audit": [
@@ -46970,6 +47023,66 @@
             {
               "url": "https://www.rivieramm.com/news-content-hub/11-injured-one-missing-from-adnoc-tanker-following-strike-in-strait-of-hormuz-90615",
               "source": "Riviera Maritime Media, 18 November 2026"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "comment_id": 7255248787,
+      "comment_url": "https://github.com/iMariner/maritime-security-tracker/issues/38#issuecomment-7255248787",
+      "author": "iMariner",
+      "received_at": "2026-11-29T11:38:24Z",
+      "incident_id": "INC-20261117-003",
+      "before": {},
+      "change": {
+        "incident_id": "INC-20261117-003",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-11-29T11:37:00Z",
+          "vessel_name": "GAS HUSKY",
+          "date_utc": "2026-11-17",
+          "vessel_type": "LPG carrier",
+          "region": "Black Sea",
+          "location_text": "Bulgaria's exclusive economic zone, about 50 nautical miles off the Bulgarian coast",
+          "date_note": "Bulgarian officials and AP date the sinking 17 November 2026. The ship disappeared from radar shortly after midnight local time and its emergency beacon activated at 08:02 local time.",
+          "summary": "GAS HUSKY, a Liberian flagged LPG carrier carrying about 3,403 tonnes of propane from Alexandria, Egypt to Midia, Romania, sank in Bulgaria's exclusive economic zone on 17 November 2026 about 50 nautical miles off the coast. Bulgaria's defence ministry said all 19 crew members, all Filipino nationals, were rescued and flown to Varna, where medical checks found them in good health. The rescued master was quoted by maritime.bg as saying the vessel had been hit by four drones. Bulgaria has not confirmed the cause and an investigation is under way. The sinking followed the loss of the Somali flagged cargo ship BETUL in the same area the previous day, when all 12 crew were saved.",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/bulgaria-romania-black-sea-gas-tanker-gas-husky-3265b6f9e84eb28b349dceb3223fd37f",
+              "source": "Associated Press, 17 November 2026, citing Bulgaria's defence ministry"
+            },
+            {
+              "url": "https://www.seatrade-maritime.com/security/seafarers-injured-as-two-vessels-struck-in-black-sea-off-bulgaria",
+              "source": "Seatrade Maritime News, 17 November 2026, citing Vanguard Tech and the Romanian Naval Authority"
+            }
+          ]
+        },
+        "casualties": {
+          "status": "confirmed",
+          "deaths": 0,
+          "sources": [
+            {
+              "url": "https://apnews.com/article/bulgaria-romania-black-sea-gas-tanker-gas-husky-3265b6f9e84eb28b349dceb3223fd37f",
+              "source": "Associated Press, 17 November 2026: all 19 crew rescued, medical checks found them in good health"
+            },
+            {
+              "url": "https://www.seatrade-maritime.com/security/seafarers-injured-as-two-vessels-struck-in-black-sea-off-bulgaria",
+              "source": "Seatrade Maritime News, 17 November 2026: all 19 Filipino seafarers rescued"
+            }
+          ]
+        },
+        "update": {
+          "at": "2026-11-29T11:37:00Z",
+          "text": "The Bulgarian defence ministry account through AP confirms the loss of GAS HUSKY with all 19 crew rescued and no death recorded, so the seafarer death count for this event is confirmed as zero rather than left unreported. Reports of minor injuries and of a head injury to the master came from the rescue account, while the ministry said the crew were in good health after checks, so no injury count is recorded. The cause remains unconfirmed: the Romanian Naval Authority attributed the sinking to a drone strike and the master described four drone hits, but Bulgaria's defence ministry has not confirmed the cause.",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/bulgaria-romania-black-sea-gas-tanker-gas-husky-3265b6f9e84eb28b349dceb3223fd37f",
+              "source": "Associated Press, 17 November 2026"
+            },
+            {
+              "url": "https://www.seatrade-maritime.com/security/seafarers-injured-as-two-vessels-struck-in-black-sea-off-bulgaria",
+              "source": "Seatrade Maritime News, 17 November 2026"
             }
           ]
         }
