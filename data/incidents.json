@@ -1,6 +1,46 @@
 [
   {
     "region": "Strait of Hormuz",
+    "date_utc": "2026-11-29",
+    "summary": "A headline reports that an oil tanker caught fire in the Strait of Hormuz while Iran claimed to have shot down a drone. No vessel name, date, cause or casualty details are given.",
+    "official_source_cited": null,
+    "conflicting": false,
+    "confidence": 0.5,
+    "vessel_name": null,
+    "imo": null,
+    "flag": null,
+    "vessel_type": "tanker",
+    "vessel_category": "merchant",
+    "lat": 26.55,
+    "lon": 56.35,
+    "location_text": "Strait of Hormuz",
+    "attack_type": "explosion (cause unknown)",
+    "damage": "tanker caught fire",
+    "casualties": null,
+    "attribution_claimed": null,
+    "independent_evidence": false,
+    "id": "INC-20261129-001",
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9IUGJDV0M0Q2thTnl1YzVPSHFBN0Q4MmNPdVFJd0ZZejBVSjdKOGQwNHlZWEF4M2JXc1ZZQ2tjQ1dlbk04MzFWRkhn?oc=5",
+        "source": "Daily Observer",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-29T02:07:59Z",
+        "title": "Oil tanker catches fire in Hormuz as Iran claims drone shootdown - Daily Observer"
+      }
+    ],
+    "first_seen": "2026-11-29T03:12:48Z",
+    "last_updated": "2026-11-29T03:12:48Z",
+    "verification_issue": 506,
+    "verdict": null,
+    "published_in": [],
+    "status": "claimed",
+    "position_approx": true
+  },
+  {
+    "region": "Strait of Hormuz",
     "date_utc": "2026-11-28T06:11:28Z",
     "summary": "The Times of India headline says the US Navy struck a Chinese-owned vessel in the Strait of Hormuz. No vessel name, date, weapon, damage or casualty details are given.",
     "official_source_cited": null,
@@ -454,10 +494,28 @@
         "kind": "media",
         "published_at": "2026-11-28T12:28:10Z",
         "title": "Cargo ship hijacked by armed individuals in Gulf of Aden off Yemen coast, says UKMTO - Lokmat Times"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaRVZvZkN1UUhFT1ZMRTdUZHVlV0xkM3J4M3pWREQ5ZlRvR1J6NWM2M1VLQzVnVHc0OWtfT09vMEQ1ZDNqMFo1N2xJaTNKQm1SSXhR?oc=5",
+        "source": "شبكة تواصل الإخبارية",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-29T03:06:56Z",
+        "title": "Armed men abandon hijacked cargo ship off Yemen coast, all crew safe: UKMTO - شبكة تواصل الإخبارية"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcjNwXzFmWUI5d2hVTjlXLUJLanA5eS03Y1U1WV9rNHRpcXdsMG80Y01vQWs3dG9WSkRMd3FfTHJHdmhRQVNZdktXSEN0cGhGQmhVVS04a3Y3ZkZTRDZWZlVLWTBWT0RKUFRtdmdDSzlfZUVPLUFkTGVJZWR1aUF1bVgtTEJqQkZlc25abFhTZ1g?oc=5",
+        "source": "Ommcom News",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-29T02:21:33Z",
+        "title": "Hijackers Leave Cargo Ship Off Yemen, Crew Safe: UKMTO - Ommcom News"
       }
     ],
     "first_seen": "2026-11-28T14:29:03Z",
-    "last_updated": "2026-11-28T21:52:13Z",
+    "last_updated": "2026-11-29T03:12:52Z",
     "verification_issue": 499,
     "verdict": null,
     "published_in": [],
@@ -665,10 +723,55 @@
         "kind": "media",
         "published_at": "2026-11-28T08:06:29Z",
         "title": "Somali pirates hijack UAE ship off Yemen coast: security officials - Arab News"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQVIwd1hlMndLUXNTMU5ONDlKbnBTTC1HNFBrbDNuNVVmYjVqbkY2bmxvZ0ZvRkItaWpVcUxUakgwU1c1VWV5WDVuSUhGMlJlV3JNejhYZHpEY2RYN2JmOHNDTmdRWGZlSGJhZFE3ZWxzR3RoZHp0dFA1aklqTHlvY1hjWGNWeDhJQUJrZFZaX0M2ZEZYVXE1aG8tRUhlZ2x6LVhsakFUckNtMzFfVlF5VGdZVHU4bzVPUENz?oc=5",
+        "source": "Pakistan Matters",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T17:14:45Z",
+        "title": "Somali Pirates Disguise Themselves as Fishermen to Hijack UAE-Owned Ship Near Yemen - Pakistan Matters"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMl9sTjJOSms0eXJ2WG9rQzNHRW1kME9JclV6N3gyWF9vcF9mZ1ItYmhEZFRmcXlUWEdpSnJyZmlpb3VmeGd6R3FQbjRxWHpGMEVDakQxZnlnQTBkM0lrdHVvQW51bUJGRElSOFhld2lXS2JzaWJLTFIwa2czZFFlRXRRWDM?oc=5",
+        "source": "AP News",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T16:42:00Z",
+        "title": "Armed men hijack UAE-owned cargo ship off Somali coast heightening diplomatic tensions - AP News"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5GMWJTU1NyYnQxeEl5ZW85aGVqYm1BeGk5MEtROVFPNDlabjR6UkhPRUYzY2NZNExtbUNZeHlXWDN4SE1GcWp5LTlLZDRxaVhYb3ZMV2szWQ?oc=5",
+        "source": "Bangladesh Sangbad Sangstha (BSS)",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T16:24:23Z",
+        "title": "Somali pirates hijack UAE ship from Yemen: security officials - Bangladesh Sangbad Sangstha (BSS)"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeVJMamdHSFRyMGdPQWM4djM4UHdCcm9fUllOX3E5TWtWVEpwVnBOaGN3Q3VINzh1QWxQWGc4eDJ1eTF3Qnh1bGVVU1lyOUNNa2EtUWpFbFpoRExqY2g2dWdSUXlhSnNLNU9qVV9VZE9QZ3V4Ty1MaGtPaWtyd3BQUlZWVmNKWkRkcWVPd2pWemtxZ9IBkgFBVV95cUxNeVJMamdHSFRyMGdPQWM4djM4UHdCcm9fUllOX3E5TWtWVEpwVnBOaGN3Q3VINzh1QWxQWGc4eDJ1eTF3Qnh1bGVVU1lyOUNNa2EtUWpFbFpoRExqY2g2dWdSUXlhSnNLNU9qVV9VZE9QZ3V4Ty1MaGtPaWtyd3BQUlZWVmNKWkRkcWVPd2pWemtxZw?oc=5",
+        "source": "The New Arab",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T14:59:23Z",
+        "title": "Somali pirates hijack UAE ship from Yemen: security officials - The New Arab"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUVRsNXhFQVV3R1otSHFhSUh5V29fSGthNW1UbUc3VFdZRlZtTEdnTUFEVU5xMTYyVk03NUg4c3A3dkg1UVhfSlZiNnk1ZGNrNG9NdmxESnN6eU1DSUNCYllkWEFfYzA0blJ3RTZ1WGVUU1RVTFdqWV9nRG1xSWZJdkR4Z1BmWnRCRUZwUWx0a2laNldqYXBVMDRjRzN0RlRWcUNWSUw5WjdoSDIx0gGyAUFVX3lxTFBnb3d0bkM2UkJKaEN3OFBBT1Q5ZmFrZmloTjZBTVlZdEhEQ3ItRV82RVZkb0ttSFMzTkRBeldZdXdZR0tSM25zS2I5UHN0Z0VnWEJrZXYyUDB0bElSRHBwSUdxSVVVT3hxNjNOVE8tTWZrQ1IzZWVBTGNmVDNOaWk2bmhLcUdVWVQxdnFhZTJiemxwWTJUam1QTVViS25LNzgwWW9VR2dTaFBKTUpmYkFWMUE?oc=5",
+        "source": "Daily Sabah",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T12:13:00Z",
+        "title": "Yemen airstrikes wound 15 as power plant burns, cargo ship hijacked | Daily Sabah - Daily Sabah"
       }
     ],
     "first_seen": "2026-11-28T21:51:57Z",
-    "last_updated": "2026-11-28T21:52:13Z",
+    "last_updated": "2026-11-29T03:12:52Z",
     "verification_issue": 501,
     "verdict": null,
     "published_in": [],
@@ -723,7 +826,7 @@
     "summary": "dikGAZETE reports that the US carried out an air strike on a cargo ship attempting to break a blockade. No vessel name, date, damage or casualty details are given.",
     "official_source_cited": null,
     "conflicting": false,
-    "confidence": 0.4,
+    "confidence": 0.5,
     "vessel_name": null,
     "imo": null,
     "flag": null,
@@ -748,10 +851,19 @@
         "kind": "media",
         "published_at": "2026-11-27T19:23:00Z",
         "title": "ABD, Ablukayı Aşmaya Çalışan Yük Gemisine Hava Saldırısı Düzenledi - dikGAZETE.com"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aaVFVVjk0TUVMbUZfRGhRcmIxUnVoeGZ1aXVSWWpMeHZLNVhFdl9sdXcyOG0zNDNfQUZnaVpiTEprTzZuQlFuTkpKb3ViX1dGNWc?oc=5",
+        "source": "Iran International",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-27T17:23:05Z",
+        "title": "وزارة الحرب الأميركية: استهداف سفينة حاولت خرق الحصار البحري المفروض على إيران - Iran International"
       }
     ],
     "first_seen": "2026-11-28T21:52:13Z",
-    "last_updated": "2026-11-28T21:52:13Z",
+    "last_updated": "2026-11-29T03:12:51Z",
     "verification_issue": 504,
     "verdict": null,
     "published_in": [],
@@ -1791,10 +1903,28 @@
         "kind": "media",
         "published_at": "2026-11-27T11:05:20Z",
         "title": "Russia Drone-Strikes Two Foreign Bulk Carriers Near Odesa - Data Portuaria"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQdXNNTXhXSlNnS0h0emtHR0xoVGxBa3VPUnJtNTNiSmRiLVRZVmQwU0RmT0VIRE41SkZTaVFRVzAydUotNDhiRHlCMW43aDU2ZklIemZtV2RtTGJTVTB2TUx2N0RlRVdad0xaMjZ6azVPU3htNTdyYXZyUkdyczhGZGFmb0ZVYmg4bVgzLTM3WmdTMFdheFJxNWRTQ1ViZmFmRXhUaDBuLUJfM2ljSVhPeE1lemRZTjNvT2hQNVFQdHRiblU4ZzQzdE1jQ3djVWJnYTBLZ1o0UDdPZ28xQTdYYUVKeGtFOHdLZVZ6T2k0U05JR1ZvX3QtZGd6bXJDb1hFaHFFU2RKMy1OZHU0R3RqdmR4dVNuT1c1NVNfTzFSeVNRSHN2RVItb2RtNzhtOUh3aFBHMUN4VWRMbDhocGxtaFYyYllDLWVucWktUFN2dGFDMTJQbkQzLXBFT1NuOXFyUTAyNg?oc=5",
+        "source": "صوت الإمارات",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T18:47:24Z",
+        "title": "وزارة الدفاع الروسية تعلن استهداف سفينة تحمل شحنة عسكرية في البحر الأسود - صوت الإمارات"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaXZoVWZqRmZPaXZrck55S3hZWGZTVmxwU2VWLWJmUnExYWJYMVZmbFVpMnRIcVFhT3h4bHRCZGZyeVA4WHFhVEp2TkVwYmNwZU9Zei1UYzc2NkItb2xoM19BVHh2RDNwb212azhRVWdkUzZhMzhOcVQxeUJVOTRRRGVjbEl2TE9nU09tQ2dxdU5XRFNLVDVsNElFaXN0SURZVHNwOVplZHpCbkoyblF2ajJfalB6Zjd4SnlZU0ZjX1gzamdOS0RhWEJVTXI5V1pYenJlTTdxbw?oc=5",
+        "source": "Business Upturn",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T17:25:32Z",
+        "title": "Russia says it struck Kyiv power infrastructure and a military cargo ship in Black Sea - Business Upturn"
       }
     ],
     "first_seen": "2026-11-26T13:04:41Z",
-    "last_updated": "2026-11-28T21:52:16Z",
+    "last_updated": "2026-11-29T03:12:48Z",
     "verification_issue": 487,
     "verdict": null,
     "published_in": [],
@@ -8045,7 +8175,7 @@
       }
     ],
     "first_seen": "2026-11-24T04:57:12Z",
-    "last_updated": "2026-11-24T04:57:32Z",
+    "last_updated": "2026-11-29T03:12:52Z",
     "verification_issue": 464,
     "verdict": null,
     "published_in": [],
