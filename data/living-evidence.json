@@ -22395,6 +22395,94 @@
           ]
         }
       ]
+    },
+    "INC-20261117-004": {
+      "casualties": {
+        "status": "unknown",
+        "deaths": null,
+        "nationalities": []
+      },
+      "human_impact": {
+        "missing": {
+          "count": 1,
+          "as_of": "2026-11-20",
+          "sources": [
+            {
+              "url": "https://www.thehindu.com/news/national/one-indian-seafarer-of-lpg-ship-still-missing/article71725616.ece",
+              "source": "The Hindu, 20 November 2026: one Indian third officer unaccounted for"
+            },
+            {
+              "url": "https://newsonair.gov.in/india-condemns-attack-on-lpg-tanker-in-strait-of-hormuz-21-nationals-rescued-1-missin/",
+              "source": "Akashvani News, 17 November 2026, quoting India's Ministry of External Affairs: one Indian national missing"
+            }
+          ]
+        },
+        "injured": {
+          "count": 2,
+          "as_of": "2026-11-18",
+          "sources": [
+            {
+              "url": "https://newsonair.gov.in/india-condemns-attack-on-lpg-tanker-in-strait-of-hormuz-21-nationals-rescued-1-missin/",
+              "source": "Akashvani News, 17 November 2026, quoting India's Ministry of External Affairs: two injured Indian crew admitted to hospital"
+            },
+            {
+              "url": "https://www.worldports.org/lpg-tanker-fire-brought-under-control-in-the-strait-of-hormuz/",
+              "source": "World Ports Organization, 20 November 2026: two injured sailors taken to Khasab Hospital"
+            }
+          ]
+        }
+      },
+      "verification": {
+        "status": "verified",
+        "checked_at": "2026-11-29T11:50:00Z",
+        "vessel_name": "TARA GAS",
+        "imo": "9290270",
+        "date_utc": "2026-11-17",
+        "vessel_type": "LPG carrier",
+        "region": "Strait of Hormuz",
+        "location_text": "About eight nautical miles north north east of Khasab, Oman",
+        "attack_type": "Missile strike",
+        "date_note": "TARA GAS was struck twice. Riviera Maritime Media and UKMTO place the first strike at about 19:30 UTC on 16 November and the second at about 07:00 UTC on 17 November. India's directorate of maritime administration described both attacks as taking place on 17 November, local date. This record covers the second strike, which forced the crew to abandon the vessel.",
+        "summary": "TARA GAS, a Panama flagged LPG carrier of 53,208 deadweight (IMO 9290270) with 25 crew, was struck twice in the Strait of Hormuz. The first missile hit late on 16 November 2026 breached the hull above the waterline and started a fire, and all crew were safe after it. A second strike at about 07:00 UTC on 17 November, about eight nautical miles north north east of Khasab, Oman, set the vessel ablaze. The master ordered the crew to abandon ship and they jumped into the water because the lifeboats were inaccessible; 24 were rescued and taken to Oman, two injured crew were treated at Khasab hospital, and one Indian third officer remained missing on 20 November 2026. No death has been confirmed.",
+        "sources": [
+          {
+            "url": "https://www.rivieramm.com/news-content-hub/11-injured-one-missing-from-adnoc-tanker-following-strike-in-strait-of-hormuz-90615",
+            "source": "Riviera Maritime Media, 18 November 2026, on the two strikes on TARA GAS"
+          },
+          {
+            "url": "https://newsonair.gov.in/india-condemns-attack-on-lpg-tanker-in-strait-of-hormuz-21-nationals-rescued-1-missin/",
+            "source": "Akashvani News, 17 November 2026, quoting India's Ministry of External Affairs"
+          },
+          {
+            "url": "https://www.thehindu.com/news/national/one-indian-seafarer-of-lpg-ship-still-missing/article71725616.ece",
+            "source": "The Hindu, 20 November 2026"
+          },
+          {
+            "url": "https://www.worldports.org/lpg-tanker-fire-brought-under-control-in-the-strait-of-hormuz/",
+            "source": "World Ports Organization, 20 November 2026: IMO 9290270, one crew member still missing"
+          }
+        ]
+      },
+      "updates": [
+        {
+          "at": "2026-11-29T11:50:00Z",
+          "text": "The 17 November record carried an earlier and incomplete casualty line that all 24 Indian seafarers were safe. The confirmed position is that 24 of the 25 crew were rescued and one Indian third officer was still unaccounted for on 20 November 2026, with two Indian crew injured. No death has been confirmed, so the death count stays unknown rather than zero. Crew nationality figures conflict: India's Ministry of External Affairs said 24 Indian nationals were aboard, while The Hindu reported 21 Indian crew with a Ukrainian master. The first strike on the same vessel, about 19:30 UTC on 16 November, is a separate attack and is not merged into this record.",
+          "sources": [
+            {
+              "url": "https://www.thehindu.com/news/national/one-indian-seafarer-of-lpg-ship-still-missing/article71725616.ece",
+              "source": "The Hindu, 20 November 2026"
+            },
+            {
+              "url": "https://newsonair.gov.in/india-condemns-attack-on-lpg-tanker-in-strait-of-hormuz-21-nationals-rescued-1-missin/",
+              "source": "Akashvani News, 17 November 2026"
+            },
+            {
+              "url": "https://www.rivieramm.com/news-content-hub/11-injured-one-missing-from-adnoc-tanker-following-strike-in-strait-of-hormuz-90615",
+              "source": "Riviera Maritime Media, 18 November 2026"
+            }
+          ]
+        }
+      ]
     }
   },
   "audit": [
@@ -46783,6 +46871,101 @@
             {
               "url": "https://www.arabnews.com/middle-east/body-of-jordanian-sailor-missing-after-tanker-attack-found-off-uae-coast-3014161",
               "source": "Arab News, 26 November 2026"
+            },
+            {
+              "url": "https://www.rivieramm.com/news-content-hub/11-injured-one-missing-from-adnoc-tanker-following-strike-in-strait-of-hormuz-90615",
+              "source": "Riviera Maritime Media, 18 November 2026"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "comment_id": 7255223177,
+      "comment_url": "https://github.com/iMariner/maritime-security-tracker/issues/38#issuecomment-7255223177",
+      "author": "iMariner",
+      "received_at": "2026-11-29T11:36:08Z",
+      "incident_id": "INC-20261117-004",
+      "before": {},
+      "change": {
+        "incident_id": "INC-20261117-004",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-11-29T11:50:00Z",
+          "vessel_name": "TARA GAS",
+          "imo": "9290270",
+          "date_utc": "2026-11-17",
+          "vessel_type": "LPG carrier",
+          "region": "Strait of Hormuz",
+          "location_text": "About eight nautical miles north north east of Khasab, Oman",
+          "attack_type": "Missile strike",
+          "date_note": "TARA GAS was struck twice. Riviera Maritime Media and UKMTO place the first strike at about 19:30 UTC on 16 November and the second at about 07:00 UTC on 17 November. India's directorate of maritime administration described both attacks as taking place on 17 November, local date. This record covers the second strike, which forced the crew to abandon the vessel.",
+          "summary": "TARA GAS, a Panama flagged LPG carrier of 53,208 deadweight (IMO 9290270) with 25 crew, was struck twice in the Strait of Hormuz. The first missile hit late on 16 November 2026 breached the hull above the waterline and started a fire, and all crew were safe after it. A second strike at about 07:00 UTC on 17 November, about eight nautical miles north north east of Khasab, Oman, set the vessel ablaze. The master ordered the crew to abandon ship and they jumped into the water because the lifeboats were inaccessible; 24 were rescued and taken to Oman, two injured crew were treated at Khasab hospital, and one Indian third officer remained missing on 20 November 2026. No death has been confirmed.",
+          "sources": [
+            {
+              "url": "https://www.rivieramm.com/news-content-hub/11-injured-one-missing-from-adnoc-tanker-following-strike-in-strait-of-hormuz-90615",
+              "source": "Riviera Maritime Media, 18 November 2026, on the two strikes on TARA GAS"
+            },
+            {
+              "url": "https://newsonair.gov.in/india-condemns-attack-on-lpg-tanker-in-strait-of-hormuz-21-nationals-rescued-1-missin/",
+              "source": "Akashvani News, 17 November 2026, quoting India's Ministry of External Affairs"
+            },
+            {
+              "url": "https://www.thehindu.com/news/national/one-indian-seafarer-of-lpg-ship-still-missing/article71725616.ece",
+              "source": "The Hindu, 20 November 2026"
+            },
+            {
+              "url": "https://www.worldports.org/lpg-tanker-fire-brought-under-control-in-the-strait-of-hormuz/",
+              "source": "World Ports Organization, 20 November 2026: IMO 9290270, one crew member still missing"
+            }
+          ]
+        },
+        "casualties": {
+          "status": "unknown",
+          "deaths": null,
+          "nationalities": []
+        },
+        "human_impact": {
+          "missing": {
+            "count": 1,
+            "as_of": "2026-11-20",
+            "sources": [
+              {
+                "url": "https://www.thehindu.com/news/national/one-indian-seafarer-of-lpg-ship-still-missing/article71725616.ece",
+                "source": "The Hindu, 20 November 2026: one Indian third officer unaccounted for"
+              },
+              {
+                "url": "https://newsonair.gov.in/india-condemns-attack-on-lpg-tanker-in-strait-of-hormuz-21-nationals-rescued-1-missin/",
+                "source": "Akashvani News, 17 November 2026, quoting India's Ministry of External Affairs: one Indian national missing"
+              }
+            ]
+          },
+          "injured": {
+            "count": 2,
+            "as_of": "2026-11-18",
+            "sources": [
+              {
+                "url": "https://newsonair.gov.in/india-condemns-attack-on-lpg-tanker-in-strait-of-hormuz-21-nationals-rescued-1-missin/",
+                "source": "Akashvani News, 17 November 2026, quoting India's Ministry of External Affairs: two injured Indian crew admitted to hospital"
+              },
+              {
+                "url": "https://www.worldports.org/lpg-tanker-fire-brought-under-control-in-the-strait-of-hormuz/",
+                "source": "World Ports Organization, 20 November 2026: two injured sailors taken to Khasab Hospital"
+              }
+            ]
+          }
+        },
+        "update": {
+          "at": "2026-11-29T11:50:00Z",
+          "text": "The 17 November record carried an earlier and incomplete casualty line that all 24 Indian seafarers were safe. The confirmed position is that 24 of the 25 crew were rescued and one Indian third officer was still unaccounted for on 20 November 2026, with two Indian crew injured. No death has been confirmed, so the death count stays unknown rather than zero. Crew nationality figures conflict: India's Ministry of External Affairs said 24 Indian nationals were aboard, while The Hindu reported 21 Indian crew with a Ukrainian master. The first strike on the same vessel, about 19:30 UTC on 16 November, is a separate attack and is not merged into this record.",
+          "sources": [
+            {
+              "url": "https://www.thehindu.com/news/national/one-indian-seafarer-of-lpg-ship-still-missing/article71725616.ece",
+              "source": "The Hindu, 20 November 2026"
+            },
+            {
+              "url": "https://newsonair.gov.in/india-condemns-attack-on-lpg-tanker-in-strait-of-hormuz-21-nationals-rescued-1-missin/",
+              "source": "Akashvani News, 17 November 2026"
             },
             {
               "url": "https://www.rivieramm.com/news-content-hub/11-injured-one-missing-from-adnoc-tanker-following-strike-in-strait-of-hormuz-90615",
