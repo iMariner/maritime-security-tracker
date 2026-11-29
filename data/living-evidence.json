@@ -22346,7 +22346,7 @@
       },
       "verification": {
         "status": "verified",
-        "checked_at": "2026-11-29T11:42:00Z",
+        "checked_at": "2026-11-29T11:35:00Z",
         "vessel_name": "NAVIG8 MESSI",
         "imo": "9482859",
         "date_utc": "2026-11-17",
@@ -22379,6 +22379,24 @@
         {
           "at": "2026-11-29T11:42:00Z",
           "text": "ADNOC Logistics and Services confirmed on 26 November 2026 that the crew member missing since the 17 November attack on its vessel was a Jordanian national and had been found dead, after the UAE Coast Guard recovered his body off Ras Al-Khaimah; Jordan's foreign ministry gave the nationality. Eleven crew were injured, with nine discharged from hospital and two still in care. On 18 November India's shipping minister had said the whole crew of NAVIG8 MESSI were safe with no serious injuries, which the owner's statements and the Jordanian account contradict. The attack date is recorded as 17 November, the date used by the owner and by UKMTO in its report.",
+          "sources": [
+            {
+              "url": "https://www.adnocls.ae/en/news-and-media/press-releases/2026/26-november-update",
+              "source": "ADNOC Logistics & Services statement, 26 November 2026"
+            },
+            {
+              "url": "https://www.arabnews.com/middle-east/body-of-jordanian-sailor-missing-after-tanker-attack-found-off-uae-coast-3014161",
+              "source": "Arab News, 26 November 2026"
+            },
+            {
+              "url": "https://www.rivieramm.com/news-content-hub/11-injured-one-missing-from-adnoc-tanker-following-strike-in-strait-of-hormuz-90615",
+              "source": "Riviera Maritime Media, 18 November 2026"
+            }
+          ]
+        },
+        {
+          "at": "2026-11-29T11:39:00Z",
+          "text": "Review timestamp corrected: the first submission recorded a checked_at of 11:42 UTC, after the comment was posted. The actual review and posting time was 11:35 UTC. The verified identity, attack date, casualty count, nationalities and sources are unchanged. ADNOC Logistics and Services confirmed on 26 November 2026 that the crew member missing since the 17 November attack on its vessel was a Jordanian national and had been found dead, after the UAE Coast Guard recovered his body off Ras Al-Khaimah; Jordan's foreign ministry gave the nationality. Eleven crew were injured, with nine discharged from hospital and two still in care. On 18 November India's shipping minister had said the whole crew of NAVIG8 MESSI were safe with no serious injuries, which the owner's statements and the Jordanian account contradict. The attack date is recorded as 17 November, the date used by the owner and by UKMTO in its report.",
           "sources": [
             {
               "url": "https://www.adnocls.ae/en/news-and-media/press-releases/2026/26-november-update",
@@ -47083,6 +47101,212 @@
             {
               "url": "https://www.seatrade-maritime.com/security/seafarers-injured-as-two-vessels-struck-in-black-sea-off-bulgaria",
               "source": "Seatrade Maritime News, 17 November 2026"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "comment_id": 7255256955,
+      "comment_url": "https://github.com/iMariner/maritime-security-tracker/issues/38#issuecomment-7255256955",
+      "author": "iMariner",
+      "received_at": "2026-11-29T11:39:07Z",
+      "incident_id": "INC-20261118-001",
+      "before": {
+        "casualties": {
+          "status": "confirmed",
+          "deaths": 1,
+          "sources": [
+            {
+              "url": "https://www.adnocls.ae/en/news-and-media/press-releases/2026/26-november-update",
+              "source": "ADNOC Logistics & Services statement, 26 November 2026: Jordanian crew member found deceased"
+            },
+            {
+              "url": "https://www.arabnews.com/middle-east/body-of-jordanian-sailor-missing-after-tanker-attack-found-off-uae-coast-3014161",
+              "source": "Arab News, 26 November 2026, citing Jordan's foreign ministry and Petra"
+            }
+          ],
+          "nationalities": [
+            {
+              "nationality": "Jordanian",
+              "status": "confirmed",
+              "deaths": 1,
+              "sources": [
+                {
+                  "url": "https://www.adnocls.ae/en/news-and-media/press-releases/2026/26-november-update",
+                  "source": "ADNOC Logistics & Services statement, 26 November 2026: Jordanian crew member"
+                },
+                {
+                  "url": "https://www.arabnews.com/middle-east/body-of-jordanian-sailor-missing-after-tanker-attack-found-off-uae-coast-3014161",
+                  "source": "Arab News, 26 November 2026, citing Jordan's foreign ministry and Petra"
+                }
+              ]
+            }
+          ]
+        },
+        "human_impact": {
+          "injured": {
+            "count": 11,
+            "as_of": "2026-11-26",
+            "sources": [
+              {
+                "url": "https://www.adnocls.ae/en/news-and-media/press-releases/2026/26-november-update",
+                "source": "ADNOC Logistics & Services statement, 26 November 2026: eleven injured, nine discharged, two in care"
+              },
+              {
+                "url": "https://www.khaleejtimes.com/uae/uae-adnoc-confirms-missing-crew-member-dead-strait-of-hormuz-vessel-attack",
+                "source": "Khaleej Times, 26 November 2026"
+              }
+            ]
+          }
+        },
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-11-29T11:42:00Z",
+          "vessel_name": "NAVIG8 MESSI",
+          "imo": "9482859",
+          "date_utc": "2026-11-17",
+          "vessel_type": "Product tanker",
+          "region": "Strait of Hormuz",
+          "location_text": "About 13 nautical miles north of Khasab, Oman",
+          "attack_type": "Projectile strike, weapon not identified",
+          "date_note": "ADNOC Logistics and Services dates the attack 17 November 2026, the evening it happened. UKMTO warning 211-26 was issued on 18 November as a time-late report, and some outlets date the attack 18 November.",
+          "summary": "NAVIG8 MESSI, a 75,618 deadweight product tanker commercially managed by ADNOC Logistics and Services, was hit by an unknown projectile about 13 nautical miles north of Khasab, Oman on the evening of 17 November 2026 while transiting the Strait of Hormuz outbound. The crew abandoned the vessel and a fire on board was later put out. ADNOC L&S said 11 crew were injured and one was missing; on 26 November 2026 the company confirmed that the missing man, a Jordanian crew member, had been found dead. Nine of the 11 injured had left hospital by then and two remained in medical care.",
+          "sources": [
+            {
+              "url": "https://www.adnocls.ae/en/news-and-media/press-releases/2026/26-november-update",
+              "source": "ADNOC Logistics & Services statement, 26 November 2026"
+            },
+            {
+              "url": "https://www.rivieramm.com/news-content-hub/11-injured-one-missing-from-adnoc-tanker-following-strike-in-strait-of-hormuz-90615",
+              "source": "Riviera Maritime Media, 18 November 2026, citing Vanguard Tech and UKMTO warning 211"
+            },
+            {
+              "url": "https://www.seatrade-maritime.com/security/one-missing-11-injured-in-attack-on-adnoc-tanker-in-hormuz",
+              "source": "Seatrade Maritime News, November 2026"
+            },
+            {
+              "url": "https://www.arabnews.com/middle-east/body-of-jordanian-sailor-missing-after-tanker-attack-found-off-uae-coast-3014161",
+              "source": "Arab News, 26 November 2026, citing Jordan's foreign ministry and the Petra agency"
+            }
+          ]
+        },
+        "updates": [
+          {
+            "at": "2026-11-29T11:42:00Z",
+            "text": "ADNOC Logistics and Services confirmed on 26 November 2026 that the crew member missing since the 17 November attack on its vessel was a Jordanian national and had been found dead, after the UAE Coast Guard recovered his body off Ras Al-Khaimah; Jordan's foreign ministry gave the nationality. Eleven crew were injured, with nine discharged from hospital and two still in care. On 18 November India's shipping minister had said the whole crew of NAVIG8 MESSI were safe with no serious injuries, which the owner's statements and the Jordanian account contradict. The attack date is recorded as 17 November, the date used by the owner and by UKMTO in its report.",
+            "sources": [
+              {
+                "url": "https://www.adnocls.ae/en/news-and-media/press-releases/2026/26-november-update",
+                "source": "ADNOC Logistics & Services statement, 26 November 2026"
+              },
+              {
+                "url": "https://www.arabnews.com/middle-east/body-of-jordanian-sailor-missing-after-tanker-attack-found-off-uae-coast-3014161",
+                "source": "Arab News, 26 November 2026"
+              },
+              {
+                "url": "https://www.rivieramm.com/news-content-hub/11-injured-one-missing-from-adnoc-tanker-following-strike-in-strait-of-hormuz-90615",
+                "source": "Riviera Maritime Media, 18 November 2026"
+              }
+            ]
+          }
+        ]
+      },
+      "change": {
+        "incident_id": "INC-20261118-001",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-11-29T11:35:00Z",
+          "vessel_name": "NAVIG8 MESSI",
+          "imo": "9482859",
+          "date_utc": "2026-11-17",
+          "vessel_type": "Product tanker",
+          "region": "Strait of Hormuz",
+          "location_text": "About 13 nautical miles north of Khasab, Oman",
+          "attack_type": "Projectile strike, weapon not identified",
+          "date_note": "ADNOC Logistics and Services dates the attack 17 November 2026, the evening it happened. UKMTO warning 211-26 was issued on 18 November as a time-late report, and some outlets date the attack 18 November.",
+          "summary": "NAVIG8 MESSI, a 75,618 deadweight product tanker commercially managed by ADNOC Logistics and Services, was hit by an unknown projectile about 13 nautical miles north of Khasab, Oman on the evening of 17 November 2026 while transiting the Strait of Hormuz outbound. The crew abandoned the vessel and a fire on board was later put out. ADNOC L&S said 11 crew were injured and one was missing; on 26 November 2026 the company confirmed that the missing man, a Jordanian crew member, had been found dead. Nine of the 11 injured had left hospital by then and two remained in medical care.",
+          "sources": [
+            {
+              "url": "https://www.adnocls.ae/en/news-and-media/press-releases/2026/26-november-update",
+              "source": "ADNOC Logistics & Services statement, 26 November 2026"
+            },
+            {
+              "url": "https://www.rivieramm.com/news-content-hub/11-injured-one-missing-from-adnoc-tanker-following-strike-in-strait-of-hormuz-90615",
+              "source": "Riviera Maritime Media, 18 November 2026, citing Vanguard Tech and UKMTO warning 211"
+            },
+            {
+              "url": "https://www.seatrade-maritime.com/security/one-missing-11-injured-in-attack-on-adnoc-tanker-in-hormuz",
+              "source": "Seatrade Maritime News, November 2026"
+            },
+            {
+              "url": "https://www.arabnews.com/middle-east/body-of-jordanian-sailor-missing-after-tanker-attack-found-off-uae-coast-3014161",
+              "source": "Arab News, 26 November 2026, citing Jordan's foreign ministry and the Petra agency"
+            }
+          ]
+        },
+        "casualties": {
+          "status": "confirmed",
+          "deaths": 1,
+          "sources": [
+            {
+              "url": "https://www.adnocls.ae/en/news-and-media/press-releases/2026/26-november-update",
+              "source": "ADNOC Logistics & Services statement, 26 November 2026: Jordanian crew member found deceased"
+            },
+            {
+              "url": "https://www.arabnews.com/middle-east/body-of-jordanian-sailor-missing-after-tanker-attack-found-off-uae-coast-3014161",
+              "source": "Arab News, 26 November 2026, citing Jordan's foreign ministry and Petra"
+            }
+          ],
+          "nationalities": [
+            {
+              "nationality": "Jordanian",
+              "status": "confirmed",
+              "deaths": 1,
+              "sources": [
+                {
+                  "url": "https://www.adnocls.ae/en/news-and-media/press-releases/2026/26-november-update",
+                  "source": "ADNOC Logistics & Services statement, 26 November 2026: Jordanian crew member"
+                },
+                {
+                  "url": "https://www.arabnews.com/middle-east/body-of-jordanian-sailor-missing-after-tanker-attack-found-off-uae-coast-3014161",
+                  "source": "Arab News, 26 November 2026, citing Jordan's foreign ministry and Petra"
+                }
+              ]
+            }
+          ]
+        },
+        "human_impact": {
+          "injured": {
+            "count": 11,
+            "as_of": "2026-11-26",
+            "sources": [
+              {
+                "url": "https://www.adnocls.ae/en/news-and-media/press-releases/2026/26-november-update",
+                "source": "ADNOC Logistics & Services statement, 26 November 2026: eleven injured, nine discharged, two in care"
+              },
+              {
+                "url": "https://www.khaleejtimes.com/uae/uae-adnoc-confirms-missing-crew-member-dead-strait-of-hormuz-vessel-attack",
+                "source": "Khaleej Times, 26 November 2026"
+              }
+            ]
+          }
+        },
+        "update": {
+          "at": "2026-11-29T11:39:00Z",
+          "text": "Review timestamp corrected: the first submission recorded a checked_at of 11:42 UTC, after the comment was posted. The actual review and posting time was 11:35 UTC. The verified identity, attack date, casualty count, nationalities and sources are unchanged. ADNOC Logistics and Services confirmed on 26 November 2026 that the crew member missing since the 17 November attack on its vessel was a Jordanian national and had been found dead, after the UAE Coast Guard recovered his body off Ras Al-Khaimah; Jordan's foreign ministry gave the nationality. Eleven crew were injured, with nine discharged from hospital and two still in care. On 18 November India's shipping minister had said the whole crew of NAVIG8 MESSI were safe with no serious injuries, which the owner's statements and the Jordanian account contradict. The attack date is recorded as 17 November, the date used by the owner and by UKMTO in its report.",
+          "sources": [
+            {
+              "url": "https://www.adnocls.ae/en/news-and-media/press-releases/2026/26-november-update",
+              "source": "ADNOC Logistics & Services statement, 26 November 2026"
+            },
+            {
+              "url": "https://www.arabnews.com/middle-east/body-of-jordanian-sailor-missing-after-tanker-attack-found-off-uae-coast-3014161",
+              "source": "Arab News, 26 November 2026"
+            },
+            {
+              "url": "https://www.rivieramm.com/news-content-hub/11-injured-one-missing-from-adnoc-tanker-following-strike-in-strait-of-hormuz-90615",
+              "source": "Riviera Maritime Media, 18 November 2026"
             }
           ]
         }
