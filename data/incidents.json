@@ -1,5 +1,46 @@
 [
   {
+    "region": "Black Sea",
+    "date_utc": "2026-11-29T15:34:35Z",
+    "summary": "A Romanian outlet reports that a Russian vessel ran aground near Sozopol on Bulgaria's coast after it had been attacked by Ukrainian drones. No vessel name, date, damage details or casualties are given.",
+    "official_source_cited": null,
+    "conflicting": false,
+    "confidence": 0.5,
+    "vessel_name": null,
+    "imo": null,
+    "flag": "Russia",
+    "vessel_type": "other",
+    "vessel_category": "merchant",
+    "lat": 43.0,
+    "lon": 28.3,
+    "location_text": "near Sozopol, Bulgarian coast, Black Sea",
+    "attack_type": "drone (UAV)",
+    "damage": "vessel ran aground after being attacked",
+    "casualties": null,
+    "attribution_claimed": "Ukraine (Ukrainian drones, per the report)",
+    "independent_evidence": false,
+    "date_approx": true,
+    "id": "INC-20261129-009",
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeVM2UkdUcTFzWm5FTFFTQkJLendrbGpjTEtWT1l4ZVZkWllQNy13X3JWb1hORDRyeHVHa29Ed0dwUWc3WTltMWdaeDQtTUY1OEtOTGVJTGd5RHhkYVlwSFowajFmVU5PVndiUXliU05pZFdNeFR2cG9qcXozTmsyUWxPQWYwX3VNMjRSM240eFVadlluSXFLVGJBX3VUd2t2SExHTG96bU9wTmxPMGxxTVA1RDBxMnBZeFhQaHM2b0dzQ3FKMDFRQmdFVUV2STBGX0RmUDRB0gHbAUFVX3lxTE8wM1gzWi01Xy1qMTUtWU1rNEtRdnhaMFVJQ2kzU3gyZzlBTXFGSFlSYno0MGd1a0k4cms5OW8xZGVWRnZyMTV0X2NSdk9ENlNJdzU3cFNacUFXMkN6Ry1WR1dlNEY2TjBaaWpibFhRYzhzb0MtWnh4TXNZcDZiTGZBa3lBTG5OWW1scDBIZ1dZamQ4VjZPeDhnUUhYbzhqQ29sSmxFQWZWSmt1a0lDRjk0YXFhWTBOZUtfRmJPWElOS2VQTnJuOHJ5Wjc2YzlEWDRLc0RwdFhxTXE1TQ?oc=5",
+        "source": "Aktual24",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-29T15:34:35Z",
+        "title": "O navă rusească a eșuat în apropierea coastelor Bulgariei, lângă Sozopol. Nava fusese atacată de drone ucrainene – VIDEO - Aktual24"
+      }
+    ],
+    "first_seen": "2026-11-29T20:50:32Z",
+    "last_updated": "2026-11-29T20:50:32Z",
+    "verification_issue": 514,
+    "verdict": null,
+    "published_in": [],
+    "status": "claimed",
+    "position_approx": true
+  },
+  {
     "region": "Strait of Hormuz",
     "date_utc": "2026-11-29",
     "summary": "A headline reports that an oil tanker caught fire in the Strait of Hormuz while Iran claimed to have shot down a drone. No vessel name, date, cause or casualty details are given.",
@@ -197,10 +238,19 @@
         "kind": "media",
         "published_at": "2026-11-29T09:21:23Z",
         "title": "US drone struck fishing vessel in Hormuz, Iran claims - The Daily Tribunal"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVVpLLWVZX0FicEZocXNhQzY2aFREZ1ZGQXpNT2hrTW9iLXZoX0doQnZ2azVBRlZ5SE53aU91YzNtOEptQ1Y2S016eW9xUkdrVFBMTkVCbXBZbUxnb3NsRTRTOFNyYnY3b2ZrbklVUzBkeW92MDZnX2xzX0Yxb1Z4cmhYYkEzVnFjeWFzblY1UWhrQQ?oc=5",
+        "source": "The New Region",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-29T07:26:03Z",
+        "title": "Iran says US drone struck vessel in Strait of Hormuz - The New Region"
       }
     ],
     "first_seen": "2026-11-29T12:28:56Z",
-    "last_updated": "2026-11-29T12:29:16Z",
+    "last_updated": "2026-11-29T20:50:40Z",
     "verification_issue": 507,
     "verdict": null,
     "published_in": [],
@@ -241,20 +291,21 @@
       }
     ],
     "first_seen": "2026-11-29T12:28:56Z",
-    "last_updated": "2026-11-29T12:28:56Z",
+    "last_updated": "2026-11-29T20:50:41Z",
     "verification_issue": 508,
     "verdict": null,
     "published_in": [],
-    "status": "claimed",
-    "position_approx": true
+    "status": "merged",
+    "position_approx": true,
+    "merged_into": "INC-20261129-006"
   },
   {
     "region": "Black Sea",
     "date_utc": "2026-11-29",
-    "summary": "Russia's defence ministry said its drones struck a dry cargo ship in the Black Sea 93 km south-west of Odesa overnight, claiming it was carrying dual-use cargo for Ukraine's armed forces. No vessel name, damage assessment or casualty details were given, and the claim is not independently confirmed.",
+    "summary": "Russia's defence ministry claimed its drones struck a dry cargo ship in the Black Sea about 93 km south-west of Odesa overnight, saying it carried dual-use cargo for Ukraine's armed forces. No vessel name, damage assessment or casualties were given, and the claim is not independently confirmed.",
     "official_source_cited": null,
     "conflicting": false,
-    "confidence": 0.6,
+    "confidence": 0.7,
     "vessel_name": null,
     "imo": null,
     "flag": null,
@@ -287,15 +338,79 @@
         "kind": "media",
         "published_at": "2026-11-29T05:23:48+00:00",
         "title": null
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkbmVodnM5VllZdEtzanJYQUgxOGlhVktlZHZhTjFKNmJwZGtsR0lHemRfMDFpcXRhcnE5MGYtaFJuR0ZucHdTZU1MTEEtRDhqTi1COHdoeGl3Z01xQzBv?oc=5",
+        "source": "المصري اليوم",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-29T16:12:00Z",
+        "title": "روسيا تعلن استهداف سفينة شحن تنقل إمدادات عسكرية إلى أوكرانيا - المصري اليوم"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNV0gwUVgtRVo1MTRZam1YbnhhUldOdDk0VjM5dFNkY243VWxKdWE2bTRuNEh6bDVGcXRSaE1OS2VjRngzZV9KeWNUR1JlQ3BEUDF2V3d5NUVIM2ZYSnI4OG93MW9tcTBISFBuRzNrTTlNN2Z1Vy00aFJxb21DYjR1bGZqU1BJUDhwTEZnTE9LS3RqUV93cTJ2WWtmSmQ1NjMxX0lBMmVoYVZvRVdXeklGclZ5aWdwMmF6RjdnTUR2Z0xicHR5X0dYQjhIdlFaNlE?oc=5",
+        "source": "Apa.az",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-29T15:43:00Z",
+        "title": "Russian Defense Ministry: Ship carrying military cargo for Ukraine struck by drones in Black Sea - Apa.az"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQWlwZTNibnVhbnFQQ1p0cm5PV20welVjUEZDbkRrRVdOMzJlckRMQUdYNnQ1Tmo0NUxlc2wxMmoxY2FmRnc2blE1YW90MjFnZDc4aEV4bkJZdWpVWHZpRko2aFZOVGs5M2lzaFNFdnhDd0JSSUFwWkE1YnFLaU1VMXpqWVRGLTNfR3dMNUFFVFBMX2wzWUJJNGtIZw?oc=5",
+        "source": "prospect.com.ru",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-29T15:23:52Z",
+        "title": "Российские войска ударили по сухогрузу в Чёрном море - prospect.com.ru"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBSbDE4dVJsWnpQdHBPS24tT0RORlZxVVI4WjJsMjl0WnZwN0tqQTd2VnhoZ3Znc3NqLXI1d3VwbEFCLUlNcmFr?oc=5",
+        "source": "صدى البلد",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-29T14:48:00Z",
+        "title": "تنقل إمدادات عسكرية لأوكرانيا.. استهداف سفينة شحن بالبحر الأسود - صدى البلد"
+      },
+      {
+        "url": "https://t.me/mod_russia/69453",
+        "source": "Russian Ministry of Defence",
+        "source_type": "telegram",
+        "side": "ru",
+        "kind": "official",
+        "published_at": "2026-11-29T14:14:55+00:00",
+        "title": null
+      },
+      {
+        "url": "https://t.me/rian_ru/350669",
+        "source": "RIA Novosti",
+        "source_type": "telegram",
+        "side": "ru",
+        "kind": "media",
+        "published_at": "2026-11-29T14:10:10+00:00",
+        "title": null
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcnF6T19Kc1Q1c3ctNVdjYXAyY01CWW5Ua2tKNndRQzZDbzV4dV9mU0VJNTBxZ3FfNFRpZ3B0U0NLVmNCeUxNdDJyc1BicDdpWlgwVUkzR2RSckdtOWtBbHBxNGZvdzk5NEwzX2dHWnJXd055NjhFMnJPOS1lT3pySG52SVM2dzJock94ekVnQjE1R3B1VmRkQk0xZjZNc3Bj?oc=5",
+        "source": "Военное дело",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-29T06:01:03Z",
+        "title": "Russia Reports Drone Strikes on Ukraine Logistics and Ship - Военное дело"
       }
     ],
     "first_seen": "2026-11-29T12:29:00Z",
-    "last_updated": "2026-11-29T12:29:00Z",
+    "last_updated": "2026-11-29T20:50:41Z",
     "verification_issue": 509,
     "verdict": null,
     "published_in": [],
     "status": "claimed",
-    "position_approx": true
+    "position_approx": true,
+    "date_approx": false
   },
   {
     "region": "Strait of Hormuz",
@@ -372,15 +487,65 @@
         "kind": "media",
         "published_at": "2026-11-29T10:37:13Z",
         "title": "Iran warns US escorts cannot guarantee safe passage after two tankers reportedly hit mines - Business Upturn"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQm9nTlRvdnk3UEpxd2FpUmswekh3R203RkRMVVc4VUcyeEhxY29xbzhtZmVLSTRsNHRfdUZzQnFPOVYwekpxLVphdEdXbDJVMFpTY3NrQzYteW9fbTEzM1lSODdDdURFZ0t4aFVSYlNMS2dmZ2VFalNIVjdOWkl4TlRvVUprdHBkQ3M4YjFHeVVNY2J4ai16c3R2OUlnZ0tra1htOFVtZ054bjg5LUdKYnhFOElBT1R6SzB6bW9oZXBtN2FEV1R0b1RUOWV0QWRFWFNESDVpX3o?oc=5",
+        "source": "Business Upturn",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-29T14:48:22Z",
+        "title": "Saudi-Houthi tensions escalate as Iran reports tanker fire in Strait of Hormuz - Business Upturn"
       }
     ],
     "first_seen": "2026-11-29T12:29:00Z",
-    "last_updated": "2026-11-29T12:29:16Z",
+    "last_updated": "2026-11-29T20:50:32Z",
     "verification_issue": 510,
     "verdict": null,
     "published_in": [],
     "status": "claimed",
     "date_approx": false
+  },
+  {
+    "region": "Red Sea",
+    "date_utc": "2026-11-29",
+    "summary": "Somali pirates who launched from the Yemeni coast appear to have abandoned an attempt to hijack a ship off Yemen's southern coast, reportedly defeated by security measures. No vessel name, exact date or further details are given.",
+    "official_source_cited": null,
+    "conflicting": false,
+    "confidence": 0.5,
+    "vessel_name": null,
+    "imo": null,
+    "flag": null,
+    "vessel_type": null,
+    "vessel_category": "merchant",
+    "lat": 19.5,
+    "lon": 39.5,
+    "location_text": "off Yemen's southern coast",
+    "attack_type": "boarding/seizure",
+    "damage": null,
+    "casualties": null,
+    "attribution_claimed": "Somali pirates",
+    "independent_evidence": false,
+    "id": "INC-20261129-008",
+    "sources": [
+      {
+        "url": "https://maritime-executive.com/article/somali-pirates-abort-piracy-attempt-off-yemen-s-southern-coast",
+        "source": "The Maritime Executive",
+        "source_type": "news",
+        "side": "neutral",
+        "kind": "media",
+        "published_at": "2026-11-29T17:08:00Z",
+        "title": "Somali Pirates Abort Piracy Attempt off Yemen's Southern Coast"
+      }
+    ],
+    "first_seen": "2026-11-29T20:50:28Z",
+    "last_updated": "2026-11-29T20:50:41Z",
+    "verification_issue": null,
+    "verdict": null,
+    "published_in": [],
+    "status": "merged",
+    "merged_into": "INC-20261128-004",
+    "position_approx": true
   },
   {
     "region": "Strait of Hormuz",
@@ -909,36 +1074,46 @@
         "kind": "media",
         "published_at": "2026-11-28T10:55:04Z",
         "title": "Cargo ship hijacked off Yemen: gunmen take command near Balhaf - Il Politico Web"
+      },
+      {
+        "url": "https://maritime-executive.com/article/somali-pirates-abort-piracy-attempt-off-yemen-s-southern-coast",
+        "source": "The Maritime Executive",
+        "source_type": "news",
+        "side": "neutral",
+        "kind": "media",
+        "published_at": "2026-11-29T17:08:00Z",
+        "title": "Somali Pirates Abort Piracy Attempt off Yemen's Southern Coast"
       }
     ],
     "first_seen": "2026-11-28T14:29:03Z",
-    "last_updated": "2026-11-29T12:29:16Z",
+    "last_updated": "2026-11-29T20:50:41Z",
     "verification_issue": 499,
     "verdict": null,
     "published_in": [],
     "status": "confirmed",
-    "position_approx": true
+    "position_approx": true,
+    "date_approx": false
   },
   {
     "region": "Gulf of Oman",
     "date_utc": "2026-11-28",
-    "summary": "A headline reports an attack on the vessel Pacific Archer in the Gulf of Oman. No date, weapon, damage, casualty or attacker details are given.",
-    "official_source_cited": null,
+    "summary": "US Central Command said a US aircraft fired precision munitions into the stern of the Palau-flagged Pacific Archer in the Gulf of Oman, saying the ship was violating Washington's blockade of Iranian ports. CENTCOM said it continues to strictly enforce the blockade.",
+    "official_source_cited": "US Central Command (CENTCOM)",
     "conflicting": false,
-    "confidence": 0.6,
+    "confidence": 0.8,
     "vessel_name": "PACIFIC ARCHER",
     "imo": null,
-    "flag": null,
+    "flag": "Palau",
     "vessel_type": null,
     "vessel_category": "merchant",
     "lat": 24.8,
     "lon": 58.2,
     "location_text": "Gulf of Oman",
     "attack_type": "other",
-    "damage": null,
+    "damage": "US aircraft fired precision munitions into the stern of the vessel",
     "casualties": null,
-    "attribution_claimed": null,
-    "independent_evidence": false,
+    "attribution_claimed": "US military (CENTCOM)",
+    "independent_evidence": true,
     "id": "INC-20261128-005",
     "sources": [
       {
@@ -949,15 +1124,25 @@
         "kind": "media",
         "published_at": "2026-11-28T10:03:46Z",
         "title": "Attack on the vessel Pacific Archer in the Gulf of Oman - KOHA JONË"
+      },
+      {
+        "url": "https://www.hellenicshippingnews.com/us-disables-ship-in-gulf-of-oman-under-iran-blockade/",
+        "source": "Hellenic Shipping News",
+        "source_type": "news",
+        "side": "neutral",
+        "kind": "media",
+        "published_at": "2026-11-29T18:00:58Z",
+        "title": "US disables ship in Gulf of Oman under Iran blockade"
       }
     ],
     "first_seen": "2026-11-28T14:29:09Z",
-    "last_updated": "2026-11-28T14:29:09Z",
+    "last_updated": "2026-11-29T20:50:25Z",
     "verification_issue": 500,
     "verdict": null,
     "published_in": [],
-    "status": "claimed",
-    "position_approx": true
+    "status": "reported",
+    "position_approx": true,
+    "status_changed_at": "2026-11-29T20:50:25Z"
   },
   {
     "region": "Black Sea",
@@ -1204,7 +1389,7 @@
       }
     ],
     "first_seen": "2026-11-28T21:51:57Z",
-    "last_updated": "2026-11-29T12:29:16Z",
+    "last_updated": "2026-11-29T20:50:41Z",
     "verification_issue": 501,
     "verdict": null,
     "published_in": [],
@@ -1247,7 +1432,7 @@
     ],
     "first_seen": "2026-11-29T12:29:14Z",
     "last_updated": "2026-11-29T12:29:14Z",
-    "verification_issue": null,
+    "verification_issue": 512,
     "verdict": null,
     "published_in": [],
     "status": "claimed",
@@ -1380,7 +1565,7 @@
     ],
     "first_seen": "2026-11-29T12:29:14Z",
     "last_updated": "2026-11-29T12:29:14Z",
-    "verification_issue": null,
+    "verification_issue": 513,
     "verdict": null,
     "published_in": [],
     "status": "claimed",
@@ -1701,10 +1886,10 @@
     "summary": "The Houthis said they targeted two Saudi tankers, and a source said the vessel Encelia was hit by a missile. No date, location, damage or casualty details are given.",
     "official_source_cited": null,
     "conflicting": false,
-    "confidence": 0.5,
+    "confidence": 0.6,
     "vessel_name": "ENCELIA",
     "imo": null,
-    "flag": null,
+    "flag": "Saudi Arabia",
     "vessel_type": "tanker",
     "vessel_category": "merchant",
     "lat": 19.5,
@@ -1725,10 +1910,19 @@
         "kind": "media",
         "published_at": "2026-11-27T16:27:55Z",
         "title": "Yemen’s Houthis Say They Targeted Two Saudi Tankers; Source Says Encelia Hit by Missile - EnergyNow.com"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTlRZMXV3RGdJVFJUbGlGR0Z6TDRVdDFXQXk3VzFJdlZPUHpVYzZKVFR2Rkh6aElDMnlBY2xna29mbFQzb2RXVDlBYzVUMW0zejFqMHpKR0hoUldHU1pJUVJZU1Z1Q0twQ0gwME9UU1ZfZjRMd0d3YnJkcUpvaHNpSklnam1GUDBrZlpybXZQZHlTcEtBNVNObUU4SVVQeDBwLXlkREZITHB4RUdzdUs1SXdzaktrZw?oc=5",
+        "source": "EnergyNow",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T14:45:54Z",
+        "title": "Yemen’s Houthis Say They Targeted Two Saudi Tankers; Source Says Encelia Hit by Missile - EnergyNow"
       }
     ],
     "first_seen": "2026-11-28T21:52:16Z",
-    "last_updated": "2026-11-28T21:52:16Z",
+    "last_updated": "2026-11-29T20:50:40Z",
     "verification_issue": 505,
     "verdict": null,
     "published_in": [],
@@ -8767,7 +8961,7 @@
       }
     ],
     "first_seen": "2026-11-24T04:57:12Z",
-    "last_updated": "2026-11-29T12:29:16Z",
+    "last_updated": "2026-11-29T20:50:41Z",
     "verification_issue": 464,
     "verdict": null,
     "published_in": [],
