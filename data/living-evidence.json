@@ -23167,6 +23167,68 @@
           ]
         }
       ]
+    },
+    "INC-20261120-009": {
+      "casualties": {
+        "status": "confirmed",
+        "deaths": 0,
+        "sources": [
+          {
+            "url": "https://alineajournal.com/world-geopolitics/iran-tanker-strikes-hormuz-trump-blockade-warning",
+            "source": "Alinea Journal, 23 November 2026, citing Marisks: all of the crew of Captain Leon were reported safe"
+          },
+          {
+            "url": "https://www.cwdynamics.com/alerts/alert/33657",
+            "source": "Clearwater Dynamics alert 33657, quoting the UKMTO report: no casualties have been reported"
+          }
+        ],
+        "nationalities": []
+      },
+      "verification": {
+        "status": "verified",
+        "checked_at": "2026-11-30T18:24:46Z",
+        "vessel_name": "CAPTAIN LEON",
+        "imo": "9831206",
+        "date_utc": "2026-11-20",
+        "vessel_type": "Oil and chemical tanker",
+        "region": "Strait of Hormuz",
+        "location_text": "About 8 nautical miles north of Khasab, Oman",
+        "summary": "Captain Leon, a Marshall Islands flagged oil and chemical tanker, was struck on the port bow by an unknown projectile at about 15:00 UTC on 20 November 2026 while transiting outbound through the Strait of Hormuz about 8 nautical miles north of Khasab, Oman. A fire broke out on board and was reported under control. The ship was damaged and no pollution was reported.",
+        "sources": [
+          {
+            "url": "https://www.cwdynamics.com/alerts/alert/33657",
+            "source": "Clearwater Dynamics alert 33657, from UKMTO and IMO: tanker struck on the port bow 8NM north of Khasab at 1500 UTC on 20 November, fire on board, no casualties reported, vessel identified as CAPTAIN LEON IMO 9831206"
+          },
+          {
+            "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+            "source": "IMO highlighted confirmed incidents, read 30 November 2026: CAPTAIN LEON IMO 9831206, 20 November, 8NM north of Khasab, damaged, no pollution"
+          },
+          {
+            "url": "https://alineajournal.com/world-geopolitics/iran-tanker-strikes-hormuz-trump-blockade-warning",
+            "source": "Alinea Journal, updated 27 November 2026, citing Marisks: Captain Leon struck on the bow at about 3 p.m. UTC on 20 November, fire broke out, all crew reported safe"
+          }
+        ]
+      },
+      "updates": [
+        {
+          "at": "2026-11-30T18:24:46Z",
+          "text": "UKMTO did not name the tanker in its report of 20 November. Clearwater Dynamics identified her as the Marshall Islands flagged Captain Leon with IMO 9831206, the IMO register lists her as damaged 8 nautical miles north of Khasab with no pollution, and Marisks reported all crew safe. The crew number is not published and no nationality is recorded, since none was stated by a source. Earlier corpus rows for this strike carried no vessel name.",
+          "sources": [
+            {
+              "url": "https://www.cwdynamics.com/alerts/alert/33657",
+              "source": "Clearwater Dynamics alert 33657"
+            },
+            {
+              "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+              "source": "IMO highlighted confirmed incidents, 30 November 2026"
+            },
+            {
+              "url": "https://alineajournal.com/world-geopolitics/iran-tanker-strikes-hormuz-trump-blockade-warning",
+              "source": "Alinea Journal, citing Marisks"
+            }
+          ]
+        }
+      ]
     }
   },
   "audit": [
@@ -48935,6 +48997,75 @@
             {
               "url": "https://www.thehindu.com/news/national/one-indian-seafarer-of-lpg-ship-still-missing/article71725616.ece",
               "source": "The Hindu, 20 November 2026: missing seafarer identified as third officer K. Subramanian"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "comment_id": 7287844167,
+      "comment_url": "https://github.com/iMariner/maritime-security-tracker/issues/38#issuecomment-7287844167",
+      "author": "iMariner",
+      "received_at": "2026-11-30T18:26:06Z",
+      "incident_id": "INC-20261120-009",
+      "before": {},
+      "change": {
+        "incident_id": "INC-20261120-009",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-11-30T18:24:46Z",
+          "vessel_name": "CAPTAIN LEON",
+          "imo": "9831206",
+          "date_utc": "2026-11-20",
+          "vessel_type": "Oil and chemical tanker",
+          "region": "Strait of Hormuz",
+          "location_text": "About 8 nautical miles north of Khasab, Oman",
+          "summary": "Captain Leon, a Marshall Islands flagged oil and chemical tanker, was struck on the port bow by an unknown projectile at about 15:00 UTC on 20 November 2026 while transiting outbound through the Strait of Hormuz about 8 nautical miles north of Khasab, Oman. A fire broke out on board and was reported under control. The ship was damaged and no pollution was reported.",
+          "sources": [
+            {
+              "url": "https://www.cwdynamics.com/alerts/alert/33657",
+              "source": "Clearwater Dynamics alert 33657, from UKMTO and IMO: tanker struck on the port bow 8NM north of Khasab at 1500 UTC on 20 November, fire on board, no casualties reported, vessel identified as CAPTAIN LEON IMO 9831206"
+            },
+            {
+              "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+              "source": "IMO highlighted confirmed incidents, read 30 November 2026: CAPTAIN LEON IMO 9831206, 20 November, 8NM north of Khasab, damaged, no pollution"
+            },
+            {
+              "url": "https://alineajournal.com/world-geopolitics/iran-tanker-strikes-hormuz-trump-blockade-warning",
+              "source": "Alinea Journal, updated 27 November 2026, citing Marisks: Captain Leon struck on the bow at about 3 p.m. UTC on 20 November, fire broke out, all crew reported safe"
+            }
+          ]
+        },
+        "casualties": {
+          "status": "confirmed",
+          "deaths": 0,
+          "sources": [
+            {
+              "url": "https://alineajournal.com/world-geopolitics/iran-tanker-strikes-hormuz-trump-blockade-warning",
+              "source": "Alinea Journal, 23 November 2026, citing Marisks: all of the crew of Captain Leon were reported safe"
+            },
+            {
+              "url": "https://www.cwdynamics.com/alerts/alert/33657",
+              "source": "Clearwater Dynamics alert 33657, quoting the UKMTO report: no casualties have been reported"
+            }
+          ],
+          "nationalities": []
+        },
+        "update": {
+          "at": "2026-11-30T18:24:46Z",
+          "text": "UKMTO did not name the tanker in its report of 20 November. Clearwater Dynamics identified her as the Marshall Islands flagged Captain Leon with IMO 9831206, the IMO register lists her as damaged 8 nautical miles north of Khasab with no pollution, and Marisks reported all crew safe. The crew number is not published and no nationality is recorded, since none was stated by a source. Earlier corpus rows for this strike carried no vessel name.",
+          "sources": [
+            {
+              "url": "https://www.cwdynamics.com/alerts/alert/33657",
+              "source": "Clearwater Dynamics alert 33657"
+            },
+            {
+              "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+              "source": "IMO highlighted confirmed incidents, 30 November 2026"
+            },
+            {
+              "url": "https://alineajournal.com/world-geopolitics/iran-tanker-strikes-hormuz-trump-blockade-warning",
+              "source": "Alinea Journal, citing Marisks"
             }
           ]
         }
