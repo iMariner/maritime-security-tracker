@@ -15641,9 +15641,9 @@
     "official_source_cited": null,
     "conflicting": false,
     "confidence": 0.6,
-    "vessel_name": "MARIAM",
-    "imo": null,
-    "flag": null,
+    "vessel_name": "MARIAM M",
+    "imo": "9167667",
+    "flag": "Tanzania",
     "vessel_type": "general cargo",
     "vessel_category": "merchant",
     "lat": 43.4,
@@ -15719,15 +15719,40 @@
         "kind": "media",
         "published_at": "2026-11-19T18:28:52Z",
         "title": "Misiune contracronometru la Vadu! Cargoul care a plutit în derivă după atacul cu drone a eșuat în România - Kanal D Romania"
+      },
+      {
+        "url": "https://maritime-executive.com/article/drifting-freighter-runs-aground-on-romania-s-coastline",
+        "source": "Verifier evidence",
+        "source_type": "verification",
+        "side": "neutral",
+        "kind": "verification",
+        "published_at": "2026-11-30T04:33:13Z",
+        "title": null
+      },
+      {
+        "url": "https://flank.bg/en/news/mariam-m-runs-aground-near-vadu-after-drifting-from-ukrainian-waters",
+        "source": "Verifier evidence",
+        "source_type": "verification",
+        "side": "neutral",
+        "kind": "verification",
+        "published_at": "2026-11-30T04:33:13Z",
+        "title": null
       }
     ],
     "first_seen": "2026-11-18T03:51:31Z",
-    "last_updated": "2026-11-20T18:47:11Z",
+    "last_updated": "2026-11-30T04:33:13Z",
     "verification_issue": 417,
-    "verdict": null,
+    "verdict": {
+      "status": "rejected",
+      "by": "iMariner",
+      "at": "2026-11-30T04:33:13Z",
+      "note": "Mis-dated duplicate of INC-20260901-001: MARIAM M was struck by a drone on 17 September 2026, and the 16 November event was a grounding after the unmanned ship drifted from Ukrainian waters.",
+      "comment_url": "https://github.com/iMariner/maritime-security-tracker/issues/417#issuecomment-7268871629"
+    },
     "published_in": [],
-    "status": "claimed",
-    "position_approx": true
+    "status": "rejected",
+    "position_approx": true,
+    "status_changed_at": "2026-11-30T04:33:13Z"
   },
   {
     "region": "Strait of Hormuz",
@@ -15946,7 +15971,7 @@
     "conflicting": true,
     "confidence": 0.9,
     "vessel_name": "GAS HUSKY",
-    "imo": null,
+    "imo": "9507764",
     "flag": "Liberia",
     "vessel_type": "LNG/LPG carrier",
     "vessel_category": "merchant",
@@ -16517,15 +16542,39 @@
         "kind": "media",
         "published_at": "2026-11-25T06:27:14Z",
         "title": "NEWS ALERT! O navă comercială a fost atacată de o dronă în apele teritoriale ale României. Cargoul se... - Kanal D Romania"
+      },
+      {
+        "url": "https://www.stealthgas.com/latest-news/455-update-incident-involving-the-gas-husky.html",
+        "source": "Verifier evidence",
+        "source_type": "verification",
+        "side": "neutral",
+        "kind": "verification",
+        "published_at": "2026-11-30T04:33:17Z",
+        "title": null
+      },
+      {
+        "url": "https://www.bta.bg/en/news/bulgaria/1248291-lpg-tanker-gas-husky-sinks-near-bulgarian-coast-all-19-crew-members-rescued",
+        "source": "Verifier evidence",
+        "source_type": "verification",
+        "side": "neutral",
+        "kind": "verification",
+        "published_at": "2026-11-30T04:33:17Z",
+        "title": null
       }
     ],
     "first_seen": "2026-11-17T13:48:08Z",
-    "last_updated": "2026-11-25T20:07:24Z",
+    "last_updated": "2026-11-30T04:33:17Z",
     "verification_issue": 409,
-    "verdict": null,
+    "verdict": {
+      "status": "confirmed",
+      "by": "iMariner",
+      "at": "2026-11-30T04:33:17Z",
+      "note": "The owner StealthGas confirmed GAS HUSKY was struck on 17 November, and Bulgarian authorities confirmed the sinking and the rescue of all 19 crew.",
+      "comment_url": "https://github.com/iMariner/maritime-security-tracker/issues/409#issuecomment-7268871318"
+    },
     "published_in": [],
-    "status": "reported",
-    "status_changed_at": "2026-11-17T13:48:13Z",
+    "status": "confirmed",
+    "status_changed_at": "2026-11-30T04:33:17Z",
     "position_approx": true,
     "date_approx": false
   },
@@ -17738,15 +17787,39 @@
         "kind": "official",
         "published_at": "2026-11-26T22:33:55Z",
         "title": "IMO confirmed incident: TARA GAS (IMO 9290270)"
+      },
+      {
+        "url": "https://ukmto.org/-/media/ukmto/products/jmic_advisory_update_115_19-nov.pdf",
+        "source": "Verifier evidence",
+        "source_type": "verification",
+        "side": "neutral",
+        "kind": "verification",
+        "published_at": "2026-11-30T04:33:15Z",
+        "title": null
+      },
+      {
+        "url": "https://safety4sea.com/lpg-tanker-hit-twice-near-oman-as-search-continues-for-missing-seafarer/",
+        "source": "Verifier evidence",
+        "source_type": "verification",
+        "side": "neutral",
+        "kind": "verification",
+        "published_at": "2026-11-30T04:33:15Z",
+        "title": null
       }
     ],
     "first_seen": "2026-11-17T13:48:08Z",
-    "last_updated": "2026-11-26T22:33:55Z",
+    "last_updated": "2026-11-30T04:33:15Z",
     "verification_issue": 410,
-    "verdict": null,
+    "verdict": {
+      "status": "confirmed",
+      "by": "iMariner",
+      "at": "2026-11-30T04:33:15Z",
+      "note": "UKMTO warning 208-26 records the attack on TARA GAS about 7 nautical miles north of Khasab, with the first strike on 16 November at 1900 UTC and a second strike on 17 November.",
+      "comment_url": "https://github.com/iMariner/maritime-security-tracker/issues/410#issuecomment-7268871022"
+    },
     "published_in": [],
-    "status": "reported",
-    "status_changed_at": "2026-11-17T13:48:18Z",
+    "status": "confirmed",
+    "status_changed_at": "2026-11-30T04:33:15Z",
     "date_approx": false,
     "position_approx": true
   },
@@ -18729,8 +18802,8 @@
     "conflicting": false,
     "confidence": 0.6,
     "vessel_name": "WADI AL ARAB",
-    "imo": null,
-    "flag": null,
+    "imo": "9107681",
+    "flag": "Egypt",
     "vessel_type": "general cargo",
     "vessel_category": "merchant",
     "lat": 43.4,
@@ -18788,15 +18861,40 @@
         "kind": "media",
         "published_at": "2026-11-19T22:00:50Z",
         "title": "الضربة الثالثة هزت المركب بالكامل.. طاقم سفينة وادي العرب يروي تفاصيل هجوم المسيرات - www.youlyou.com"
+      },
+      {
+        "url": "https://maritime-executive.com/article/egypt-thanks-crew-for-saving-egyptian-owned-ship-and-its-russian-cargo",
+        "source": "Verifier evidence",
+        "source_type": "verification",
+        "side": "neutral",
+        "kind": "verification",
+        "published_at": "2026-11-30T04:33:21Z",
+        "title": null
+      },
+      {
+        "url": "https://egyptian-gazette.com/egypt/egypt-honours-crew-of-vessel-attacked-by-drones-in-black-sea/",
+        "source": "Verifier evidence",
+        "source_type": "verification",
+        "side": "neutral",
+        "kind": "verification",
+        "published_at": "2026-11-30T04:33:21Z",
+        "title": null
       }
     ],
     "first_seen": "2026-11-16T10:07:24Z",
-    "last_updated": "2026-11-20T02:33:06Z",
+    "last_updated": "2026-11-30T04:33:21Z",
     "verification_issue": 403,
-    "verdict": null,
+    "verdict": {
+      "status": "rejected",
+      "by": "iMariner",
+      "at": "2026-11-30T04:33:21Z",
+      "note": "Mis-dated: the three-drone attack on WADI AL ARAB was on 25 August 2026 about 70 nautical miles south-west of Novorossiysk, and the 16 November story was Egypt's transport ministry honouring the crew on their return.",
+      "comment_url": "https://github.com/iMariner/maritime-security-tracker/issues/403#issuecomment-7268870390"
+    },
     "published_in": [],
-    "status": "reported",
-    "position_approx": true
+    "status": "rejected",
+    "position_approx": true,
+    "status_changed_at": "2026-11-30T04:33:21Z"
   },
   {
     "region": "Strait of Hormuz",
@@ -20472,12 +20570,36 @@
         "kind": "media",
         "published_at": "2026-11-24T17:09:00Z",
         "title": "فقدان ثمانية بحارة سوريين بعد استهداف سفينة في البحر الأسود - verify-sy.com"
+      },
+      {
+        "url": "https://www.reuters.com/world/cargo-ship-sinking-black-sea-off-bulgaria-says-transport-ministry-2026-11-16/",
+        "source": "Verifier evidence",
+        "source_type": "verification",
+        "side": "neutral",
+        "kind": "verification",
+        "published_at": "2026-11-30T04:33:20Z",
+        "title": null
+      },
+      {
+        "url": "https://safety4sea.com/two-ships-sink-off-bulgaria-amid-reports-of-black-sea-drone-attacks/",
+        "source": "Verifier evidence",
+        "source_type": "verification",
+        "side": "neutral",
+        "kind": "verification",
+        "published_at": "2026-11-30T04:33:20Z",
+        "title": null
       }
     ],
     "first_seen": "2026-11-16T20:40:24Z",
-    "last_updated": "2026-11-25T20:07:24Z",
+    "last_updated": "2026-11-30T04:33:20Z",
     "verification_issue": 406,
-    "verdict": null,
+    "verdict": {
+      "status": "reported",
+      "by": "iMariner",
+      "at": "2026-11-30T04:33:20Z",
+      "note": "Bulgarian authorities confirmed the capsizing and the rescue of all 12 crew, while the sea drone cause rests on maritime security sources and the crew's own account.",
+      "comment_url": "https://github.com/iMariner/maritime-security-tracker/issues/406#issuecomment-7268870715"
+    },
     "published_in": [],
     "status": "reported",
     "date_approx": false,
