@@ -23229,6 +23229,61 @@
           ]
         }
       ]
+    },
+    "INC-20261126-002": {
+      "verification": {
+        "status": "verified",
+        "checked_at": "2026-11-30T18:24:46Z",
+        "vessel_name": "GLADIATOR and VIRTUOUS STRIKER",
+        "date_utc": "2026-11-26",
+        "vessel_type": "Bulk carrier",
+        "region": "Black Sea",
+        "location_text": "At sea near Odesa, Ukraine, after loading at Pivdennyi",
+        "date_note": "Ukraine's Prime Minister reported the strikes on 26 November as having happened overnight, and Marine Insight and Geopolitiki describe the night of 25 to 26 November. The record is kept at 26 November, the date the attack was reported and the later of the two dates, at day precision only.",
+        "summary": "Gladiator, a Bahamas flagged bulk carrier loaded with about 50,000 tonnes of corn, and Virtuous Striker, an Isle of Man flagged bulk carrier loaded with about 54,000 tonnes of wheat, were struck by Russian drones overnight on 25 to 26 November 2026 after leaving Pivdennyi through Ukraine's maritime corridor near Odesa. Gladiator was hit in the superstructure and in the hull above the waterline and a fire on board was put out by her crew, while Virtuous Striker was struck on deck without significant damage. Both were bound for Mediterranean ports, Gladiator for Turkey and Virtuous Striker for Egypt.",
+        "sources": [
+          {
+            "url": "https://www.pravda.com.ua/eng/news/2026/11/26/8064768",
+            "source": "Ukrainska Pravda, 26 November 2026, quoting Prime Minister Serhii Koretskyi: two foreign civilian vessels carrying more than 100,000 tonnes of grain attacked at sea near Odesa on the night of 25 to 26 November"
+          },
+          {
+            "url": "https://www.spglobal.com/energy/en/news-research/latest-news/agriculture/112626-russia-attacks-grain-ships-near-odesa-clouding-ukraine-corridor-recovery",
+            "source": "S&P Global, 26 November 2026: names MV Gladiator with 50,000 mt of corn, superstructure and hull above the waterline damaged, and MV Virtuous Striker with 54,000 mt of wheat, struck on deck without significant damage; both had loaded at Pivdennyi"
+          },
+          {
+            "url": "https://www.marineinsight.com/russia-strikes-grain-ships-near-odesa-gladiator-virtuous-striker-attack-odesa-gr/",
+            "source": "Marine Insight, 26 November 2026: Gladiator Bahamas flagged, Virtuous Striker Isle of Man flagged, both managed by Enterprises Shipping and Trading; fire on Gladiator brought under control"
+          },
+          {
+            "url": "https://geopolitiki.com/economy/russia-attacks-two-foreign-grain-ships-near-odesa-zelensky-warns-new-massive-strike/",
+            "source": "Geopolitiki, 26 November 2026: Odesa local media name the two ships and report no injuries, an account not confirmed by the authorities"
+          }
+        ]
+      },
+      "updates": [
+        {
+          "at": "2026-11-30T18:24:46Z",
+          "text": "Ukraine's Prime Minister reported that two foreign civilian ships carrying more than 100,000 tonnes of grain were attacked near Odesa overnight on 25 to 26 November. S&P Global and Marine Insight name them as the bulk carriers Gladiator and Virtuous Striker, give their flags and manager and describe the damage to each. The names, flags and manager come from reporting, not from the Prime Minister's statement, and the flags are not evidence of crew nationality. Odesa local media, cited by Marine Insight and Geopolitiki, said no seafarer on either ship was hurt, but neither the owner nor an authority has confirmed a casualty figure, so no death count is recorded.",
+          "sources": [
+            {
+              "url": "https://www.pravda.com.ua/eng/news/2026/11/26/8064768",
+              "source": "Ukrainska Pravda, 26 November 2026, quoting Prime Minister Serhii Koretskyi"
+            },
+            {
+              "url": "https://www.spglobal.com/energy/en/news-research/latest-news/agriculture/112626-russia-attacks-grain-ships-near-odesa-clouding-ukraine-corridor-recovery",
+              "source": "S&P Global, 26 November 2026"
+            },
+            {
+              "url": "https://www.marineinsight.com/russia-strikes-grain-ships-near-odesa-gladiator-virtuous-striker-attack-odesa-gr/",
+              "source": "Marine Insight, 26 November 2026"
+            },
+            {
+              "url": "https://geopolitiki.com/economy/russia-attacks-two-foreign-grain-ships-near-odesa-zelensky-warns-new-massive-strike/",
+              "source": "Geopolitiki, 26 November 2026"
+            }
+          ]
+        }
+      ]
     }
   },
   "audit": [
@@ -49066,6 +49121,68 @@
             {
               "url": "https://alineajournal.com/world-geopolitics/iran-tanker-strikes-hormuz-trump-blockade-warning",
               "source": "Alinea Journal, citing Marisks"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "comment_id": 7287866642,
+      "comment_url": "https://github.com/iMariner/maritime-security-tracker/issues/38#issuecomment-7287866642",
+      "author": "iMariner",
+      "received_at": "2026-11-30T18:27:02Z",
+      "incident_id": "INC-20261126-002",
+      "before": {},
+      "change": {
+        "incident_id": "INC-20261126-002",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-11-30T18:24:46Z",
+          "vessel_name": "GLADIATOR and VIRTUOUS STRIKER",
+          "date_utc": "2026-11-26",
+          "vessel_type": "Bulk carrier",
+          "region": "Black Sea",
+          "location_text": "At sea near Odesa, Ukraine, after loading at Pivdennyi",
+          "date_note": "Ukraine's Prime Minister reported the strikes on 26 November as having happened overnight, and Marine Insight and Geopolitiki describe the night of 25 to 26 November. The record is kept at 26 November, the date the attack was reported and the later of the two dates, at day precision only.",
+          "summary": "Gladiator, a Bahamas flagged bulk carrier loaded with about 50,000 tonnes of corn, and Virtuous Striker, an Isle of Man flagged bulk carrier loaded with about 54,000 tonnes of wheat, were struck by Russian drones overnight on 25 to 26 November 2026 after leaving Pivdennyi through Ukraine's maritime corridor near Odesa. Gladiator was hit in the superstructure and in the hull above the waterline and a fire on board was put out by her crew, while Virtuous Striker was struck on deck without significant damage. Both were bound for Mediterranean ports, Gladiator for Turkey and Virtuous Striker for Egypt.",
+          "sources": [
+            {
+              "url": "https://www.pravda.com.ua/eng/news/2026/11/26/8064768",
+              "source": "Ukrainska Pravda, 26 November 2026, quoting Prime Minister Serhii Koretskyi: two foreign civilian vessels carrying more than 100,000 tonnes of grain attacked at sea near Odesa on the night of 25 to 26 November"
+            },
+            {
+              "url": "https://www.spglobal.com/energy/en/news-research/latest-news/agriculture/112626-russia-attacks-grain-ships-near-odesa-clouding-ukraine-corridor-recovery",
+              "source": "S&P Global, 26 November 2026: names MV Gladiator with 50,000 mt of corn, superstructure and hull above the waterline damaged, and MV Virtuous Striker with 54,000 mt of wheat, struck on deck without significant damage; both had loaded at Pivdennyi"
+            },
+            {
+              "url": "https://www.marineinsight.com/russia-strikes-grain-ships-near-odesa-gladiator-virtuous-striker-attack-odesa-gr/",
+              "source": "Marine Insight, 26 November 2026: Gladiator Bahamas flagged, Virtuous Striker Isle of Man flagged, both managed by Enterprises Shipping and Trading; fire on Gladiator brought under control"
+            },
+            {
+              "url": "https://geopolitiki.com/economy/russia-attacks-two-foreign-grain-ships-near-odesa-zelensky-warns-new-massive-strike/",
+              "source": "Geopolitiki, 26 November 2026: Odesa local media name the two ships and report no injuries, an account not confirmed by the authorities"
+            }
+          ]
+        },
+        "update": {
+          "at": "2026-11-30T18:24:46Z",
+          "text": "Ukraine's Prime Minister reported that two foreign civilian ships carrying more than 100,000 tonnes of grain were attacked near Odesa overnight on 25 to 26 November. S&P Global and Marine Insight name them as the bulk carriers Gladiator and Virtuous Striker, give their flags and manager and describe the damage to each. The names, flags and manager come from reporting, not from the Prime Minister's statement, and the flags are not evidence of crew nationality. Odesa local media, cited by Marine Insight and Geopolitiki, said no seafarer on either ship was hurt, but neither the owner nor an authority has confirmed a casualty figure, so no death count is recorded.",
+          "sources": [
+            {
+              "url": "https://www.pravda.com.ua/eng/news/2026/11/26/8064768",
+              "source": "Ukrainska Pravda, 26 November 2026, quoting Prime Minister Serhii Koretskyi"
+            },
+            {
+              "url": "https://www.spglobal.com/energy/en/news-research/latest-news/agriculture/112626-russia-attacks-grain-ships-near-odesa-clouding-ukraine-corridor-recovery",
+              "source": "S&P Global, 26 November 2026"
+            },
+            {
+              "url": "https://www.marineinsight.com/russia-strikes-grain-ships-near-odesa-gladiator-virtuous-striker-attack-odesa-gr/",
+              "source": "Marine Insight, 26 November 2026"
+            },
+            {
+              "url": "https://geopolitiki.com/economy/russia-attacks-two-foreign-grain-ships-near-odesa-zelensky-warns-new-massive-strike/",
+              "source": "Geopolitiki, 26 November 2026"
             }
           ]
         }
