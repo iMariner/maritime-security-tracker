@@ -23372,6 +23372,66 @@
           ]
         }
       ]
+    },
+    "INC-20261113-009": {
+      "casualties": {
+        "status": "confirmed",
+        "deaths": 0,
+        "sources": [
+          {
+            "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_115_19-nov.pdf",
+            "source": "UKMTO warning 207-26 and 209-26 via JMIC advisory update 115, 19 November 2026"
+          },
+          {
+            "url": "https://table.media/assets/documents/20261119_security_brief_soh.pdf",
+            "source": "German Navy Shipping Centre security brief Persian Gulf, 19 November 2026"
+          }
+        ],
+        "nationalities": []
+      },
+      "verification": {
+        "status": "verified",
+        "checked_at": "2026-12-01T00:37:08Z",
+        "vessel_name": "DAR SALWA",
+        "imo": "9534779",
+        "date_utc": "2026-11-13",
+        "vessel_type": "Tanker",
+        "region": "Strait of Hormuz",
+        "attack_type": "Unknown projectile",
+        "location_text": "Arabian Gulf, eastbound transit before entering the Strait of Hormuz; the IMO register gives the location as the Strait of Hormuz",
+        "date_note": "The UKMTO warning 209-26 was issued on 17 November about an attack on 13 November, and the IMO register records 13 November. The German Navy Shipping Centre brief lists 17 November, apparently following the date of the warning. The attack date of 13 November is kept, and the conflict is recorded rather than resolved.",
+        "summary": "DAR SALWA, a Kuwait flagged tanker with IMO 9534779, was struck by an unknown projectile while transiting eastbound in the Arabian Gulf before entering the Strait of Hormuz on 13 November 2026, and a fire broke out on board. The UKMTO recorded all crew as safe and the extent of damage as unknown. Iran's Revolutionary Guards separately claimed that tankers had struck mines; the UKMTO record logs an unknown projectile and the JMIC advisory states that the Iranian mine claims have not been confirmed by any official or national authority.",
+        "sources": [
+          {
+            "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_115_19-nov.pdf",
+            "source": "UKMTO warning 207-26 and 209-26 via JMIC advisory update 115, 19 November 2026"
+          },
+          {
+            "url": "https://table.media/assets/documents/20261119_security_brief_soh.pdf",
+            "source": "German Navy Shipping Centre security brief Persian Gulf, 19 November 2026"
+          },
+          {
+            "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+            "source": "IMO Middle East confirmed incident register, checked 1 December 2026"
+          }
+        ]
+      },
+      "updates": [
+        {
+          "at": "2026-12-01T00:37:08Z",
+          "text": "First review of this row and a casualty correction. The row carried the text twenty five seafarers killed since February, which is a headline figure for the whole war from The Times of India and not a loss on this vessel. That figure is withdrawn and the record now carries zero deaths on the UKMTO statement that all crew were reported safe. The attack is dated 13 November, with the German Navy brief's 17 November recorded as a conflict. The UKMTO record logs an unknown projectile in the Arabian Gulf before Hormuz, not a mine, and the Iranian mine claim is not supported by any authority. The number of seafarers aboard and the extent of damage are not published and are not inferred.",
+          "sources": [
+            {
+              "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_115_19-nov.pdf",
+              "source": "UKMTO warning 207-26 and 209-26 via JMIC advisory update 115, 19 November 2026"
+            },
+            {
+              "url": "https://table.media/assets/documents/20261119_security_brief_soh.pdf",
+              "source": "German Navy Shipping Centre security brief Persian Gulf, 19 November 2026"
+            }
+          ]
+        }
+      ]
     }
   },
   "audit": [
@@ -49362,6 +49422,73 @@
             {
               "url": "https://maritime-executive.com/article/two-tankers-hit-near-strait-of-hormuz-one-disabled",
               "source": "The Maritime Executive, 16 November 2026"
+            },
+            {
+              "url": "https://table.media/assets/documents/20261119_security_brief_soh.pdf",
+              "source": "German Navy Shipping Centre security brief Persian Gulf, 19 November 2026"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "comment_id": 7296545621,
+      "comment_url": "https://github.com/iMariner/maritime-security-tracker/issues/38#issuecomment-7296545621",
+      "author": "iMariner",
+      "received_at": "2026-12-01T00:37:26Z",
+      "incident_id": "INC-20261113-009",
+      "before": {},
+      "change": {
+        "incident_id": "INC-20261113-009",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-01T00:37:08Z",
+          "vessel_name": "DAR SALWA",
+          "imo": "9534779",
+          "date_utc": "2026-11-13",
+          "vessel_type": "Tanker",
+          "region": "Strait of Hormuz",
+          "attack_type": "Unknown projectile",
+          "location_text": "Arabian Gulf, eastbound transit before entering the Strait of Hormuz; the IMO register gives the location as the Strait of Hormuz",
+          "date_note": "The UKMTO warning 209-26 was issued on 17 November about an attack on 13 November, and the IMO register records 13 November. The German Navy Shipping Centre brief lists 17 November, apparently following the date of the warning. The attack date of 13 November is kept, and the conflict is recorded rather than resolved.",
+          "summary": "DAR SALWA, a Kuwait flagged tanker with IMO 9534779, was struck by an unknown projectile while transiting eastbound in the Arabian Gulf before entering the Strait of Hormuz on 13 November 2026, and a fire broke out on board. The UKMTO recorded all crew as safe and the extent of damage as unknown. Iran's Revolutionary Guards separately claimed that tankers had struck mines; the UKMTO record logs an unknown projectile and the JMIC advisory states that the Iranian mine claims have not been confirmed by any official or national authority.",
+          "sources": [
+            {
+              "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_115_19-nov.pdf",
+              "source": "UKMTO warning 207-26 and 209-26 via JMIC advisory update 115, 19 November 2026"
+            },
+            {
+              "url": "https://table.media/assets/documents/20261119_security_brief_soh.pdf",
+              "source": "German Navy Shipping Centre security brief Persian Gulf, 19 November 2026"
+            },
+            {
+              "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+              "source": "IMO Middle East confirmed incident register, checked 1 December 2026"
+            }
+          ]
+        },
+        "casualties": {
+          "status": "confirmed",
+          "deaths": 0,
+          "sources": [
+            {
+              "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_115_19-nov.pdf",
+              "source": "UKMTO warning 207-26 and 209-26 via JMIC advisory update 115, 19 November 2026"
+            },
+            {
+              "url": "https://table.media/assets/documents/20261119_security_brief_soh.pdf",
+              "source": "German Navy Shipping Centre security brief Persian Gulf, 19 November 2026"
+            }
+          ],
+          "nationalities": []
+        },
+        "update": {
+          "at": "2026-12-01T00:37:08Z",
+          "text": "First review of this row and a casualty correction. The row carried the text twenty five seafarers killed since February, which is a headline figure for the whole war from The Times of India and not a loss on this vessel. That figure is withdrawn and the record now carries zero deaths on the UKMTO statement that all crew were reported safe. The attack is dated 13 November, with the German Navy brief's 17 November recorded as a conflict. The UKMTO record logs an unknown projectile in the Arabian Gulf before Hormuz, not a mine, and the Iranian mine claim is not supported by any authority. The number of seafarers aboard and the extent of damage are not published and are not inferred.",
+          "sources": [
+            {
+              "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_115_19-nov.pdf",
+              "source": "UKMTO warning 207-26 and 209-26 via JMIC advisory update 115, 19 November 2026"
             },
             {
               "url": "https://table.media/assets/documents/20261119_security_brief_soh.pdf",
