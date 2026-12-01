@@ -23526,6 +23526,66 @@
           ]
         }
       ]
+    },
+    "INC-20261128-012": {
+      "casualties": {
+        "status": "confirmed",
+        "deaths": 0,
+        "sources": [
+          {
+            "url": "https://www.ukmto.org/recent-incidents",
+            "source": "UKMTO warning 226-26: no casualties or environmental impact reported"
+          },
+          {
+            "url": "https://houseofsaud.com/dorra-tug-struck-hormuz",
+            "source": "House of Saud, 30 November 2026, citing Ambrey: the vessel continued under her own power with crew safe and no reported pollution"
+          }
+        ],
+        "nationalities": []
+      },
+      "verification": {
+        "status": "verified",
+        "checked_at": "2026-12-01T12:58:18Z",
+        "vessel_name": "DORRA",
+        "imo": "9386964",
+        "date_utc": "2026-11-28",
+        "vessel_type": "Very large crude carrier (VLCC)",
+        "region": "Strait of Hormuz",
+        "location_text": "13 nautical miles north-east of Limah, Oman, inside Omani territorial waters",
+        "attack_type": "projectile (unknown, believed to be a UAV)",
+        "date_note": "The UKMTO warning 226-26 was issued on 30 November 2026 about an attack at about 21:00 UTC on 28 November, and the time-late warning date is not the attack date. The strike is recorded at day precision on 28 November 2026.",
+        "summary": "Dorra, a Saudi Arabia flagged very large crude carrier of 317,458 deadweight tonnes owned by the National Shipping Company of Saudi Arabia (Bahri), was struck on her port side by an unknown projectile at about 21:00 UTC on 28 November 2026 while transiting outbound through the Strait of Hormuz, 13 nautical miles north-east of Limah, Oman, inside Omani territorial waters. Ambrey reported minor structural deformation and shrapnel damage to the bridge, the ship continued under her own power, and no casualties or pollution were reported. The UKMTO did not name the vessel; Vanguard Tech identified her as the Dorra.",
+        "sources": [
+          {
+            "url": "https://www.ukmto.org/recent-incidents",
+            "source": "UKMTO warning 226-26, issued 30 November 2026: a tanker struck on its port side by an unknown projectile at 21:00 UTC on 28 November, 13 nautical miles north-east of Limah, Oman, no casualties or environmental impact reported"
+          },
+          {
+            "url": "https://www.seatrade-maritime.com/security/four-vessels-hit-in-hormuz-as-houthis-threaten-saudi-ports",
+            "source": "Seatrade Maritime, 30 November 2026, citing Vanguard Tech: Saudi Arabia flagged tanker Dorra struck port side by a projectile believed to be a UAV, inside Omani territorial waters, no casualties or environmental impact"
+          },
+          {
+            "url": "https://houseofsaud.com/dorra-tug-struck-hormuz",
+            "source": "House of Saud, 30 November 2026: Dorra IMO 9386964, 317,458 dwt, owned by Bahri and managed by Bahri Ship Management, Ambrey reported minor structural deformation and shrapnel damage to the bridge"
+          }
+        ]
+      },
+      "updates": [
+        {
+          "at": "2026-12-01T12:58:18Z",
+          "text": "The tanker in UKMTO warning 226-26 is identified as the Saudi Arabia flagged VLCC Dorra (IMO 9386964), struck at about 21:00 UTC on 28 November 2026 13 nautical miles north-east of Limah, Oman, while transiting outbound. The identification is Vanguard Tech's, reported by Seatrade Maritime and House of Saud; the UKMTO warning itself did not name the ship, so the name is carried as a security firm identification rather than a flag state or UKMTO confirmation. The crew were reported safe and the ship continued under her own power, so deaths are confirmed as zero. No crew nationality has been published and none is inferred from the Saudi flag. The tug struck about two hours later 10 nautical miles north-east of Dibba, UAE is a separate record.",
+          "sources": [
+            {
+              "url": "https://www.seatrade-maritime.com/security/four-vessels-hit-in-hormuz-as-houthis-threaten-saudi-ports",
+              "source": "Seatrade Maritime, 30 November 2026, citing Vanguard Tech"
+            },
+            {
+              "url": "https://houseofsaud.com/dorra-tug-struck-hormuz",
+              "source": "House of Saud, 30 November 2026"
+            }
+          ]
+        }
+      ]
     }
   },
   "audit": [
@@ -50144,6 +50204,73 @@
             {
               "url": "https://www.straitstimes.com/world/europe/human-bodies-found-on-ship-struck-by-a-drone-in-black-sea",
               "source": "Agence France-Presse carried by The Straits Times, 8 November 2026: exact number of victims could not be determined, source said most likely six"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "comment_id": 7311948077,
+      "comment_url": "https://github.com/iMariner/maritime-security-tracker/issues/38#issuecomment-7311948077",
+      "author": "iMariner",
+      "received_at": "2026-12-01T12:59:43Z",
+      "incident_id": "INC-20261128-012",
+      "before": {},
+      "change": {
+        "incident_id": "INC-20261128-012",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-01T12:58:18Z",
+          "vessel_name": "DORRA",
+          "imo": "9386964",
+          "date_utc": "2026-11-28",
+          "vessel_type": "Very large crude carrier (VLCC)",
+          "region": "Strait of Hormuz",
+          "location_text": "13 nautical miles north-east of Limah, Oman, inside Omani territorial waters",
+          "attack_type": "projectile (unknown, believed to be a UAV)",
+          "date_note": "The UKMTO warning 226-26 was issued on 30 November 2026 about an attack at about 21:00 UTC on 28 November, and the time-late warning date is not the attack date. The strike is recorded at day precision on 28 November 2026.",
+          "summary": "Dorra, a Saudi Arabia flagged very large crude carrier of 317,458 deadweight tonnes owned by the National Shipping Company of Saudi Arabia (Bahri), was struck on her port side by an unknown projectile at about 21:00 UTC on 28 November 2026 while transiting outbound through the Strait of Hormuz, 13 nautical miles north-east of Limah, Oman, inside Omani territorial waters. Ambrey reported minor structural deformation and shrapnel damage to the bridge, the ship continued under her own power, and no casualties or pollution were reported. The UKMTO did not name the vessel; Vanguard Tech identified her as the Dorra.",
+          "sources": [
+            {
+              "url": "https://www.ukmto.org/recent-incidents",
+              "source": "UKMTO warning 226-26, issued 30 November 2026: a tanker struck on its port side by an unknown projectile at 21:00 UTC on 28 November, 13 nautical miles north-east of Limah, Oman, no casualties or environmental impact reported"
+            },
+            {
+              "url": "https://www.seatrade-maritime.com/security/four-vessels-hit-in-hormuz-as-houthis-threaten-saudi-ports",
+              "source": "Seatrade Maritime, 30 November 2026, citing Vanguard Tech: Saudi Arabia flagged tanker Dorra struck port side by a projectile believed to be a UAV, inside Omani territorial waters, no casualties or environmental impact"
+            },
+            {
+              "url": "https://houseofsaud.com/dorra-tug-struck-hormuz",
+              "source": "House of Saud, 30 November 2026: Dorra IMO 9386964, 317,458 dwt, owned by Bahri and managed by Bahri Ship Management, Ambrey reported minor structural deformation and shrapnel damage to the bridge"
+            }
+          ]
+        },
+        "casualties": {
+          "status": "confirmed",
+          "deaths": 0,
+          "sources": [
+            {
+              "url": "https://www.ukmto.org/recent-incidents",
+              "source": "UKMTO warning 226-26: no casualties or environmental impact reported"
+            },
+            {
+              "url": "https://houseofsaud.com/dorra-tug-struck-hormuz",
+              "source": "House of Saud, 30 November 2026, citing Ambrey: the vessel continued under her own power with crew safe and no reported pollution"
+            }
+          ],
+          "nationalities": []
+        },
+        "update": {
+          "at": "2026-12-01T12:58:18Z",
+          "text": "The tanker in UKMTO warning 226-26 is identified as the Saudi Arabia flagged VLCC Dorra (IMO 9386964), struck at about 21:00 UTC on 28 November 2026 13 nautical miles north-east of Limah, Oman, while transiting outbound. The identification is Vanguard Tech's, reported by Seatrade Maritime and House of Saud; the UKMTO warning itself did not name the ship, so the name is carried as a security firm identification rather than a flag state or UKMTO confirmation. The crew were reported safe and the ship continued under her own power, so deaths are confirmed as zero. No crew nationality has been published and none is inferred from the Saudi flag. The tug struck about two hours later 10 nautical miles north-east of Dibba, UAE is a separate record.",
+          "sources": [
+            {
+              "url": "https://www.seatrade-maritime.com/security/four-vessels-hit-in-hormuz-as-houthis-threaten-saudi-ports",
+              "source": "Seatrade Maritime, 30 November 2026, citing Vanguard Tech"
+            },
+            {
+              "url": "https://houseofsaud.com/dorra-tug-struck-hormuz",
+              "source": "House of Saud, 30 November 2026"
             }
           ]
         }
