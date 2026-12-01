@@ -23432,6 +23432,77 @@
           ]
         }
       ]
+    },
+    "INC-20261115-008": {
+      "casualties": {
+        "status": "confirmed",
+        "deaths": 0,
+        "sources": [
+          {
+            "url": "https://www.cwdynamics.com/alerts/alert/33620",
+            "source": "Clearwater Dynamics alert 33620, 15 November 2026"
+          },
+          {
+            "url": "https://maritime-executive.com/article/two-tankers-hit-near-strait-of-hormuz-one-disabled",
+            "source": "The Maritime Executive, 16 November 2026"
+          },
+          {
+            "url": "https://table.media/assets/documents/20261119_security_brief_soh.pdf",
+            "source": "German Navy Shipping Centre security brief Persian Gulf, 19 November 2026"
+          }
+        ],
+        "nationalities": []
+      },
+      "verification": {
+        "status": "verified",
+        "checked_at": "2026-12-01T00:37:08Z",
+        "vessel_name": "AL DHANNAH",
+        "imo": "9783734",
+        "date_utc": "2026-11-15",
+        "vessel_type": "Crude oil tanker (VLCC)",
+        "region": "Persian Gulf",
+        "attack_type": "Unknown projectile",
+        "location_text": "Arabian Gulf, on an eastbound transit before entering the Strait of Hormuz; the vessel reversed course towards Dubai",
+        "summary": "AL DHANNAH, a Liberia flagged crude oil tanker of VLCC size with IMO 9783734, managed by ADNOC Logistics and Services, was struck by an unknown projectile in the steering gear room at the stern on 15 November 2026 while on an eastbound transit in the Arabian Gulf before entering the Strait of Hormuz. The vessel reversed course and headed back towards Dubai. No exact time or position was published. No injuries were reported and all crew were reported safe. Iran's Revolutionary Guards separately claimed that a VLCC had sunk; no authority confirmed that claim and it is not attached to this vessel in this review.",
+        "sources": [
+          {
+            "url": "https://www.cwdynamics.com/alerts/alert/33620",
+            "source": "Clearwater Dynamics alert 33620, 15 November 2026"
+          },
+          {
+            "url": "https://maritime-executive.com/article/two-tankers-hit-near-strait-of-hormuz-one-disabled",
+            "source": "The Maritime Executive, 16 November 2026"
+          },
+          {
+            "url": "https://table.media/assets/documents/20261119_security_brief_soh.pdf",
+            "source": "German Navy Shipping Centre security brief Persian Gulf, 19 November 2026"
+          },
+          {
+            "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+            "source": "IMO Middle East confirmed incident register, checked 1 December 2026"
+          }
+        ]
+      },
+      "updates": [
+        {
+          "at": "2026-12-01T00:37:08Z",
+          "text": "First review of a row that carried only the IMO register wording and an unattributed Iranian claim of a sunken VLCC. The UKMTO report relayed by Clearwater Dynamics, The Maritime Executive and the German Navy Shipping Centre confirm the vessel, her Liberian flag, her manager ADNOC Logistics and Services and the steering gear damage at the stern. No injuries were reported and all crew were reported safe, so the death count is recorded as zero. The Iranian claim of a VLCC sinking is not confirmed by any authority and is not attributed to this vessel. The number of seafarers aboard is not published and is not inferred.",
+          "sources": [
+            {
+              "url": "https://www.cwdynamics.com/alerts/alert/33620",
+              "source": "Clearwater Dynamics alert 33620, 15 November 2026"
+            },
+            {
+              "url": "https://maritime-executive.com/article/two-tankers-hit-near-strait-of-hormuz-one-disabled",
+              "source": "The Maritime Executive, 16 November 2026"
+            },
+            {
+              "url": "https://table.media/assets/documents/20261119_security_brief_soh.pdf",
+              "source": "German Navy Shipping Centre security brief Persian Gulf, 19 November 2026"
+            }
+          ]
+        }
+      ]
     }
   },
   "audit": [
@@ -49489,6 +49560,84 @@
             {
               "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_115_19-nov.pdf",
               "source": "UKMTO warning 207-26 and 209-26 via JMIC advisory update 115, 19 November 2026"
+            },
+            {
+              "url": "https://table.media/assets/documents/20261119_security_brief_soh.pdf",
+              "source": "German Navy Shipping Centre security brief Persian Gulf, 19 November 2026"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "comment_id": 7296580297,
+      "comment_url": "https://github.com/iMariner/maritime-security-tracker/issues/38#issuecomment-7296580297",
+      "author": "iMariner",
+      "received_at": "2026-12-01T00:39:15Z",
+      "incident_id": "INC-20261115-008",
+      "before": {},
+      "change": {
+        "incident_id": "INC-20261115-008",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-01T00:37:08Z",
+          "vessel_name": "AL DHANNAH",
+          "imo": "9783734",
+          "date_utc": "2026-11-15",
+          "vessel_type": "Crude oil tanker (VLCC)",
+          "region": "Persian Gulf",
+          "attack_type": "Unknown projectile",
+          "location_text": "Arabian Gulf, on an eastbound transit before entering the Strait of Hormuz; the vessel reversed course towards Dubai",
+          "summary": "AL DHANNAH, a Liberia flagged crude oil tanker of VLCC size with IMO 9783734, managed by ADNOC Logistics and Services, was struck by an unknown projectile in the steering gear room at the stern on 15 November 2026 while on an eastbound transit in the Arabian Gulf before entering the Strait of Hormuz. The vessel reversed course and headed back towards Dubai. No exact time or position was published. No injuries were reported and all crew were reported safe. Iran's Revolutionary Guards separately claimed that a VLCC had sunk; no authority confirmed that claim and it is not attached to this vessel in this review.",
+          "sources": [
+            {
+              "url": "https://www.cwdynamics.com/alerts/alert/33620",
+              "source": "Clearwater Dynamics alert 33620, 15 November 2026"
+            },
+            {
+              "url": "https://maritime-executive.com/article/two-tankers-hit-near-strait-of-hormuz-one-disabled",
+              "source": "The Maritime Executive, 16 November 2026"
+            },
+            {
+              "url": "https://table.media/assets/documents/20261119_security_brief_soh.pdf",
+              "source": "German Navy Shipping Centre security brief Persian Gulf, 19 November 2026"
+            },
+            {
+              "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+              "source": "IMO Middle East confirmed incident register, checked 1 December 2026"
+            }
+          ]
+        },
+        "casualties": {
+          "status": "confirmed",
+          "deaths": 0,
+          "sources": [
+            {
+              "url": "https://www.cwdynamics.com/alerts/alert/33620",
+              "source": "Clearwater Dynamics alert 33620, 15 November 2026"
+            },
+            {
+              "url": "https://maritime-executive.com/article/two-tankers-hit-near-strait-of-hormuz-one-disabled",
+              "source": "The Maritime Executive, 16 November 2026"
+            },
+            {
+              "url": "https://table.media/assets/documents/20261119_security_brief_soh.pdf",
+              "source": "German Navy Shipping Centre security brief Persian Gulf, 19 November 2026"
+            }
+          ],
+          "nationalities": []
+        },
+        "update": {
+          "at": "2026-12-01T00:37:08Z",
+          "text": "First review of a row that carried only the IMO register wording and an unattributed Iranian claim of a sunken VLCC. The UKMTO report relayed by Clearwater Dynamics, The Maritime Executive and the German Navy Shipping Centre confirm the vessel, her Liberian flag, her manager ADNOC Logistics and Services and the steering gear damage at the stern. No injuries were reported and all crew were reported safe, so the death count is recorded as zero. The Iranian claim of a VLCC sinking is not confirmed by any authority and is not attributed to this vessel. The number of seafarers aboard is not published and is not inferred.",
+          "sources": [
+            {
+              "url": "https://www.cwdynamics.com/alerts/alert/33620",
+              "source": "Clearwater Dynamics alert 33620, 15 November 2026"
+            },
+            {
+              "url": "https://maritime-executive.com/article/two-tankers-hit-near-strait-of-hormuz-one-disabled",
+              "source": "The Maritime Executive, 16 November 2026"
             },
             {
               "url": "https://table.media/assets/documents/20261119_security_brief_soh.pdf",
