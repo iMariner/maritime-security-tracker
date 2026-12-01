@@ -23586,6 +23586,78 @@
           ]
         }
       ]
+    },
+    "INC-20261122-010": {
+      "casualties": {
+        "status": "confirmed",
+        "deaths": 0,
+        "sources": [
+          {
+            "url": "https://www.aa.com.tr/en/middle-east/egyptian-crew-foils-3-suspected-pirate-attacks-on-san-marino-flagged-ship-in-gulf-of-aden/4133807",
+            "source": "Anadolu Agency, 22 November 2026, quoting Egypt's Ministry of Transport: no crew members were injured in the three attempts"
+          },
+          {
+            "url": "https://www.marineinsight.com/golden-joy-egyptian-crew-foils-pirate-attacks-gulf-of-aden/",
+            "source": "Marine Insight, 24 November 2026: not a single crew member was hurt in the three boarding attempts"
+          }
+        ],
+        "nationalities": []
+      },
+      "verification": {
+        "status": "verified",
+        "checked_at": "2026-12-01T19:08:21Z",
+        "vessel_name": "GOLDEN JOY",
+        "imo": "9302906",
+        "date_utc": "2026-11-17",
+        "vessel_type": "Bulk carrier",
+        "region": "Gulf of Aden",
+        "location_text": "About 50 nautical miles south-west of Al Mukalla, Yemen, Gulf of Aden",
+        "attack_type": "Attempted boarding by armed skiffs, repelled",
+        "date_note": "The attack was on 17 November 2026, the date in UKMTO warning 210-26 and in Egypt's Ministry of Transport statement. The ministry published the account on 22 November 2026, which is why outlets dated the story 22 November; that is the publication date, not the attack date. UKMTO gives no time in the public text and Clearwater Dynamics logs the report at 12:50 UTC, so the record keeps day precision.",
+        "summary": "Golden Joy, a San Marino flagged bulk carrier with 21 Egyptian seafarers under an Egyptian master, was approached by armed skiffs about 50 nautical miles south-west of Al Mukalla, Yemen, on 17 November 2026 while bound for Duqm in Oman. The crew changed course and increased speed and the armed security team fired warning shots, and all three boarding attempts were repelled. No seafarer was injured, none was reported missing and the ship continued its voyage. Egypt's Ministry of Transport corrected earlier reports that named the ship Cairo Light and described her as Egyptian flagged.",
+        "sources": [
+          {
+            "url": "https://www.ukmto.org/recent-incidents",
+            "source": "UKMTO warning 210-26, incident date 17 November 2026: cargo vessel 50NM south-west of Al Mukalla approached by a small skiff with weapons and ladders, boarding attempt, armed security team fired a warning shot and the craft returned to its mothership"
+          },
+          {
+            "url": "https://www.aa.com.tr/en/middle-east/egyptian-crew-foils-3-suspected-pirate-attacks-on-san-marino-flagged-ship-in-gulf-of-aden/4133807",
+            "source": "Anadolu Agency, 22 November 2026, reporting Egypt's Ministry of Transport: San Marino flagged Golden Joy, 21 Egyptian seafarers, three suspected pirate attacks on 17 November, all repelled, no crew injured"
+          },
+          {
+            "url": "https://www.egypttoday.com/Article/1/150731/Egypt-s-Transport-Ministry-clarifies-facts-behind-Gulf-of-Aden",
+            "source": "Egypt Today, 22 November 2026: ministry statement names GOLDEN JOY IMO 9302906, 19,799 gt, master Ali Soliman, 21 Egyptian crew, cites the UKMTO advisory and a Liberian Maritime Authority bulletin of 18 November"
+          },
+          {
+            "url": "https://www.cwdynamics.com/alerts/alert/33638",
+            "source": "Clearwater Dynamics alert 33638, UKMTO sourced: two skiffs with weapons and ladders, boarding attempt at 12:50 UTC on 17 November, vessel identified as the San Marino flagged bulk carrier Golden Joy IMO 9302906"
+          }
+        ]
+      },
+      "updates": [
+        {
+          "at": "2026-12-01T19:08:21Z",
+          "text": "First review for this row, which had taken the 22 November 2026 publication date as the attack date. UKMTO warning 210-26 records the boarding attempt on a cargo vessel 50 nautical miles south-west of Al Mukalla on 17 November 2026, and Egypt's Ministry of Transport named the vessel as the San Marino flagged bulk carrier Golden Joy (IMO 9302906) with 21 Egyptian seafarers, saying three attempted boardings were repelled and nobody was hurt. Clearwater Dynamics, from UKMTO reporting, also names Golden Joy and gives two skiffs; UKMTO's public text describes one skiff. The two accounts agree on the place, the attempt, the warning shot and the outcome. Deaths are recorded as zero because the ministry stated no crew member was injured; no nationality is attached to the casualty figure because there were no casualties. The 21 Egyptian seafarers are a crew fact from the ministry, not a death count, and the San Marino flag is not used as evidence of nationality. Earlier reports calling the ship Cairo Light and Egyptian flagged were corrected by the ministry.",
+          "sources": [
+            {
+              "url": "https://www.ukmto.org/recent-incidents",
+              "source": "UKMTO recent incidents, warning 210-26, 17 November 2026"
+            },
+            {
+              "url": "https://www.aa.com.tr/en/middle-east/egyptian-crew-foils-3-suspected-pirate-attacks-on-san-marino-flagged-ship-in-gulf-of-aden/4133807",
+              "source": "Anadolu Agency, 22 November 2026, reporting Egypt's Ministry of Transport"
+            },
+            {
+              "url": "https://www.egypttoday.com/Article/1/150731/Egypt-s-Transport-Ministry-clarifies-facts-behind-Gulf-of-Aden",
+              "source": "Egypt Today, 22 November 2026"
+            },
+            {
+              "url": "https://www.cwdynamics.com/alerts/alert/33638",
+              "source": "Clearwater Dynamics alert 33638"
+            }
+          ]
+        }
+      ]
     }
   },
   "audit": [
@@ -50271,6 +50343,85 @@
             {
               "url": "https://houseofsaud.com/dorra-tug-struck-hormuz",
               "source": "House of Saud, 30 November 2026"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "comment_id": 7322259751,
+      "comment_url": "https://github.com/iMariner/maritime-security-tracker/issues/38#issuecomment-7322259751",
+      "author": "iMariner",
+      "received_at": "2026-12-01T19:08:36Z",
+      "incident_id": "INC-20261122-010",
+      "before": {},
+      "change": {
+        "incident_id": "INC-20261122-010",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-01T19:08:21Z",
+          "vessel_name": "GOLDEN JOY",
+          "imo": "9302906",
+          "date_utc": "2026-11-17",
+          "vessel_type": "Bulk carrier",
+          "region": "Gulf of Aden",
+          "location_text": "About 50 nautical miles south-west of Al Mukalla, Yemen, Gulf of Aden",
+          "attack_type": "Attempted boarding by armed skiffs, repelled",
+          "date_note": "The attack was on 17 November 2026, the date in UKMTO warning 210-26 and in Egypt's Ministry of Transport statement. The ministry published the account on 22 November 2026, which is why outlets dated the story 22 November; that is the publication date, not the attack date. UKMTO gives no time in the public text and Clearwater Dynamics logs the report at 12:50 UTC, so the record keeps day precision.",
+          "summary": "Golden Joy, a San Marino flagged bulk carrier with 21 Egyptian seafarers under an Egyptian master, was approached by armed skiffs about 50 nautical miles south-west of Al Mukalla, Yemen, on 17 November 2026 while bound for Duqm in Oman. The crew changed course and increased speed and the armed security team fired warning shots, and all three boarding attempts were repelled. No seafarer was injured, none was reported missing and the ship continued its voyage. Egypt's Ministry of Transport corrected earlier reports that named the ship Cairo Light and described her as Egyptian flagged.",
+          "sources": [
+            {
+              "url": "https://www.ukmto.org/recent-incidents",
+              "source": "UKMTO warning 210-26, incident date 17 November 2026: cargo vessel 50NM south-west of Al Mukalla approached by a small skiff with weapons and ladders, boarding attempt, armed security team fired a warning shot and the craft returned to its mothership"
+            },
+            {
+              "url": "https://www.aa.com.tr/en/middle-east/egyptian-crew-foils-3-suspected-pirate-attacks-on-san-marino-flagged-ship-in-gulf-of-aden/4133807",
+              "source": "Anadolu Agency, 22 November 2026, reporting Egypt's Ministry of Transport: San Marino flagged Golden Joy, 21 Egyptian seafarers, three suspected pirate attacks on 17 November, all repelled, no crew injured"
+            },
+            {
+              "url": "https://www.egypttoday.com/Article/1/150731/Egypt-s-Transport-Ministry-clarifies-facts-behind-Gulf-of-Aden",
+              "source": "Egypt Today, 22 November 2026: ministry statement names GOLDEN JOY IMO 9302906, 19,799 gt, master Ali Soliman, 21 Egyptian crew, cites the UKMTO advisory and a Liberian Maritime Authority bulletin of 18 November"
+            },
+            {
+              "url": "https://www.cwdynamics.com/alerts/alert/33638",
+              "source": "Clearwater Dynamics alert 33638, UKMTO sourced: two skiffs with weapons and ladders, boarding attempt at 12:50 UTC on 17 November, vessel identified as the San Marino flagged bulk carrier Golden Joy IMO 9302906"
+            }
+          ]
+        },
+        "casualties": {
+          "status": "confirmed",
+          "deaths": 0,
+          "sources": [
+            {
+              "url": "https://www.aa.com.tr/en/middle-east/egyptian-crew-foils-3-suspected-pirate-attacks-on-san-marino-flagged-ship-in-gulf-of-aden/4133807",
+              "source": "Anadolu Agency, 22 November 2026, quoting Egypt's Ministry of Transport: no crew members were injured in the three attempts"
+            },
+            {
+              "url": "https://www.marineinsight.com/golden-joy-egyptian-crew-foils-pirate-attacks-gulf-of-aden/",
+              "source": "Marine Insight, 24 November 2026: not a single crew member was hurt in the three boarding attempts"
+            }
+          ],
+          "nationalities": []
+        },
+        "update": {
+          "at": "2026-12-01T19:08:21Z",
+          "text": "First review for this row, which had taken the 22 November 2026 publication date as the attack date. UKMTO warning 210-26 records the boarding attempt on a cargo vessel 50 nautical miles south-west of Al Mukalla on 17 November 2026, and Egypt's Ministry of Transport named the vessel as the San Marino flagged bulk carrier Golden Joy (IMO 9302906) with 21 Egyptian seafarers, saying three attempted boardings were repelled and nobody was hurt. Clearwater Dynamics, from UKMTO reporting, also names Golden Joy and gives two skiffs; UKMTO's public text describes one skiff. The two accounts agree on the place, the attempt, the warning shot and the outcome. Deaths are recorded as zero because the ministry stated no crew member was injured; no nationality is attached to the casualty figure because there were no casualties. The 21 Egyptian seafarers are a crew fact from the ministry, not a death count, and the San Marino flag is not used as evidence of nationality. Earlier reports calling the ship Cairo Light and Egyptian flagged were corrected by the ministry.",
+          "sources": [
+            {
+              "url": "https://www.ukmto.org/recent-incidents",
+              "source": "UKMTO recent incidents, warning 210-26, 17 November 2026"
+            },
+            {
+              "url": "https://www.aa.com.tr/en/middle-east/egyptian-crew-foils-3-suspected-pirate-attacks-on-san-marino-flagged-ship-in-gulf-of-aden/4133807",
+              "source": "Anadolu Agency, 22 November 2026, reporting Egypt's Ministry of Transport"
+            },
+            {
+              "url": "https://www.egypttoday.com/Article/1/150731/Egypt-s-Transport-Ministry-clarifies-facts-behind-Gulf-of-Aden",
+              "source": "Egypt Today, 22 November 2026"
+            },
+            {
+              "url": "https://www.cwdynamics.com/alerts/alert/33638",
+              "source": "Clearwater Dynamics alert 33638"
             }
           ]
         }
