@@ -14908,13 +14908,20 @@
       }
     ],
     "first_seen": "2026-11-18T13:22:53Z",
-    "last_updated": "2026-11-27T22:54:33Z",
+    "last_updated": "2026-12-01T04:33:58Z",
     "verification_issue": 419,
-    "verdict": null,
+    "verdict": {
+      "status": "confirmed",
+      "by": "iMariner",
+      "at": "2026-12-01T04:33:58Z",
+      "note": "The owner ADNOC L&S confirmed the attack on its tanker, Vanguard Tech named the hull as Navig8 Messi and the IMO lists it as IMO 9482859, with the company dating the strike to the evening of 17 November.",
+      "comment_url": "https://github.com/iMariner/maritime-security-tracker/issues/419#issuecomment-7300851184"
+    },
     "published_in": [],
-    "status": "reported",
+    "status": "confirmed",
     "date_approx": false,
-    "position_approx": true
+    "position_approx": true,
+    "status_changed_at": "2026-12-01T04:33:58Z"
   },
   {
     "region": "Strait of Hormuz",
@@ -15310,15 +15317,40 @@
         "kind": "media",
         "published_at": "2026-11-18T12:26:11Z",
         "title": "Hürmüz Boğazı’nda bir saldırı daha! Hedef BAE’ye ait gemi: 11 yaralı, 1 kayıp - TGRT Haber"
+      },
+      {
+        "url": "https://www.seatrade-maritime.com/security/one-missing-11-injured-in-attack-on-adnoc-tanker-in-hormuz",
+        "source": "Verifier evidence",
+        "source_type": "verification",
+        "side": "neutral",
+        "kind": "verification",
+        "published_at": "2026-12-01T04:33:55Z",
+        "title": null
+      },
+      {
+        "url": "https://www.hellenicshippingnews.com/adnoc-ls-confirms-attack-on-one-of-its-vessels/",
+        "source": "Verifier evidence",
+        "source_type": "verification",
+        "side": "neutral",
+        "kind": "verification",
+        "published_at": "2026-12-01T04:33:55Z",
+        "title": null
       }
     ],
     "first_seen": "2026-11-18T21:33:58Z",
-    "last_updated": "2026-11-18T21:33:58Z",
+    "last_updated": "2026-12-01T04:33:55Z",
     "verification_issue": 423,
-    "verdict": null,
+    "verdict": {
+      "status": "rejected",
+      "by": "iMariner",
+      "at": "2026-12-01T04:33:55Z",
+      "note": "The report describes the same ADNOC tanker attack off Khasab with 11 injured and one missing, already carried as INC-20261118-001.",
+      "comment_url": "https://github.com/iMariner/maritime-security-tracker/issues/423#issuecomment-7300851489"
+    },
     "published_in": [],
-    "status": "claimed",
-    "position_approx": true
+    "status": "rejected",
+    "position_approx": true,
+    "status_changed_at": "2026-12-01T04:33:55Z"
   },
   {
     "region": "Strait of Hormuz",
@@ -15514,15 +15546,40 @@
         "kind": "media",
         "published_at": "2026-11-18T07:48:43Z",
         "title": "استهداف ناقلة إماراتية قرب مضيق هرمز.. 11 مصابًا وبحار مفقود - الطاقة - أول منصة عربية متخصصة في أخبار الطاقة"
+      },
+      {
+        "url": "https://www.hellenicshippingnews.com/adnoc-ls-confirms-attack-on-one-of-its-vessels/",
+        "source": "Verifier evidence",
+        "source_type": "verification",
+        "side": "neutral",
+        "kind": "verification",
+        "published_at": "2026-12-01T04:33:53Z",
+        "title": null
+      },
+      {
+        "url": "https://www.seatrade-maritime.com/security/one-missing-11-injured-in-attack-on-adnoc-tanker-in-hormuz",
+        "source": "Verifier evidence",
+        "source_type": "verification",
+        "side": "neutral",
+        "kind": "verification",
+        "published_at": "2026-12-01T04:33:53Z",
+        "title": null
       }
     ],
     "first_seen": "2026-11-19T02:46:59Z",
-    "last_updated": "2026-11-19T02:46:59Z",
+    "last_updated": "2026-12-01T04:33:53Z",
     "verification_issue": 425,
-    "verdict": null,
+    "verdict": {
+      "status": "rejected",
+      "by": "iMariner",
+      "at": "2026-12-01T04:33:53Z",
+      "note": "The Arabic report describes the same ADNOC tanker attack with 11 injured and one missing, already carried as INC-20261118-001.",
+      "comment_url": "https://github.com/iMariner/maritime-security-tracker/issues/425#issuecomment-7300852100"
+    },
     "published_in": [],
-    "status": "claimed",
-    "position_approx": true
+    "status": "rejected",
+    "position_approx": true,
+    "status_changed_at": "2026-12-01T04:33:53Z"
   },
   {
     "region": "Strait of Hormuz",
@@ -15617,15 +15674,40 @@
         "kind": "media",
         "published_at": "2026-11-18T12:24:28Z",
         "title": "UAE’s ADNOC L&S says one crew member missing after attack on its vessel in Hormuz - KFGO"
+      },
+      {
+        "url": "https://www.hellenicshippingnews.com/adnoc-ls-confirms-attack-on-one-of-its-vessels/",
+        "source": "Verifier evidence",
+        "source_type": "verification",
+        "side": "neutral",
+        "kind": "verification",
+        "published_at": "2026-12-01T04:33:51Z",
+        "title": null
+      },
+      {
+        "url": "https://www.seatrade-maritime.com/security/one-missing-11-injured-in-attack-on-adnoc-tanker-in-hormuz",
+        "source": "Verifier evidence",
+        "source_type": "verification",
+        "side": "neutral",
+        "kind": "verification",
+        "published_at": "2026-12-01T04:33:51Z",
+        "title": null
       }
     ],
     "first_seen": "2026-11-19T02:46:59Z",
-    "last_updated": "2026-11-20T10:24:20Z",
+    "last_updated": "2026-12-01T04:33:51Z",
     "verification_issue": 426,
-    "verdict": null,
+    "verdict": {
+      "status": "rejected",
+      "by": "iMariner",
+      "at": "2026-12-01T04:33:51Z",
+      "note": "The ADNOC statement covers the same 17 November tanker attack off Khasab, already carried as INC-20261118-001 with the vessel named.",
+      "comment_url": "https://github.com/iMariner/maritime-security-tracker/issues/426#issuecomment-7300851788"
+    },
     "published_in": [],
-    "status": "reported",
-    "position_approx": true
+    "status": "rejected",
+    "position_approx": true,
+    "status_changed_at": "2026-12-01T04:33:51Z"
   },
   {
     "region": "Black Sea",
@@ -15983,12 +16065,19 @@
       }
     ],
     "first_seen": "2026-11-19T02:47:24Z",
-    "last_updated": "2026-11-19T02:47:24Z",
+    "last_updated": "2026-12-01T04:33:49Z",
     "verification_issue": 429,
-    "verdict": null,
+    "verdict": {
+      "status": "rejected",
+      "by": "iMariner",
+      "at": "2026-12-01T04:33:49Z",
+      "note": "The item is a Jordanian foreign ministry condemnation, not a report of an attack: it names no vessel, date, position, weapon or damage, so it cannot stand as an incident and the Houthi claim on Saudi tankers is already carried separately.",
+      "comment_url": "https://github.com/iMariner/maritime-security-tracker/issues/429#issuecomment-7300852408"
+    },
     "published_in": [],
-    "status": "claimed",
-    "position_approx": true
+    "status": "rejected",
+    "position_approx": true,
+    "status_changed_at": "2026-12-01T04:33:49Z"
   },
   {
     "region": "Strait of Hormuz",
