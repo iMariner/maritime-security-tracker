@@ -23284,6 +23284,94 @@
           ]
         }
       ]
+    },
+    "INC-20261117-028": {
+      "casualties": {
+        "status": "confirmed",
+        "deaths": 0,
+        "sources": [
+          {
+            "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_115_19-nov.pdf",
+            "source": "UKMTO warning 207-26 and 209-26 via JMIC advisory update 115, 19 November 2026"
+          },
+          {
+            "url": "https://www.cwdynamics.com/alerts/alert/33626",
+            "source": "Clearwater Dynamics alert 33626, 16 November 2026"
+          },
+          {
+            "url": "https://table.media/assets/documents/20261119_security_brief_soh.pdf",
+            "source": "German Navy Shipping Centre security brief Persian Gulf, 19 November 2026"
+          }
+        ],
+        "nationalities": []
+      },
+      "verification": {
+        "status": "verified",
+        "checked_at": "2026-12-01T00:37:08Z",
+        "vessel_name": "ON PHOENIX",
+        "imo": "9893228",
+        "date_utc": "2026-11-16",
+        "vessel_type": "Products tanker",
+        "region": "Strait of Hormuz",
+        "attack_type": "Unknown projectile",
+        "location_text": "Position 26-19.9N 056-34.6E, about 2.4 nautical miles east of Ras Hindi and about 3 nautical miles off the coast of Oman",
+        "date_note": "The UKMTO warning 207-26, the NAVAREA IX warning 444/26 issued at 0630 UTC on 17 November, Clearwater Dynamics and the German Navy Shipping Centre all place the strike on 16 November, and Clearwater records the report at 05:58 UTC. The IMO register lists the same attack on 17 November, apparently the date of the navigational warning, and that discrepancy is recorded rather than followed.",
+        "summary": "ON PHOENIX, a Panama flagged products tanker with IMO 9893228, was struck by an unknown projectile at 05:58 UTC on 16 November 2026 while transiting outbound in the Strait of Hormuz, in position 26-19.9N 056-34.6E, about 2.4 nautical miles east of Ras Hindi and about 3 nautical miles off the coast of Oman. The projectile hit the engine room and started a fire, and a tug was sent to assist. The company security officer reported all crew accounted for with no casualties, and the German Navy Shipping Centre recorded that no crew member was injured.",
+        "sources": [
+          {
+            "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_115_19-nov.pdf",
+            "source": "UKMTO warning 207-26 and 209-26 via JMIC advisory update 115, 19 November 2026"
+          },
+          {
+            "url": "https://hydrography.paknavy.gov.pk/wp-content/plugins/navarea-warnings/custom_uploaded_warnings_for_navarea/20261117SEC%20444.txt",
+            "source": "NAVAREA IX warning 444/26, 17 November 2026"
+          },
+          {
+            "url": "https://www.cwdynamics.com/alerts/alert/33626",
+            "source": "Clearwater Dynamics alert 33626, 16 November 2026"
+          },
+          {
+            "url": "https://maritime-executive.com/article/two-tankers-hit-near-strait-of-hormuz-one-disabled",
+            "source": "The Maritime Executive, 16 November 2026"
+          },
+          {
+            "url": "https://table.media/assets/documents/20261119_security_brief_soh.pdf",
+            "source": "German Navy Shipping Centre security brief Persian Gulf, 19 November 2026"
+          },
+          {
+            "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+            "source": "IMO Middle East confirmed incident register, checked 1 December 2026"
+          }
+        ]
+      },
+      "updates": [
+        {
+          "at": "2026-12-01T00:37:08Z",
+          "text": "First review of a row built only from the IMO register. The register listed ON PHOENIX on 17 November with no attack detail; the UKMTO record, the NAVAREA IX warning and Clearwater Dynamics place the strike at 05:58 UTC on 16 November and identify the vessel as the Panama flagged products tanker ON PHOENIX with IMO 9893228. The reviewed attack date is therefore 16 November, with the register discrepancy recorded. The projectile hit the engine room and caused a fire. No crew casualties were reported, so the death count is recorded as zero on the company security officer, UKMTO and German Navy statements; the number of seafarers aboard is not published and is not inferred.",
+          "sources": [
+            {
+              "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_115_19-nov.pdf",
+              "source": "UKMTO warning 207-26 and 209-26 via JMIC advisory update 115, 19 November 2026"
+            },
+            {
+              "url": "https://hydrography.paknavy.gov.pk/wp-content/plugins/navarea-warnings/custom_uploaded_warnings_for_navarea/20261117SEC%20444.txt",
+              "source": "NAVAREA IX warning 444/26, 17 November 2026"
+            },
+            {
+              "url": "https://www.cwdynamics.com/alerts/alert/33626",
+              "source": "Clearwater Dynamics alert 33626, 16 November 2026"
+            },
+            {
+              "url": "https://maritime-executive.com/article/two-tankers-hit-near-strait-of-hormuz-one-disabled",
+              "source": "The Maritime Executive, 16 November 2026"
+            },
+            {
+              "url": "https://table.media/assets/documents/20261119_security_brief_soh.pdf",
+              "source": "German Navy Shipping Centre security brief Persian Gulf, 19 November 2026"
+            }
+          ]
+        }
+      ]
     }
   },
   "audit": [
@@ -49183,6 +49271,101 @@
             {
               "url": "https://geopolitiki.com/economy/russia-attacks-two-foreign-grain-ships-near-odesa-zelensky-warns-new-massive-strike/",
               "source": "Geopolitiki, 26 November 2026"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "comment_id": 7296544771,
+      "comment_url": "https://github.com/iMariner/maritime-security-tracker/issues/38#issuecomment-7296544771",
+      "author": "iMariner",
+      "received_at": "2026-12-01T00:37:23Z",
+      "incident_id": "INC-20261117-028",
+      "before": {},
+      "change": {
+        "incident_id": "INC-20261117-028",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-01T00:37:08Z",
+          "vessel_name": "ON PHOENIX",
+          "imo": "9893228",
+          "date_utc": "2026-11-16",
+          "vessel_type": "Products tanker",
+          "region": "Strait of Hormuz",
+          "attack_type": "Unknown projectile",
+          "location_text": "Position 26-19.9N 056-34.6E, about 2.4 nautical miles east of Ras Hindi and about 3 nautical miles off the coast of Oman",
+          "date_note": "The UKMTO warning 207-26, the NAVAREA IX warning 444/26 issued at 0630 UTC on 17 November, Clearwater Dynamics and the German Navy Shipping Centre all place the strike on 16 November, and Clearwater records the report at 05:58 UTC. The IMO register lists the same attack on 17 November, apparently the date of the navigational warning, and that discrepancy is recorded rather than followed.",
+          "summary": "ON PHOENIX, a Panama flagged products tanker with IMO 9893228, was struck by an unknown projectile at 05:58 UTC on 16 November 2026 while transiting outbound in the Strait of Hormuz, in position 26-19.9N 056-34.6E, about 2.4 nautical miles east of Ras Hindi and about 3 nautical miles off the coast of Oman. The projectile hit the engine room and started a fire, and a tug was sent to assist. The company security officer reported all crew accounted for with no casualties, and the German Navy Shipping Centre recorded that no crew member was injured.",
+          "sources": [
+            {
+              "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_115_19-nov.pdf",
+              "source": "UKMTO warning 207-26 and 209-26 via JMIC advisory update 115, 19 November 2026"
+            },
+            {
+              "url": "https://hydrography.paknavy.gov.pk/wp-content/plugins/navarea-warnings/custom_uploaded_warnings_for_navarea/20261117SEC%20444.txt",
+              "source": "NAVAREA IX warning 444/26, 17 November 2026"
+            },
+            {
+              "url": "https://www.cwdynamics.com/alerts/alert/33626",
+              "source": "Clearwater Dynamics alert 33626, 16 November 2026"
+            },
+            {
+              "url": "https://maritime-executive.com/article/two-tankers-hit-near-strait-of-hormuz-one-disabled",
+              "source": "The Maritime Executive, 16 November 2026"
+            },
+            {
+              "url": "https://table.media/assets/documents/20261119_security_brief_soh.pdf",
+              "source": "German Navy Shipping Centre security brief Persian Gulf, 19 November 2026"
+            },
+            {
+              "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+              "source": "IMO Middle East confirmed incident register, checked 1 December 2026"
+            }
+          ]
+        },
+        "casualties": {
+          "status": "confirmed",
+          "deaths": 0,
+          "sources": [
+            {
+              "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_115_19-nov.pdf",
+              "source": "UKMTO warning 207-26 and 209-26 via JMIC advisory update 115, 19 November 2026"
+            },
+            {
+              "url": "https://www.cwdynamics.com/alerts/alert/33626",
+              "source": "Clearwater Dynamics alert 33626, 16 November 2026"
+            },
+            {
+              "url": "https://table.media/assets/documents/20261119_security_brief_soh.pdf",
+              "source": "German Navy Shipping Centre security brief Persian Gulf, 19 November 2026"
+            }
+          ],
+          "nationalities": []
+        },
+        "update": {
+          "at": "2026-12-01T00:37:08Z",
+          "text": "First review of a row built only from the IMO register. The register listed ON PHOENIX on 17 November with no attack detail; the UKMTO record, the NAVAREA IX warning and Clearwater Dynamics place the strike at 05:58 UTC on 16 November and identify the vessel as the Panama flagged products tanker ON PHOENIX with IMO 9893228. The reviewed attack date is therefore 16 November, with the register discrepancy recorded. The projectile hit the engine room and caused a fire. No crew casualties were reported, so the death count is recorded as zero on the company security officer, UKMTO and German Navy statements; the number of seafarers aboard is not published and is not inferred.",
+          "sources": [
+            {
+              "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_115_19-nov.pdf",
+              "source": "UKMTO warning 207-26 and 209-26 via JMIC advisory update 115, 19 November 2026"
+            },
+            {
+              "url": "https://hydrography.paknavy.gov.pk/wp-content/plugins/navarea-warnings/custom_uploaded_warnings_for_navarea/20261117SEC%20444.txt",
+              "source": "NAVAREA IX warning 444/26, 17 November 2026"
+            },
+            {
+              "url": "https://www.cwdynamics.com/alerts/alert/33626",
+              "source": "Clearwater Dynamics alert 33626, 16 November 2026"
+            },
+            {
+              "url": "https://maritime-executive.com/article/two-tankers-hit-near-strait-of-hormuz-one-disabled",
+              "source": "The Maritime Executive, 16 November 2026"
+            },
+            {
+              "url": "https://table.media/assets/documents/20261119_security_brief_soh.pdf",
+              "source": "German Navy Shipping Centre security brief Persian Gulf, 19 November 2026"
             }
           ]
         }
