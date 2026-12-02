@@ -23658,6 +23658,82 @@
           ]
         }
       ]
+    },
+    "INC-20261127-013": {
+      "casualties": {
+        "status": "confirmed",
+        "deaths": 0,
+        "sources": [
+          {
+            "url": "https://www.ukmto.org/-/media/ukmto/products/20261130-ukmto_warning_228-26.pdf?rev=95670ae3c02c47ef978e2c089e342b21",
+            "source": "UKMTO warning 228-26: no casualties or environmental impact have been reported"
+          },
+          {
+            "url": "https://ianslive.in/all-10-indian-seafarers-safe-after-drone-attack-on-oil-tanker-near-strait-of-hormuz-sonowal--20261201173237",
+            "source": "India shipping minister, 1 December 2026: all crew of MT Leader safe and accounted for"
+          }
+        ],
+        "nationalities": []
+      },
+      "verification": {
+        "status": "verified",
+        "checked_at": "2026-12-02T01:24:26Z",
+        "vessel_name": "LEADER",
+        "imo": "9403542",
+        "date_utc": "2026-11-27",
+        "vessel_type": "Crude oil tanker",
+        "region": "Strait of Hormuz",
+        "location_text": "6 nautical miles north of Khasab, Oman, Strait of Hormuz",
+        "attack_type": "Struck by an unknown projectile, reported as a drone strike",
+        "date_note": "UKMTO warning 228-26 was issued on 30 November 2026 as a time late report of an attack at 20:18 UTC on 27 November 2026, so the warning date is not the attack date. The IMO register also gives 27 November. India shipping minister described the drone attack on MT Leader as happening on 1 December, a date that no authority or trade report supports for this strike; 1 December is treated here as the date of his statement, and a separate later strike on the same tanker has not been confirmed.",
+        "summary": "Leader, a Liberia flagged crude oil tanker of 74,999 deadweight tonnes, was struck by an unknown projectile at 20:18 UTC on 27 November 2026 during an outbound transit of the Strait of Hormuz, 6 nautical miles north of Khasab, Oman. UKMTO warning 228-26, issued on 30 November as a time late report from the master, records that no casualties or environmental impact had been reported at that time. The IMO register of confirmed incidents lists Leader (IMO 9403542) at the same position and date as damaged. Riviera Maritime Media reported that the tanker was hit by an unmanned aerial vehicle, while UKMTO described the weapon only as an unknown projectile. India shipping minister Sarbananda Sonowal said on 1 December that all 10 Indian seafarers aboard MT Leader and the rest of the crew were safe and accounted for.",
+        "sources": [
+          {
+            "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+            "source": "IMO highlighted confirmed incidents, read 2 December 2026: LEADER (IMO 9403542), 27 November, 6NM north of Khasab, damaged; register total 148 confirmed incidents and 26 seafarer fatalities as at 1 December 2026"
+          },
+          {
+            "url": "https://www.ukmto.org/-/media/ukmto/products/20261130-ukmto_warning_228-26.pdf?rev=95670ae3c02c47ef978e2c089e342b21",
+            "source": "UKMTO warning 228-26, incident 27 November 2026 at 20:18 UTC, 6NM north of Khasab: a tanker was struck by an unknown projectile on an outbound transit, no casualties or environmental impact reported"
+          },
+          {
+            "url": "https://www.seatrade-maritime.com/security/four-vessels-hit-in-hormuz-as-houthis-threaten-saudi-ports",
+            "source": "Seatrade Maritime News: on 27 November Liberia flagged tanker Leader was struck during an outbound transit around 6 nm north of Khasab, Oman"
+          },
+          {
+            "url": "https://www.rivieramm.com/news-content-hub/us-claims-strikes-on-blockade-running-bulker-irgc-sea-drone-laying-mines-in-hormuz-90740",
+            "source": "Riviera Maritime Media: the Liberia flagged tanker Leader was struck by a UAV on 27 November while making an outbound transit of the Strait of Hormuz"
+          },
+          {
+            "url": "https://ianslive.in/all-10-indian-seafarers-safe-after-drone-attack-on-oil-tanker-near-strait-of-hormuz-sonowal--20261201173237",
+            "source": "IANS, 1 December 2026, quoting shipping minister Sarbananda Sonowal: all 10 Indian seafarers and the entire crew of MT Leader safe and accounted for"
+          }
+        ]
+      },
+      "updates": [
+        {
+          "at": "2026-12-02T01:24:26Z",
+          "text": "First review of this row. The IMO register and UKMTO warning 228-26 agree on a tanker struck 6NM north of Khasab on 27 November 2026, and Seatrade and Riviera name the ship as Leader, a Liberia flagged crude oil tanker. UKMTO reported no casualties, and India shipping minister said all 10 Indian seafarers and the whole crew were safe, so deaths are recorded as zero rather than unknown. Nationalities are left empty because no death or injury is attributed to a nationality. India dated the strike 1 December; that is recorded as the date of the statement until a separate strike is confirmed.",
+          "sources": [
+            {
+              "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+              "source": "IMO highlighted confirmed incidents, 27 November 2026"
+            },
+            {
+              "url": "https://www.ukmto.org/-/media/ukmto/products/20261130-ukmto_warning_228-26.pdf?rev=95670ae3c02c47ef978e2c089e342b21",
+              "source": "UKMTO warning 228-26"
+            },
+            {
+              "url": "https://www.rivieramm.com/news-content-hub/us-claims-strikes-on-blockade-running-bulker-irgc-sea-drone-laying-mines-in-hormuz-90740",
+              "source": "Riviera Maritime Media, 27 November strike on Leader"
+            },
+            {
+              "url": "https://ianslive.in/all-10-indian-seafarers-safe-after-drone-attack-on-oil-tanker-near-strait-of-hormuz-sonowal--20261201173237",
+              "source": "IANS, 1 December 2026, minister statement on crew safety"
+            }
+          ]
+        }
+      ]
     }
   },
   "audit": [
@@ -50422,6 +50498,89 @@
             {
               "url": "https://www.cwdynamics.com/alerts/alert/33638",
               "source": "Clearwater Dynamics alert 33638"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "comment_id": 7331669450,
+      "comment_url": "https://github.com/iMariner/maritime-security-tracker/issues/38#issuecomment-7331669450",
+      "author": "iMariner",
+      "received_at": "2026-12-02T01:24:26Z",
+      "incident_id": "INC-20261127-013",
+      "before": {},
+      "change": {
+        "incident_id": "INC-20261127-013",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-02T01:24:26Z",
+          "vessel_name": "LEADER",
+          "imo": "9403542",
+          "date_utc": "2026-11-27",
+          "vessel_type": "Crude oil tanker",
+          "region": "Strait of Hormuz",
+          "location_text": "6 nautical miles north of Khasab, Oman, Strait of Hormuz",
+          "attack_type": "Struck by an unknown projectile, reported as a drone strike",
+          "date_note": "UKMTO warning 228-26 was issued on 30 November 2026 as a time late report of an attack at 20:18 UTC on 27 November 2026, so the warning date is not the attack date. The IMO register also gives 27 November. India shipping minister described the drone attack on MT Leader as happening on 1 December, a date that no authority or trade report supports for this strike; 1 December is treated here as the date of his statement, and a separate later strike on the same tanker has not been confirmed.",
+          "summary": "Leader, a Liberia flagged crude oil tanker of 74,999 deadweight tonnes, was struck by an unknown projectile at 20:18 UTC on 27 November 2026 during an outbound transit of the Strait of Hormuz, 6 nautical miles north of Khasab, Oman. UKMTO warning 228-26, issued on 30 November as a time late report from the master, records that no casualties or environmental impact had been reported at that time. The IMO register of confirmed incidents lists Leader (IMO 9403542) at the same position and date as damaged. Riviera Maritime Media reported that the tanker was hit by an unmanned aerial vehicle, while UKMTO described the weapon only as an unknown projectile. India shipping minister Sarbananda Sonowal said on 1 December that all 10 Indian seafarers aboard MT Leader and the rest of the crew were safe and accounted for.",
+          "sources": [
+            {
+              "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+              "source": "IMO highlighted confirmed incidents, read 2 December 2026: LEADER (IMO 9403542), 27 November, 6NM north of Khasab, damaged; register total 148 confirmed incidents and 26 seafarer fatalities as at 1 December 2026"
+            },
+            {
+              "url": "https://www.ukmto.org/-/media/ukmto/products/20261130-ukmto_warning_228-26.pdf?rev=95670ae3c02c47ef978e2c089e342b21",
+              "source": "UKMTO warning 228-26, incident 27 November 2026 at 20:18 UTC, 6NM north of Khasab: a tanker was struck by an unknown projectile on an outbound transit, no casualties or environmental impact reported"
+            },
+            {
+              "url": "https://www.seatrade-maritime.com/security/four-vessels-hit-in-hormuz-as-houthis-threaten-saudi-ports",
+              "source": "Seatrade Maritime News: on 27 November Liberia flagged tanker Leader was struck during an outbound transit around 6 nm north of Khasab, Oman"
+            },
+            {
+              "url": "https://www.rivieramm.com/news-content-hub/us-claims-strikes-on-blockade-running-bulker-irgc-sea-drone-laying-mines-in-hormuz-90740",
+              "source": "Riviera Maritime Media: the Liberia flagged tanker Leader was struck by a UAV on 27 November while making an outbound transit of the Strait of Hormuz"
+            },
+            {
+              "url": "https://ianslive.in/all-10-indian-seafarers-safe-after-drone-attack-on-oil-tanker-near-strait-of-hormuz-sonowal--20261201173237",
+              "source": "IANS, 1 December 2026, quoting shipping minister Sarbananda Sonowal: all 10 Indian seafarers and the entire crew of MT Leader safe and accounted for"
+            }
+          ]
+        },
+        "casualties": {
+          "status": "confirmed",
+          "deaths": 0,
+          "sources": [
+            {
+              "url": "https://www.ukmto.org/-/media/ukmto/products/20261130-ukmto_warning_228-26.pdf?rev=95670ae3c02c47ef978e2c089e342b21",
+              "source": "UKMTO warning 228-26: no casualties or environmental impact have been reported"
+            },
+            {
+              "url": "https://ianslive.in/all-10-indian-seafarers-safe-after-drone-attack-on-oil-tanker-near-strait-of-hormuz-sonowal--20261201173237",
+              "source": "India shipping minister, 1 December 2026: all crew of MT Leader safe and accounted for"
+            }
+          ],
+          "nationalities": []
+        },
+        "update": {
+          "at": "2026-12-02T01:24:26Z",
+          "text": "First review of this row. The IMO register and UKMTO warning 228-26 agree on a tanker struck 6NM north of Khasab on 27 November 2026, and Seatrade and Riviera name the ship as Leader, a Liberia flagged crude oil tanker. UKMTO reported no casualties, and India shipping minister said all 10 Indian seafarers and the whole crew were safe, so deaths are recorded as zero rather than unknown. Nationalities are left empty because no death or injury is attributed to a nationality. India dated the strike 1 December; that is recorded as the date of the statement until a separate strike is confirmed.",
+          "sources": [
+            {
+              "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+              "source": "IMO highlighted confirmed incidents, 27 November 2026"
+            },
+            {
+              "url": "https://www.ukmto.org/-/media/ukmto/products/20261130-ukmto_warning_228-26.pdf?rev=95670ae3c02c47ef978e2c089e342b21",
+              "source": "UKMTO warning 228-26"
+            },
+            {
+              "url": "https://www.rivieramm.com/news-content-hub/us-claims-strikes-on-blockade-running-bulker-irgc-sea-drone-laying-mines-in-hormuz-90740",
+              "source": "Riviera Maritime Media, 27 November strike on Leader"
+            },
+            {
+              "url": "https://ianslive.in/all-10-indian-seafarers-safe-after-drone-attack-on-oil-tanker-near-strait-of-hormuz-sonowal--20261201173237",
+              "source": "IANS, 1 December 2026, minister statement on crew safety"
             }
           ]
         }
