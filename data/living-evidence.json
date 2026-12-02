@@ -23794,6 +23794,33 @@
           ]
         }
       ]
+    },
+    "INC-20261118-019": {
+      "casualties": {
+        "status": "unknown",
+        "deaths": null,
+        "nationalities": []
+      },
+      "updates": [
+        {
+          "at": "2026-12-02T07:30:00Z",
+          "text": "Duplicate record check, no separate attack. This row describes the same attack on the ADNOC Logistics and Services tanker NAVIG8 MESSI (IMO 9482859) on the evening of 17 November 2026 that is already reviewed as INC-20261118-001, with one death and 11 injured. ADNOC Logistics and Services said on 26 November that the Jordanian crew member unaccounted for since the attack had been found deceased and that 11 crew were injured, nine discharged from hospital and two still in care. This row carries the 18 November date because UKMTO warning 211-26 was issued that day as a time-late report, 13 nautical miles north of Khasab with one crew member unaccounted for. The casualty line here is reset to unknown so that the single death cannot be counted a second time if this row is reviewed; the death and the injured snapshot stay on INC-20261118-001.",
+          "sources": [
+            {
+              "url": "https://adnocls.ae/en/news-and-media/press-releases/2026/26-november-update",
+              "source": "ADNOC Logistics & Services, 26 November 2026: Jordanian crew member found deceased, 11 injured, attack dated 17 November 2026"
+            },
+            {
+              "url": "https://www.wam.ae/en/article/c3g7qqb-adnoc-ls-confirms-missing-jordanian-crew-member",
+              "source": "WAM, 26 November 2026, carrying the ADNOC L&S statement"
+            },
+            {
+              "url": "https://www.ukmto.org/recent-incidents",
+              "source": "UKMTO warning 211-26, issued 18 November 2026 as a time-late report, 13NM north of Khasab, one crew member unaccounted for"
+            }
+          ]
+        }
+      ]
     }
   },
   "audit": [
@@ -50708,6 +50735,40 @@
             {
               "url": "https://www.britoil.com.sg/hubfs/Vessel%20specs/B80%20Vessel%20Specs%202025-12-26.pdf",
               "source": "Britoil Offshore Services vessel specification"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "comment_id": 7338348843,
+      "comment_url": "https://github.com/iMariner/maritime-security-tracker/issues/38#issuecomment-7338348843",
+      "author": "iMariner",
+      "received_at": "2026-12-02T07:34:32Z",
+      "incident_id": "INC-20261118-019",
+      "before": {},
+      "change": {
+        "incident_id": "INC-20261118-019",
+        "casualties": {
+          "status": "unknown",
+          "deaths": null,
+          "nationalities": []
+        },
+        "update": {
+          "at": "2026-12-02T07:30:00Z",
+          "text": "Duplicate record check, no separate attack. This row describes the same attack on the ADNOC Logistics and Services tanker NAVIG8 MESSI (IMO 9482859) on the evening of 17 November 2026 that is already reviewed as INC-20261118-001, with one death and 11 injured. ADNOC Logistics and Services said on 26 November that the Jordanian crew member unaccounted for since the attack had been found deceased and that 11 crew were injured, nine discharged from hospital and two still in care. This row carries the 18 November date because UKMTO warning 211-26 was issued that day as a time-late report, 13 nautical miles north of Khasab with one crew member unaccounted for. The casualty line here is reset to unknown so that the single death cannot be counted a second time if this row is reviewed; the death and the injured snapshot stay on INC-20261118-001.",
+          "sources": [
+            {
+              "url": "https://adnocls.ae/en/news-and-media/press-releases/2026/26-november-update",
+              "source": "ADNOC Logistics & Services, 26 November 2026: Jordanian crew member found deceased, 11 injured, attack dated 17 November 2026"
+            },
+            {
+              "url": "https://www.wam.ae/en/article/c3g7qqb-adnoc-ls-confirms-missing-jordanian-crew-member",
+              "source": "WAM, 26 November 2026, carrying the ADNOC L&S statement"
+            },
+            {
+              "url": "https://www.ukmto.org/recent-incidents",
+              "source": "UKMTO warning 211-26, issued 18 November 2026 as a time-late report, 13NM north of Khasab, one crew member unaccounted for"
             }
           ]
         }
