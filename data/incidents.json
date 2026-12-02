@@ -1,6 +1,438 @@
 [
   {
     "region": "Strait of Hormuz",
+    "date_utc": "2026-12-02",
+    "summary": "An LNG carrier was struck by an unidentified projectile while exiting the Strait of Hormuz, according to gCaptain. The report describes it as the second reported attack on a tanker transiting the waterway, but gives no vessel name, damage or casualty details.",
+    "official_source_cited": "UKMTO",
+    "conflicting": false,
+    "confidence": 0.85,
+    "vessel_name": "GLASGOW",
+    "imo": null,
+    "flag": "Liberia",
+    "vessel_type": "LNG/LPG carrier",
+    "vessel_category": "merchant",
+    "lat": 26.55,
+    "lon": 56.35,
+    "location_text": "Strait of Hormuz, while exiting the strait",
+    "attack_type": "other",
+    "damage": "struck by unidentified projectile",
+    "casualties": "two Indian seafarers reported safe",
+    "attribution_claimed": null,
+    "independent_evidence": true,
+    "id": "INC-20261202-001",
+    "sources": [
+      {
+        "url": "https://gcaptain.com/lng-carrier-struck-by-projectile-in-strait-of-hormuz/",
+        "source": "gCaptain",
+        "source_type": "news",
+        "side": "neutral",
+        "kind": "media",
+        "published_at": "2026-12-02T21:15:21Z",
+        "title": "LNG Carrier Struck by Projectile in Strait of Hormuz"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HNDZIUW9HRlpBMXJKelVuNlRBUjNqdnhLZm5xMlRoMXdMWTRpQU5zYndlYl9zXy1yT0lma3EtZFFHeHlHTVVjcEFmY3ZGWms5ZFVKYlM4a1RpQkdKa2ttdEo5ZWVxV1lGeEhGR0xSeVJELXhpUmkwNTlRRkZHVmc?oc=5",
+        "source": "gCaptain",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-12-02T21:15:21Z",
+        "title": "LNG Carrier Struck by Projectile in Strait of Hormuz - gCaptain"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9EMVBDOUxpSmVUTHVCWXg2WUVhUzZBSkJLZVVFYVJMQWdxTmlaX01hZHNmYTJ3OVp1Z3EzdUlCdDQ5RFJJekhScW9MNnFiQ3h4TkU2YmFOcTRyQm5waFpDUjlUN08zM0hfcU1mZUV3blBNQmt0S3c?oc=5",
+        "source": "DNE Africa",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-12-02T19:37:00Z",
+        "title": "World news today, 2 Dec: LNG tanker attack in Hormuz - DNE Africa"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kcF9LaVU4aDVhNXZzYzlpNmxNY2RHTTZlS3Q1T1dVRnpaak16bDFqTGNVM005YjlPU25fT21JNlduenAxNHF5WGhkSWFoYmZHMW91YUxYTTc2T0J1VFVVUG5GNXQ?oc=5",
+        "source": "Daijiworld",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-12-02T17:27:34Z",
+        "title": "Two Indian seafarers safe after LNG tanker attacked in Strait of Hormuz - Daijiworld"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYjI0WGF5WDljS1J1WHA0TnluUGhJVzRIUWpWaVo3RzRKY3hnMTN4OVdvMlhIRFIxRVY4bEF4cERHSWMyRGgxcXlvMWNqczlqcUlmRnB2NWtDS3IzdG5hbVBZSGpqbU43ajdWaHpnRWxjbEFYNzFjRU9qeXRrM2ZMMk5NVmJSaVIzZzhEaTB6V0ZjMkJjblM1NVdvN3ljMVM1SG1ZLWdBZnFOSmlB?oc=5",
+        "source": "Arab Times Kuwait News",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-12-02T16:50:41Z",
+        "title": "LNG tanker struck by unknown projectile while exiting Strait of Hormuz - Arab Times Kuwait News"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYm03Q0dTR3hoWGs0ckJ3VTZIcHlNQnBrTEVBR1dlV0Y0WUlLSk50cno5cjBIV1VzSTJhQWE1TnhLWENDcWRVZDdsZXd2T0pwVEVna0JiTFBkMnI5ZjRrMUdkaHRFR1h0QVhJWlowNmJyOUR1dWdnekx4MDhSRkc5VWQ2SVVBRlJqbW5KcHRyMldwMDY1TktDdTZIRV8?oc=5",
+        "source": "INDIA New England News",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-12-02T16:46:22Z",
+        "title": "Indian Seafarers Safe After LNG Tanker Attacked in Strait of Hormuz - INDIA New England News"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTGtzVWdhRWZka2VJa0tBVW1QU0lwWTcxa1Z5Z3BtOUk5R2ZJci1Cc2c3blNEcWszZVNNX24zaDVBSVFQdVF3OF8zVDV2akdoRFdtbllpMFFtRWtGZHRIOHQ1YUJuS1k3WENWN3FvM29UeWFFbjFnWFVtMFZVZ2pDMXFpX3ZqQzhYZEFxU0IzdVhJNWVld0ZvU1pyQWs?oc=5",
+        "source": "Quantum Commodity Intelligence",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-12-02T16:35:12Z",
+        "title": "UKMTO reports LNG tanker hit as Gulf attacks continue - Quantum Commodity Intelligence"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUGhHQi12OXQ1enlpMmg0MEFtNElJS0lxSWJpYS13ampJa2VzaUNlX1AyblJFWVdsRW1JdE1MMS00OEJTUlI3UFNqOUlmNFZIR0hIUFpTNDFUYTd3a3JyWFpMeEx5UXQyNngzNGtTUjZ3bENhbGRqUkhpZW9TQ2hSRFBsb25IRExvN0F0LXl5eVBPdEhlRmIzZkVjaDAzcVZjOXVDOG1NYmNKQzFOWnMyUEJB?oc=5",
+        "source": "Demócrata",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-12-02T15:30:46Z",
+        "title": "Projectile attack on an LNG tanker in Oman - Demócrata"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPME01Q2FYck91TnQ3MzRZS3NraFV2YVh2S0l5dlpqdW5hOGRzVUZaQVVJNzMtODBoSUMtaVFRRmhTUmpZWWU4OWw0STYxUVJiVWYtQzhnMWlFbzZXTXRjdkFqbDV3ak1hS2drbnRtb2R2cDVwSE13OWRzTzdfeUxkSk9rRjRBSndCbm5uaE1VcDJzay1LNmp3ck9wbjhaQjdBQ0Z1dWtzUHB0Z190QlBNeU5kblAwcUJEX0JCOTBXVnJmbGRWQXk1dGRxOWtOT01nODZqUjV1XzVmc2tjQS1EMU5ITHZhN1Y4cm5B?oc=5",
+        "source": "Big News Network.com",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-12-02T14:50:00Z",
+        "title": "Another Liberia-flagged vessel carrying 2 Indian seafarers attacked in Hormuz, all crew safe: Shipping Minister - Big News Network.com"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTS0wdFhDOHJlX205M2x5RHlyWU1yZW1rSWRBd1M4SWRSQS1LNlFaMmFicDA4LXVDRkxoWTdrbmJPcGNwYzBoaExieFlrdUxKbzZpNWZWU0ZLR05XTWZRZ0lZQXctcU0wcTlBNkxuQ2pYejlDdzRRU3dFQ2tBbjRrVHpBY0wwNmtBRjRlcTNJVGZ5STdoT3lCQnNMUzVEWGV3N1NGWEhpLUZqTEdKVFNmekZjQWZ2d3JhNGpjZzdYWGlPalQ1QXdLakI0VzdyWENrSmZNUXF6YnVQTlHSAeABQVVfeXFMT0R2a3lFY0dzakNHVG9jWEc3cWpnUjVfS3I1REx3M0VHNjR0U3djTXhfQzJubFZ1ZFJ1d0E2Y05QbW9ZS3VNMDdTeVl2QlNFNVlDNjRFNGtBTmx6ZU1TU0J1U2dOYjN4TmpQZWpkZ21nVzlRV0tFRG5vTzhSUGtYUTN1Z2EtWUFMZ0gtT2hmeVlnajdkTk40WHBpejZwbE5Yd3pTY3Z2azB5WElFVzk1X1JHWTk1QjhwNDN0R3ZKN0lwdEN4ZlJtQ3ptTUFnWEE0LTRGWkU3T1VzOXhRQ1g5WlE?oc=5",
+        "source": "India Today",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-12-02T14:45:58Z",
+        "title": "2 Indian sailors aboard LNG tanker attacked in Hormuz, second strike in 2 days - India Today"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYjNPZVNVY2ZJaGQ5LVFTTTAzS1IyTmRuOWxLZlQyQm0xZksyQXN4U3BmM0o1X0Njdk5EWDR1a2I5Nk5wbkpNU2hxMUxsWDVqZ0hCaVhaMktlakdXMjMzVjAtUFpiaGthSG02cWl6WU90d3ZwSjVMaE1Oa0ZCVFFqRFhkM1FmNDdOVEprSnBkRHFGWnpLNV93ZXltUG9PUlFLbHZtNThkRFRkRnF5dTREN3l1Q3pJbk5E0gHAAUFVX3lxTFBidlJuLWpZamJsNkpVd1Y4QS1IWXN2WV9YSXhVLVhERDI3TmNKZVJSWUNPam1LeXRxeFdwOE8tRFVaV2stajdfT1hSQWdjeG80VE5QWm5CSG54SHVJX1F1VjBNWTlxSnpNelNKbTBMLUZoYU5CZkpYMkNhay11bC1RdHdkbVl5RjVmOWpkT3lwS19uT01jM0pwWFktdWxaX2pGM2VIaTN0YTdqQml0X0RCRE1oSWNzNXVXcTEtSDJicw?oc=5",
+        "source": "Mangalorean.com",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-12-02T14:44:26Z",
+        "title": "Both Indian seafarers safe after projectile attack on tanker in Strait of Hormuz: Sonowal - Mangalorean.com"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVHh3TU0tZTVSbFUyQWhQZXJfMlRBTm43Wl9DbzYtemx5MzZvWlNUd3dGRGxnV1JZUk5jeUQxNzBWdVNZNi1sVmZDRUNYTVVFbS1uYW4yTGtveHhRWGFJaXNNNnZCNjFNck9pd0luTnVKS1NCLV8tM0RnVHJLVVlTdFJvcVFsR3lrMzZVbElvNTctQQ?oc=5",
+        "source": "WANA News Agency",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-12-02T13:58:33Z",
+        "title": "LNG Carrier Hit by Unknown Projectile While Exiting Strait of Hormuz - WANA News Agency"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT2hteTdxT2FBWEFvbVUzV21LU3V1dHRQMFhZR0FtMllhOUhIUWZfWkVJSksyenRpR0hSS3NNWHM4Yi1GTlBBRHNJR2NRZk05TlA1R0cwdWE4cVV1Z2VpRWYzU1gyOGlrSUhKbG1nRDA0Q0g4ekdsRnFZdEQ3UFdIdVE0N3ByTUs0RnNnMVNkNFVRazZnVUNGUXBsLVFEMlR1VGpISnV4QmxjY2dxc2ZPVFg4TWNoVEJNNHVtNC1WYnh1cmpsMlFwTmFfVHlfTm5uWS1KdFh30gHbAUFVX3lxTE5GTXVQVXJFTi1fNi1yelRvcFFyRFlhMmdiNm9idTRydEJNSG11cjdReFVYd1R4cExTZjA5RkxkekZmb1JiQ29JMXcxQ09Rc2JZM0diU3I2NjNocWl3VzdHSE1Kd1NNSnBnUXBMQWpRb1Y3aEd5R1VZN21nQUVJMUxPTFZsdkF2MDc5QzhDdHJJWUR2T1FldVdGaDVKbUZPRXlOV2ZzVXZvZDdTc0F1TTRHeGtBTlhVcnJtZ200cThJZ183SkMwbzN3RzhvTHBjS1hpTGVSdlFpLWtCMA?oc=5",
+        "source": "Telegraph India",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-12-02T13:48:03Z",
+        "title": "LNG tanker with two Indian sailors hit in Strait of Hormuz attack, entire crew safe: Sonowal - Telegraph India"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbDhTUWdhd1d4SXpvakJ3aVFMQ0pzeHcxSnN5UjZIanMxd2t6SGg1d1dTQ2xaWWVMMUk0MkhmVmtWZURPQTUyVzhFUHhLRWVBT09Db0FHREtPSTUwNFBvMDhyeHc4OHQ2WGxudjM1UTBmU2dHQ3ZxazdHODJoak1aa1I3RHdrX243eS1HSi1PSUdjX3VmUlNDZm9n?oc=5",
+        "source": "Ship & Bunker",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-12-02T13:47:38Z",
+        "title": "LNG Tanker Struck by Projectile in Strait of Hormuz - Ship & Bunker"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc0FzbFVWamdMMlZ3Wnp0QzFTVEJfMGFrai1ZSmxpVTRsTDExWTVqTTdnNjRWNktXbTJDSi14Y0J3YkJPbFp3aEFqODlOQUk4OExMYXA1Y2VQUmYwT19VSHd0MjM2bHFHdTRObkxZQ043U1JGMUtYWWJaWGluamZQeGEwUFlYOVdJdDM5T2U5WDR4OHVMSjltMWtKMklnV3JreGFUVGNLcV8yYWhTOEpCYkI4VEU?oc=5",
+        "source": "The Peninsula Qatar",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-12-02T13:44:40Z",
+        "title": "LNG tanker struck by unknown projectile in Strait of Hormuz: UKMTO - The Peninsula Qatar"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUXRoUEhDdTlwNHR3Yk90YWhuWmZSVWNua2ZJcjZFZGJRcWVQVnhBV2RWY1I3dmVWMkZHRWk4bHVISURmSW95Y0tINURGSFdJeUZKZEZON3VtSWk0VXBlRTh5MVc4N2IyQXpTdmxCQ3d1X09rbTZPVHpDTFlNZTU3S2NFMkNtQVBfSFc5WExqM1k1bkxlZkZIeS1iLU1TRHU5ejhrOU10c2o2RmV5VmNUTmxyWGltRUxVclI1WlZoVlAwSmxzRmV5ckg3bUZLRUNRQlB2ZzFDLUFTNkpmVkRGeEFIQXFiN29hbDJ3ctIB7AFBVV95cUxOUXRoUEhDdTlwNHR3Yk90YWhuWmZSVWNua2ZJcjZFZGJRcWVQVnhBV2RWY1I3dmVWMkZHRWk4bHVISURmSW95Y0tINURGSFdJeUZKZEZON3VtSWk0VXBlRTh5MVc4N2IyQXpTdmxCQ3d1X09rbTZPVHpDTFlNZTU3S2NFMkNtQVBfSFc5WExqM1k1bkxlZkZIeS1iLU1TRHU5ejhrOU10c2o2RmV5VmNUTmxyWGltRUxVclI1WlZoVlAwSmxzRmV5ckg3bUZLRUNRQlB2ZzFDLUFTNkpmVkRGeEFIQXFiN29hbDJ3cg?oc=5",
+        "source": "Rediff.com",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-12-02T13:41:09Z",
+        "title": "LNG Tanker MT Glasgow hit in Strait of Hormuz attack, crew safe: Sonowal - Rediff.com"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcml4d0VfeVNNd2V2NXI0dGk4MlIxdG93YUJVWmdMaGNkanpsZVJ2bUhUWHZmM1JRWmpVQWdpM29GRmx5dWFsdi0xb256UWhOTmZvNEFsS20tbkI1dHFzcXdtaUtodE1McUhHRlhlU2JKSERUa3BEamo3Vktoa0k2RkpISmFMWXB4Vk5uS2hQM1dxWHlENzlwaVAtM01VTXNUS3dCMTdzR2hZdm8?oc=5",
+        "source": "Reuters",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-12-02T13:33:59Z",
+        "title": "LNG tanker hit by projectile in Strait of Hormuz, UKMTO says - Reuters"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNczhoMVFKUXUwcHRLOTdVMDNWMlZ3aUhPUFUzWE9HbFZTbFVheU1ybWt1Rm9mZ0JFWGpKVkVjd3JHWDNPZ2UwQ2lfMU1Icl9MVU5rTlE5bTZsTWxzNGR1Q3l6RXlsX3hITGppTlgxZE84cllCSlJ4U1RTRHRyLTNvYWFmWXZzR1ZRaTgybWxoVXgwWThDNjVyRC01aWFQajdGdnpJRmdVVlFzc052NmdpdXVhS1NMa2txT2lB0gHOAUFVX3lxTE1jOVhNTkpsVF8xNEQwV3k3TFhqT3RkMlBJYThhT3ZheG5UZW0ybXg3M1pKR28wYnU5ZFN3ODVMcS1EZTFTdndlMXFxWkpodUtDaVFWS19XZ0w3cUVadDV0UkRpSnhGM3hxb3VkQlc4MmdQRm9STzBrYlFVYXZMUTliR0RBMnB3OEFKUnkwOVpEU0p1RV9FVzBNSXRLNFRyMWNCX3NFVDRlNmFoTkxCQlIwUEpmbXZhdkxodldIVi1hWldFeGx2NW54VUM3d3VB?oc=5",
+        "source": "Gulf News",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-12-02T13:26:30Z",
+        "title": "Middle East war: Maritime security concerns rise as LNG tanker hit in Hormuz - Gulf News"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYzlYTU5KbFRfMTREMFd5N0xYak90ZDJQSWE4YU92YXhuVGVtMm14NzNaSkdvMGJ1OWRTdzg1THEtRGUxU3Z3ZTFxcVpKaHVLQ2lRVktfV2dMN3FFWnQ1dFJEaUp4RjN4cW91ZEJXODJnUEZvUk8wa2JRVWF2TFE5YkdEQTJwdzhBSlJ5MDlaRFNKdUVfRVcwTUl0SzRUcjFjQl9zRVQ0ZTZhaE5MQkJSMFBKZm12YXZMaHZXSFYtYVpXRXhsdjVueFVDN3d1QdIBzgFBVV95cUxNYzlYTU5KbFRfMTREMFd5N0xYak90ZDJQSWE4YU92YXhuVGVtMm14NzNaSkdvMGJ1OWRTdzg1THEtRGUxU3Z3ZTFxcVpKaHVLQ2lRVktfV2dMN3FFWnQ1dFJEaUp4RjN4cW91ZEJXODJnUEZvUk8wa2JRVWF2TFE5YkdEQTJwdzhBSlJ5MDlaRFNKdUVfRVcwTUl0SzRUcjFjQl9zRVQ0ZTZhaE5MQkJSMFBKZm12YXZMaHZXSFYtYVpXRXhsdjVueFVDN3d1QQ?oc=5",
+        "source": "Gulf News",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-12-02T13:26:30Z",
+        "title": "Middle East war: Maritime security concerns rise as LNG tanker hit in Hormuz - Gulf News"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTm90SlhZUlVYN25ISEg5UktfV0ozaVJiZHZtLU93dnFTWXZDNDAwUXp1bW5DaDVOdGdtU2NxUzF1ZzBuQnlNMDMteUMxc0pwNGVrNGpGNXhNazYxd21xVTB1QlBxaFdGTTRMaGFsMUhJYnZYRFhyRzhrOGpCWG9QSzVEbDY2SnBSZ0RSSmxWT192QmNTUWhvTnhoWGRjQ2RBSFZ1eURXcUhyUkp5bXliaDhudUNvek16ZGQ3VThMcktGOFIwMS13QS1hZDQ2REhJanBpOVNpQUE1QjhfOTJQT25nd3dBN3dPMjFSN2FGZjhfQXF1?oc=5",
+        "source": "ANI News",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-12-02T14:17:00Z",
+        "title": "Another Liberia-flagged vessel carrying 2 Indian seafarers attacked in Hormuz, all crew safe: Shipping Minister - ANI News"
+      }
+    ],
+    "first_seen": "2026-12-02T21:58:39Z",
+    "last_updated": "2026-12-02T21:59:05Z",
+    "verification_issue": 527,
+    "verdict": null,
+    "published_in": [],
+    "status": "confirmed",
+    "status_changed_at": "2026-12-02T21:58:45Z",
+    "date_approx": false,
+    "position_approx": true
+  },
+  {
+    "region": "Strait of Hormuz",
+    "date_utc": "2026-12-02",
+    "summary": "India's Shipping Minister said another Liberia-flagged vessel carrying two Indian seafarers was attacked in the Strait of Hormuz and that all crew are safe. No vessel name, weapon or damage details were given.",
+    "official_source_cited": "India's Shipping Minister",
+    "conflicting": false,
+    "confidence": 0.7,
+    "vessel_name": null,
+    "imo": null,
+    "flag": "Liberia",
+    "vessel_type": null,
+    "vessel_category": "merchant",
+    "lat": 26.55,
+    "lon": 56.35,
+    "location_text": "Strait of Hormuz",
+    "attack_type": "other",
+    "damage": null,
+    "casualties": "all crew safe, including 2 Indian seafarers",
+    "attribution_claimed": null,
+    "independent_evidence": true,
+    "id": "INC-20261202-002",
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTm90SlhZUlVYN25ISEg5UktfV0ozaVJiZHZtLU93dnFTWXZDNDAwUXp1bW5DaDVOdGdtU2NxUzF1ZzBuQnlNMDMteUMxc0pwNGVrNGpGNXhNazYxd21xVTB1QlBxaFdGTTRMaGFsMUhJYnZYRFhyRzhrOGpCWG9QSzVEbDY2SnBSZ0RSSmxWT192QmNTUWhvTnhoWGRjQ2RBSFZ1eURXcUhyUkp5bXliaDhudUNvek16ZGQ3VThMcktGOFIwMS13QS1hZDQ2REhJanBpOVNpQUE1QjhfOTJQT25nd3dBN3dPMjFSN2FGZjhfQXF1?oc=5",
+        "source": "ANI News",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-12-02T14:17:00Z",
+        "title": "Another Liberia-flagged vessel carrying 2 Indian seafarers attacked in Hormuz, all crew safe: Shipping Minister - ANI News"
+      }
+    ],
+    "first_seen": "2026-12-02T21:58:54Z",
+    "last_updated": "2026-12-02T21:59:05Z",
+    "verification_issue": null,
+    "verdict": null,
+    "published_in": [],
+    "status": "merged",
+    "merged_into": "INC-20261202-001",
+    "position_approx": true
+  },
+  {
+    "region": "Black Sea",
+    "date_utc": "2026-12-02",
+    "summary": "Russia's defence ministry said its forces struck a dry-cargo vessel in the Black Sea about 88 km south-west of Odesa with precision weapons and drones, claiming it carried dual-use cargo for Ukraine's armed forces. No vessel name, damage assessment or casualty details were given, and the claim is not independently confirmed.",
+    "official_source_cited": null,
+    "conflicting": false,
+    "confidence": 0.6,
+    "vessel_name": null,
+    "imo": null,
+    "flag": null,
+    "vessel_type": "general cargo",
+    "vessel_category": "merchant",
+    "lat": 46.49,
+    "lon": 30.74,
+    "location_text": "Black Sea, 88 km south-west of Odesa, Ukraine",
+    "attack_type": "other",
+    "damage": "vessel struck",
+    "casualties": null,
+    "attribution_claimed": "Russia's defence ministry claimed it",
+    "independent_evidence": false,
+    "id": "INC-20261202-003",
+    "sources": [
+      {
+        "url": "https://t.me/mod_russia/69544",
+        "source": "Russian Ministry of Defence",
+        "source_type": "telegram",
+        "side": "ru",
+        "kind": "official",
+        "published_at": "2026-12-02T14:03:19+00:00",
+        "title": null
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeTQ0Zm1BWER2Q1Q0MWk5UlB0OGtIanNaMVF4M3p2TmxkSDUwV1ZtYXBoQ3J2dzB5N01KcUlQWjZQZDJfSGd3MGFSSWp2akNvUDhOZEZzYlFtUFJ4ZHhwM1RBdDdhVVQ5c1EwOE9lVWJlOE9Fd2h4bWRLWnRfWWxxcUxRZXBvU041SG5FTTJR?oc=5",
+        "source": "Daily Times",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-12-02T12:20:34Z",
+        "title": "Russian forces hit vessel in Black Sea, Moscow says - Daily Times"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBodmh6QWJ4NVpYVUEwelp6TUlfQURvTlRsUHAyU0dYSTAySndaU1dYd2M2d0h1MjQweUJhU2Z4N1ZBTEdldWRZeWNITkV2Rmc?oc=5",
+        "source": "وكالة سبأ",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-12-02T11:25:50Z",
+        "title": "Russian forces target data, logistics, and gas facilities in Ukraine, as well as vessel in Black Sea Moscow – Saba: The Russian Ministry of Defense announced on Wednesday that its forces continued drone strikes overnight, targeting fuel, transport, communicat - وكالة سبأ"
+      }
+    ],
+    "first_seen": "2026-12-02T21:58:54Z",
+    "last_updated": "2026-12-02T21:59:03Z",
+    "verification_issue": 528,
+    "verdict": null,
+    "published_in": [],
+    "status": "claimed",
+    "position_approx": true
+  },
+  {
+    "region": "Strait of Hormuz",
+    "date_utc": "2026-12-02",
+    "summary": "A Liberia-flagged tanker named MT Leader was attacked by a drone in the Strait of Hormuz, according to Marine Insight. The report says 10 Indian seafarers aboard were safe.",
+    "official_source_cited": null,
+    "conflicting": false,
+    "confidence": 0.6,
+    "vessel_name": "LEADER",
+    "imo": null,
+    "flag": "Liberia",
+    "vessel_type": "tanker",
+    "vessel_category": "merchant",
+    "lat": 26.55,
+    "lon": 56.35,
+    "location_text": "Strait of Hormuz",
+    "attack_type": "drone (UAV)",
+    "damage": null,
+    "casualties": "10 Indian seafarers reported safe",
+    "attribution_claimed": null,
+    "independent_evidence": false,
+    "id": "INC-20261202-004",
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa1NfUFFYUEx4UVo0Nmp6SWRybXJtMzNkNHFfTEtvdFJmZXdyVmU3d0JpS0Q3d1BWNzYtZ0haLWNLMWMtcEhER3lsMTBWYWhralRZOEZyakJDd3JjbXhKUFdMRlcwVFdUeVZsMmxKNVJnWmc3R29QbEstRnowTWM0aFVVSGFWWUw2WVhqY1Y1RVF2WGs?oc=5",
+        "source": "Marine Insight",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-12-02T12:30:26Z",
+        "title": "10 Indian Seafarers Safe After Drone Attack On Liberia-Flagged Tanker MT Leader In Strait Of Hormuz - Marine Insight"
+      }
+    ],
+    "first_seen": "2026-12-02T21:59:03Z",
+    "last_updated": "2026-12-02T21:59:03Z",
+    "verification_issue": 529,
+    "verdict": null,
+    "published_in": [],
+    "status": "claimed",
+    "position_approx": true
+  },
+  {
+    "region": "Strait of Hormuz",
+    "date_utc": "2026-12-02",
+    "summary": "Iran said a tanker caught fire after hitting a sea mine in the Strait of Hormuz, according to a DD News headline. No vessel name, exact date, position or casualty details are given.",
+    "official_source_cited": null,
+    "conflicting": false,
+    "confidence": 0.5,
+    "vessel_name": null,
+    "imo": null,
+    "flag": null,
+    "vessel_type": "tanker",
+    "vessel_category": "merchant",
+    "lat": 26.55,
+    "lon": 56.35,
+    "location_text": "Strait of Hormuz",
+    "attack_type": "mine",
+    "damage": "tanker caught fire",
+    "casualties": null,
+    "attribution_claimed": null,
+    "independent_evidence": false,
+    "id": "INC-20261202-005",
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQODM3VTBSVTQ0WHJHNXp6RGwxMlhrRHRUb1EwUnNOc1ZjYVRpSXZScG9pbVhBZ1owMjRoQzlPNEE5emNUV0RmNUhydHBZSGN3OEtYSFhRcGlPWFBBX013VkpjNGZ2YzlEMXhzS0R6S3Z3eDJtQXNPZzcxVjlDZ2JnQTFZQnk2Y0hhME16TXlTUUxmOWZZWk52ajdRUlN1dlU?oc=5",
+        "source": "DD News",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-12-02T10:47:41Z",
+        "title": "Iran says tanker catches fire after hitting sea mine in Strait of Hormuz - DD News"
+      }
+    ],
+    "first_seen": "2026-12-02T21:59:03Z",
+    "last_updated": "2026-12-02T21:59:03Z",
+    "verification_issue": 530,
+    "verdict": null,
+    "published_in": [],
+    "status": "claimed",
+    "position_approx": true
+  },
+  {
+    "region": "Sea of Azov",
+    "date_utc": "2026-12-02",
+    "summary": "Russia's defence ministry said a Ukrainian drone attack damaged two commercial vessels in the port of Azov. No vessel names, damage details or casualties were given, and the claim is attributed to the Russian side only.",
+    "official_source_cited": "Russia's defence ministry",
+    "conflicting": false,
+    "confidence": 0.5,
+    "vessel_name": null,
+    "imo": null,
+    "flag": null,
+    "vessel_type": "general cargo",
+    "vessel_category": "merchant",
+    "lat": 46.1,
+    "lon": 36.8,
+    "location_text": "Azov port, Sea of Azov",
+    "attack_type": "drone (UAV)",
+    "damage": "two commercial vessels damaged",
+    "casualties": null,
+    "attribution_claimed": "Ukraine (Ukrainian drone attack, per Russia's statement)",
+    "independent_evidence": false,
+    "id": "INC-20261202-006",
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYnM2NncyZmlNQ1pXMk9NQ0hMSm5IbFdGT0p6OHdNOGREdGF6U3NudXVXbk1ScDlGcVViMndhdE9YUVJpbG9mX1dSVzc4MVhKVktObDhMYWFVSm8yTHdhNmV6LWRtNFJGUXA2bGtwbGlNRTJQQ1AzMnc5dXhYMjlLUXFJN3ZwX2hxeGZZX2oyc1UxdV9qOUtJUFRqaXRGTDlQ?oc=5",
+        "source": "Haberler",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-12-02T09:59:50Z",
+        "title": "Rusya: Ukrayna'nın İHA saldırısı sonucu Azov Limanı'nda 2 ticari gemi hasar gördü - Haberler"
+      }
+    ],
+    "first_seen": "2026-12-02T21:59:04Z",
+    "last_updated": "2026-12-02T21:59:04Z",
+    "verification_issue": 531,
+    "verdict": null,
+    "published_in": [],
+    "status": "claimed",
+    "position_approx": true
+  },
+  {
+    "region": "Strait of Hormuz",
     "date_utc": "2026-12-01T04:03:36Z",
     "summary": "A headline reports that Iran used anti-ship cruise missiles and that 17 tankers were hit in the Strait of Hormuz. No vessel names, dates, positions, damage or casualty details are given.",
     "official_source_cited": null,
@@ -415,12 +847,13 @@
       }
     ],
     "first_seen": "2026-11-30T14:19:46Z",
-    "last_updated": "2026-11-30T14:19:46Z",
+    "last_updated": "2026-12-02T21:59:05Z",
     "verification_issue": 519,
     "verdict": null,
     "published_in": [],
-    "status": "claimed",
-    "position_approx": true
+    "status": "merged",
+    "position_approx": true,
+    "merged_into": "INC-20261128-005"
   },
   {
     "region": "Strait of Hormuz",
@@ -550,13 +983,14 @@
       }
     ],
     "first_seen": "2026-12-01T04:57:48Z",
-    "last_updated": "2026-12-02T00:17:00Z",
+    "last_updated": "2026-12-02T21:59:05Z",
     "verification_issue": 525,
     "verdict": null,
     "published_in": [],
-    "status": "claimed",
+    "status": "merged",
     "position_approx": true,
-    "date_approx": false
+    "date_approx": false,
+    "merged_into": "INC-20261128-014"
   },
   {
     "region": "Black Sea",
@@ -1272,7 +1706,7 @@
       }
     ],
     "first_seen": "2026-11-30T14:19:50Z",
-    "last_updated": "2026-12-02T00:17:00Z",
+    "last_updated": "2026-12-02T21:59:05Z",
     "verification_issue": 520,
     "verdict": null,
     "published_in": [],
@@ -1969,7 +2403,7 @@
       }
     ],
     "first_seen": "2026-11-28T14:29:03Z",
-    "last_updated": "2026-12-02T00:17:00Z",
+    "last_updated": "2026-12-02T21:59:05Z",
     "verification_issue": 499,
     "verdict": null,
     "published_in": [],
@@ -1983,9 +2417,9 @@
     "summary": "US Central Command said a US aircraft fired precision munitions into the stern of the Palau-flagged Pacific Archer in the Gulf of Oman, saying the ship was violating Washington's blockade of Iranian ports. CENTCOM said it continues to strictly enforce the blockade.",
     "official_source_cited": "US Central Command (CENTCOM)",
     "conflicting": false,
-    "confidence": 0.8,
+    "confidence": 1.0,
     "vessel_name": "PACIFIC ARCHER",
-    "imo": null,
+    "imo": "9222510",
     "flag": "Palau",
     "vessel_type": null,
     "vessel_category": "merchant",
@@ -2016,16 +2450,35 @@
         "kind": "media",
         "published_at": "2026-11-29T18:00:58Z",
         "title": "US disables ship in Gulf of Oman under Iran blockade"
+      },
+      {
+        "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx#9222510-2026-11-26",
+        "source": "IMO (confirmed incidents list)",
+        "source_type": "official",
+        "side": "neutral",
+        "kind": "official",
+        "published_at": "2026-12-02T21:59:05Z",
+        "title": "IMO confirmed incident: PACIFIC ARCHER (IMO 9222510)"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdUVNVHB2NE5wSjZ1bG4wYUhiWUNvUWwyR1FER25HekZ0dTF6VXFuVllKU1RjV1JOa0JLbmtTd3haSWw5UE1wVFE4OWdjbEM1T1paa1FoZkVRcGp3djBSVlVmdmFvV3I2eV9LUFVPcG41Yi1HRDlSM3FVNkdJYzR5RUx6ejJ6ZlZ1dmdFTTdQVncxUXBTSXZNOGd6WTNtcjBrTFpxOHMtcw?oc=5",
+        "source": "Laodong.vn",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-30T03:57:02Z",
+        "title": "US attacks Iranian ship preparing to shell in the Strait of Hormuz - Laodong.vn"
       }
     ],
     "first_seen": "2026-11-28T14:29:09Z",
-    "last_updated": "2026-11-29T20:50:25Z",
+    "last_updated": "2026-12-02T21:59:05Z",
     "verification_issue": 500,
     "verdict": null,
     "published_in": [],
     "status": "reported",
     "position_approx": true,
-    "status_changed_at": "2026-11-29T20:50:25Z"
+    "status_changed_at": "2026-11-29T20:50:25Z",
+    "date_approx": false
   },
   {
     "region": "Black Sea",
@@ -2317,7 +2770,7 @@
       }
     ],
     "first_seen": "2026-11-28T21:51:57Z",
-    "last_updated": "2026-12-02T00:17:00Z",
+    "last_updated": "2026-12-02T21:59:05Z",
     "verification_issue": 501,
     "verdict": null,
     "published_in": [],
@@ -2641,10 +3094,64 @@
         "kind": "official",
         "published_at": "2026-12-01T04:33:02Z",
         "title": "Missed: UKMTO #227 2026-11-28"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZlhya3FNcTZZRk9DdkJ0QzJ1M3RZTGRKNlJzSzNDMW45M1pkaElOQVBhS2w0cExEQl8wRHIyZkx0cF9WTGVuYlg4MWJrQm5pYnBNdEZlLUJRdmpYbmhUY3p6eXlvemNPdjhvYUVxbFY1enFwMloyTkFFR0h6a0FPLUtqSmFfOFR5UXhienhjaWE2NEZKb3cwUW9jV1VVcFZsT0h3?oc=5",
+        "source": "Seatrade Maritime News",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-30T17:14:46Z",
+        "title": "Four vessels hit in Hormuz as Houthis threaten Saudi ports - Seatrade Maritime News"
+      },
+      {
+        "url": "https://www.seatrade-maritime.com/security/four-vessels-hit-in-hormuz-as-houthis-threaten-saudi-ports",
+        "source": "Seatrade Maritime",
+        "source_type": "news",
+        "side": "neutral",
+        "kind": "media",
+        "published_at": "2026-11-30T16:47:11Z",
+        "title": "Four vessels hit in Hormuz as Houthis threaten Saudi ports"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQnYxTTRrdEY1SndSSXpuZWRRbkVZelJNRm9iS1YxSUFjVUZTbFh4b1Z4THhDQkFDSUdnd1o0bG0xbWtrUF9TUlRURkM4dzc4MzkwMjA2M0tEVTVBZjBPc0UzTjgyWVlyeEctRDJfazczYnFFX2JLVWhZeWNaV3cyNmVhQkhYTGhpQTdhWUxycmpacTlzOHRLY2tDNG1ldGM?oc=5",
+        "source": "TradeWinds News",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-30T12:29:30Z",
+        "title": "Iran strikes tanker and tug in Strait of Hormuz - TradeWinds News"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9salYtS3VzUm05U3ZxYy1EMlEzZG5ESHJmRzNFajVwVm0tWmNIZHpWaTl4RUUxcFFUcHZIbEtwT3FyckRLamp3V3E5bGRzVEM2VE1lYzJRQW9ic3d1MUZMb3JBLTVaQQ?oc=5",
+        "source": "7deniz Haber",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-30T14:54:00Z",
+        "title": "Hürmüz Boğazı'nda tankere saldırı - 7deniz Haber"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUzlfZmFQSnhiWWVScnQ1MW5ycE5UZXJKUUgtWHgydlZnV2g4UVQwbml1NDdaSi1jRkpRREpZLTBpV2dBS1Z2VzVtWVJNTGgxT01NWVdpU0NlNENKYnd3OFV3YVJLSk1ZbUNjZUpYOS1oVzR3NHhtZVhITUpmZHdYelJxRGJYal9zelFaZTAxRE1XbTBONWRYWE85VmQ0a1dVUmdKQg?oc=5",
+        "source": "TradeWinds News",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-30T12:29:30Z",
+        "title": "Iran strikes tanker and tug in Strait of Hormuz - TradeWinds News"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUXhQX0VNcG1ueXV5Znh0Vk85SXo4ZnVqUzZmM1ktdkZubEh2R3FrV0FNbFgtZ0JIdC10RXhyY3kxbXpLSVJwQXV0V1d3SHhIblBQZG5OLTZvM0diVVBVaUwwcHBaVzIwellodktsandFQUpaaHExc0hJLVlOelRRX3lYVHM1WkHSAVdBVV95cUxPVlNHcFJsVk85TGlLNkdzMzFZeUlCVGlHZXV2TllvdnRlS2ZaMThERVZCYWFhcC14Tlc2d0xic3ktT1JoZ2FZNU9SNnVjbjFVYnVRVEV1d0E?oc=5",
+        "source": "Mersin Haber",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-30T12:06:00Z",
+        "title": "Hürmüz Boğazı'nda Tankere Yönelik Saldırı Olayı Gerçekleşti - Mersin Haber"
       }
     ],
     "first_seen": "2026-12-02T00:16:48Z",
-    "last_updated": "2026-12-02T00:17:00Z",
+    "last_updated": "2026-12-02T21:59:05Z",
     "verification_issue": null,
     "verdict": null,
     "published_in": [],
@@ -8870,6 +9377,46 @@
     "status": "merged",
     "status_changed_at": "2026-11-22T02:36:24Z",
     "merged_into": "INC-20261121-004",
+    "position_approx": true
+  },
+  {
+    "region": "Gulf of Oman",
+    "date_utc": "2026-11-22T00:00:00Z",
+    "summary": "The IMO lists GM2 (IMO 9194660) as hit at Gulf of Oman on 22 November 2026. Damaged.",
+    "official_source_cited": "IMO confirmed incidents list",
+    "conflicting": false,
+    "confidence": 1.0,
+    "vessel_name": "GM2",
+    "imo": "9194660",
+    "flag": null,
+    "vessel_type": null,
+    "vessel_category": "merchant",
+    "lat": 24.8,
+    "lon": 58.2,
+    "location_text": "Gulf of Oman",
+    "attack_type": "other",
+    "damage": "Damaged.",
+    "casualties": null,
+    "attribution_claimed": null,
+    "independent_evidence": true,
+    "id": "INC-20261122-030",
+    "sources": [
+      {
+        "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx#9194660-2026-11-22",
+        "source": "IMO (confirmed incidents list)",
+        "source_type": "official",
+        "side": "neutral",
+        "kind": "official",
+        "published_at": "2026-12-02T21:59:05Z",
+        "title": "IMO confirmed incident: GM2 (IMO 9194660)"
+      }
+    ],
+    "first_seen": "2026-12-02T21:59:05Z",
+    "last_updated": "2026-12-02T21:59:05Z",
+    "verification_issue": null,
+    "verdict": null,
+    "published_in": [],
+    "status": "confirmed",
     "position_approx": true
   },
   {
