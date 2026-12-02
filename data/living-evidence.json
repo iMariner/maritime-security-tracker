@@ -23734,6 +23734,66 @@
           ]
         }
       ]
+    },
+    "INC-20261128-014": {
+      "casualties": {
+        "status": "unknown",
+        "deaths": null,
+        "sources": [
+          {
+            "url": "https://www.ukmto.org/-/media/ukmto/products/20261130-ukmto_warning_227-26.pdf",
+            "source": "UKMTO warning 227-26: no casualties or environmental impact have been reported at this time; the warning does not state that the tug was unharmed"
+          }
+        ],
+        "nationalities": []
+      },
+      "verification": {
+        "status": "verified",
+        "checked_at": "2026-12-02T01:25:30Z",
+        "vessel_name": "BRITOIL 80",
+        "imo": "9538672",
+        "date_utc": "2026-11-28",
+        "vessel_type": "Anchor handling tug (firefighting vessel)",
+        "region": "Strait of Hormuz",
+        "location_text": "10 nautical miles north east of Dibba, UAE, Strait of Hormuz",
+        "attack_type": "Struck on the port side by an unknown projectile",
+        "date_note": "UKMTO warning 227-26 was issued on 30 November 2026 as a time late report of a strike at 23:00 UTC on 28 November, which was 03:00 on 29 November in UAE local time; one market account dated the damage 29 November for that reason. The IMO register gives 28 November, and the record keeps that date.",
+        "summary": "Britoil 80, a Singapore flagged anchor handling tug of 2,049 gross tonnes owned by Britoil Offshore Services of Singapore, was struck on her port side by an unknown projectile at 23:00 UTC on 28 November 2026, 10 nautical miles north east of Dibba in the Strait of Hormuz. UKMTO warning 227-26, issued on 30 November as a time late report from a verified source, records that no casualties or environmental impact had been reported at that time. The IMO register of confirmed incidents names Britoil 80 (IMO 9538672) at the same position and date, damaged.",
+        "sources": [
+          {
+            "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+            "source": "IMO highlighted confirmed incidents, read 2 December 2026: BRITOIL 80 (IMO 9538672), 28 November, 10NM northeast of Dibba, damaged, with no casualty entry"
+          },
+          {
+            "url": "https://www.ukmto.org/-/media/ukmto/products/20261130-ukmto_warning_227-26.pdf",
+            "source": "UKMTO warning 227-26, incident 28 November 2026 at 23:00 UTC, 10NM northeast of Dibba: a tug was struck on the port side by an unknown projectile, no casualties or environmental impact reported"
+          },
+          {
+            "url": "https://www.britoil.com.sg/hubfs/Vessel%20specs/B80%20Vessel%20Specs%202025-12-26.pdf",
+            "source": "Britoil Offshore Services vessel specification for Britoil 80: IMO 9538672, Singapore flag, anchor handling and towing vessel, fire fighting vessel class 1, 2,049 gross tonnes, built 2010"
+          }
+        ]
+      },
+      "updates": [
+        {
+          "at": "2026-12-02T01:25:30Z",
+          "text": "First review of this row. The IMO register and UKMTO warning 227-26 agree on a tug struck 10NM north east of Dibba at 23:00 UTC on 28 November 2026, and the register names the ship as Britoil 80, which the owner specification confirms as a Singapore flagged anchor handling tug of 2,049 gross tonnes. The row carried the casualty line one person missing, two injured, but that line belongs to a different event: it came from Iranian statements about a fishing vessel struck in the Strait of Hormuz on 29 November, whose rows were merged into this one. No source states a casualty on Britoil 80 and none states that the tug was unharmed, so the death count is recorded as unknown rather than zero, and nationalities are left empty.",
+          "sources": [
+            {
+              "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+              "source": "IMO highlighted confirmed incidents, 28 November 2026"
+            },
+            {
+              "url": "https://www.ukmto.org/-/media/ukmto/products/20261130-ukmto_warning_227-26.pdf",
+              "source": "UKMTO warning 227-26"
+            },
+            {
+              "url": "https://www.britoil.com.sg/hubfs/Vessel%20specs/B80%20Vessel%20Specs%202025-12-26.pdf",
+              "source": "Britoil Offshore Services vessel specification"
+            }
+          ]
+        }
+      ]
     }
   },
   "audit": [
@@ -50581,6 +50641,73 @@
             {
               "url": "https://ianslive.in/all-10-indian-seafarers-safe-after-drone-attack-on-oil-tanker-near-strait-of-hormuz-sonowal--20261201173237",
               "source": "IANS, 1 December 2026, minister statement on crew safety"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "comment_id": 7331690599,
+      "comment_url": "https://github.com/iMariner/maritime-security-tracker/issues/38#issuecomment-7331690599",
+      "author": "iMariner",
+      "received_at": "2026-12-02T01:25:31Z",
+      "incident_id": "INC-20261128-014",
+      "before": {},
+      "change": {
+        "incident_id": "INC-20261128-014",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-02T01:25:30Z",
+          "vessel_name": "BRITOIL 80",
+          "imo": "9538672",
+          "date_utc": "2026-11-28",
+          "vessel_type": "Anchor handling tug (firefighting vessel)",
+          "region": "Strait of Hormuz",
+          "location_text": "10 nautical miles north east of Dibba, UAE, Strait of Hormuz",
+          "attack_type": "Struck on the port side by an unknown projectile",
+          "date_note": "UKMTO warning 227-26 was issued on 30 November 2026 as a time late report of a strike at 23:00 UTC on 28 November, which was 03:00 on 29 November in UAE local time; one market account dated the damage 29 November for that reason. The IMO register gives 28 November, and the record keeps that date.",
+          "summary": "Britoil 80, a Singapore flagged anchor handling tug of 2,049 gross tonnes owned by Britoil Offshore Services of Singapore, was struck on her port side by an unknown projectile at 23:00 UTC on 28 November 2026, 10 nautical miles north east of Dibba in the Strait of Hormuz. UKMTO warning 227-26, issued on 30 November as a time late report from a verified source, records that no casualties or environmental impact had been reported at that time. The IMO register of confirmed incidents names Britoil 80 (IMO 9538672) at the same position and date, damaged.",
+          "sources": [
+            {
+              "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+              "source": "IMO highlighted confirmed incidents, read 2 December 2026: BRITOIL 80 (IMO 9538672), 28 November, 10NM northeast of Dibba, damaged, with no casualty entry"
+            },
+            {
+              "url": "https://www.ukmto.org/-/media/ukmto/products/20261130-ukmto_warning_227-26.pdf",
+              "source": "UKMTO warning 227-26, incident 28 November 2026 at 23:00 UTC, 10NM northeast of Dibba: a tug was struck on the port side by an unknown projectile, no casualties or environmental impact reported"
+            },
+            {
+              "url": "https://www.britoil.com.sg/hubfs/Vessel%20specs/B80%20Vessel%20Specs%202025-12-26.pdf",
+              "source": "Britoil Offshore Services vessel specification for Britoil 80: IMO 9538672, Singapore flag, anchor handling and towing vessel, fire fighting vessel class 1, 2,049 gross tonnes, built 2010"
+            }
+          ]
+        },
+        "casualties": {
+          "status": "unknown",
+          "deaths": null,
+          "sources": [
+            {
+              "url": "https://www.ukmto.org/-/media/ukmto/products/20261130-ukmto_warning_227-26.pdf",
+              "source": "UKMTO warning 227-26: no casualties or environmental impact have been reported at this time; the warning does not state that the tug was unharmed"
+            }
+          ],
+          "nationalities": []
+        },
+        "update": {
+          "at": "2026-12-02T01:25:30Z",
+          "text": "First review of this row. The IMO register and UKMTO warning 227-26 agree on a tug struck 10NM north east of Dibba at 23:00 UTC on 28 November 2026, and the register names the ship as Britoil 80, which the owner specification confirms as a Singapore flagged anchor handling tug of 2,049 gross tonnes. The row carried the casualty line one person missing, two injured, but that line belongs to a different event: it came from Iranian statements about a fishing vessel struck in the Strait of Hormuz on 29 November, whose rows were merged into this one. No source states a casualty on Britoil 80 and none states that the tug was unharmed, so the death count is recorded as unknown rather than zero, and nationalities are left empty.",
+          "sources": [
+            {
+              "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+              "source": "IMO highlighted confirmed incidents, 28 November 2026"
+            },
+            {
+              "url": "https://www.ukmto.org/-/media/ukmto/products/20261130-ukmto_warning_227-26.pdf",
+              "source": "UKMTO warning 227-26"
+            },
+            {
+              "url": "https://www.britoil.com.sg/hubfs/Vessel%20specs/B80%20Vessel%20Specs%202025-12-26.pdf",
+              "source": "Britoil Offshore Services vessel specification"
             }
           ]
         }
