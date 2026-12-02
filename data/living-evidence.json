@@ -23875,6 +23875,71 @@
           ]
         }
       ]
+    },
+    "HIST-ME-20261122-GM2": {
+      "casualties": {
+        "status": "unknown",
+        "deaths": null,
+        "nationalities": []
+      },
+      "verification": {
+        "status": "verified",
+        "checked_at": "2026-12-02T13:45:44Z",
+        "vessel_name": "GM2",
+        "imo": "9194660",
+        "date_utc": "2026-11-22",
+        "vessel_type": "LPG tanker",
+        "region": "Gulf of Oman",
+        "location_text": "Gulf of Oman near the Chabahar approach, about 24 degrees 23 minutes north 060 degrees 55 minutes east per one report",
+        "attack_type": "Projectiles fired from a military helicopter (reported), during US blockade enforcement",
+        "summary": "GM2, an LPG tanker built in 2001 and also listed as HONG GUI, was involved in an incident with military forces in the Gulf of Oman on 22 November 2026. UKMTO advisory 217-26, passed on by a company security officer, reported a tanker and military forces in the Gulf of Oman near Chabahar, Iran, without naming the ship. Clearwater Dynamics and the German Navy Shipping Centre identified the vessel as GM2, IMO 9194660, and said it was struck by two projectiles fired from a US naval helicopter; the World Ports Organization, citing UKMTO, reported that the helicopter ordered the ship not to proceed and that its movements were unknown. The IMO register lists GM2 as damaged in the Gulf of Oman on 22 November 2026. No casualty, crew number or nationality was reported.",
+        "sources": [
+          {
+            "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+            "source": "IMO highlighted confirmed incidents, read 2 December 2026: GM2 (IMO 9194660), 22 November, Gulf of Oman, damaged"
+          },
+          {
+            "url": "https://vda.org.tr/upload/duyuru/20261126_Security_Brief_SoH.pdf",
+            "source": "German Navy Shipping Centre, Security Update Brief Persian Gulf, 26 November 2026: UKMTO reported an incident on 22 November involving the tanker GM 2 (HONG GUI) and the US Navy, hit by two projectiles fired from a helicopter"
+          },
+          {
+            "url": "https://www.cwdynamics.com/alerts/alert/33665",
+            "source": "Clearwater Dynamics alert 034, 22 November 2026, from UKMTO and the German Navy Shipping Centre: tanker and military forces in the Gulf of Oman near Charbahar; update identifies the China-flagged LPG tanker GM2 (IMO 9194660), also listed as HONG GUI, struck by two projectiles from a US naval helicopter"
+          },
+          {
+            "url": "https://www.worldports.org/three-sinokor-vlccs-hit-in-latest-strait-of-hormuz-attacks/",
+            "source": "World Ports Organization, 24 November 2026: the Comoros-flagged LPG tanker GM 2, also identified as Hong Gui, was intercepted by US military forces at about 24 degrees 23 minutes north 060 degrees 55 minutes east; a helicopter told her not to proceed and her subsequent movements were unknown; UKMTO advisory 217-26"
+          },
+          {
+            "url": "https://www.vesselfinder.com/vessels/details/9194660",
+            "source": "VesselFinder vessel record for IMO 9194660: GM 2, LPG tanker built 2001, also listed as HONG GUI, Comoros flag, en route to Qasim port, Pakistan"
+          }
+        ]
+      },
+      "updates": [
+        {
+          "at": "2026-12-02T13:45:44Z",
+          "text": "New record for an attack on a merchant ship absent from both stores. UKMTO did not name the vessel on 22 November; Clearwater Dynamics and the German Navy centre identified her as the LPG tanker GM2, also listed as HONG GUI, IMO 9194660, and reported two projectiles fired from a US naval helicopter during blockade enforcement, while the World Ports Organization reported only that a helicopter ordered her to stop. The IMO register confirms her as damaged in the Gulf of Oman that day. No source read reports a death, an injury or a crew count, so deaths are unknown rather than zero and no nationality is recorded. Flag is reported differently as Comoros, China or Mongolia; flags are not evidence of crew nationality.",
+          "sources": [
+            {
+              "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+              "source": "IMO highlighted confirmed incidents, 2 December 2026"
+            },
+            {
+              "url": "https://www.cwdynamics.com/alerts/alert/33665",
+              "source": "Clearwater Dynamics alert 034, 22 November 2026"
+            },
+            {
+              "url": "https://vda.org.tr/upload/duyuru/20261126_Security_Brief_SoH.pdf",
+              "source": "German Navy Shipping Centre Security Update Brief, 26 November 2026"
+            },
+            {
+              "url": "https://www.worldports.org/three-sinokor-vlccs-hit-in-latest-strait-of-hormuz-attacks/",
+              "source": "World Ports Organization, 24 November 2026"
+            }
+          ]
+        }
+      ]
     }
   },
   "audit": [
@@ -50891,6 +50956,79 @@
             {
               "url": "https://adnocls.ae/en/news-and-media/press-releases/2026/26-november-update",
               "source": "ADNOC Logistics & Services, 26 November 2026: the Jordanian crew member missing from the 17 November attack found deceased"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "comment_id": 7347431816,
+      "comment_url": "https://github.com/iMariner/maritime-security-tracker/issues/38#issuecomment-7347431816",
+      "author": "iMariner",
+      "received_at": "2026-12-02T13:46:21Z",
+      "incident_id": "HIST-ME-20261122-GM2",
+      "before": {},
+      "change": {
+        "incident_id": "HIST-ME-20261122-GM2",
+        "historical": true,
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-02T13:45:44Z",
+          "vessel_name": "GM2",
+          "imo": "9194660",
+          "date_utc": "2026-11-22",
+          "vessel_type": "LPG tanker",
+          "region": "Gulf of Oman",
+          "location_text": "Gulf of Oman near the Chabahar approach, about 24 degrees 23 minutes north 060 degrees 55 minutes east per one report",
+          "attack_type": "Projectiles fired from a military helicopter (reported), during US blockade enforcement",
+          "summary": "GM2, an LPG tanker built in 2001 and also listed as HONG GUI, was involved in an incident with military forces in the Gulf of Oman on 22 November 2026. UKMTO advisory 217-26, passed on by a company security officer, reported a tanker and military forces in the Gulf of Oman near Chabahar, Iran, without naming the ship. Clearwater Dynamics and the German Navy Shipping Centre identified the vessel as GM2, IMO 9194660, and said it was struck by two projectiles fired from a US naval helicopter; the World Ports Organization, citing UKMTO, reported that the helicopter ordered the ship not to proceed and that its movements were unknown. The IMO register lists GM2 as damaged in the Gulf of Oman on 22 November 2026. No casualty, crew number or nationality was reported.",
+          "sources": [
+            {
+              "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+              "source": "IMO highlighted confirmed incidents, read 2 December 2026: GM2 (IMO 9194660), 22 November, Gulf of Oman, damaged"
+            },
+            {
+              "url": "https://vda.org.tr/upload/duyuru/20261126_Security_Brief_SoH.pdf",
+              "source": "German Navy Shipping Centre, Security Update Brief Persian Gulf, 26 November 2026: UKMTO reported an incident on 22 November involving the tanker GM 2 (HONG GUI) and the US Navy, hit by two projectiles fired from a helicopter"
+            },
+            {
+              "url": "https://www.cwdynamics.com/alerts/alert/33665",
+              "source": "Clearwater Dynamics alert 034, 22 November 2026, from UKMTO and the German Navy Shipping Centre: tanker and military forces in the Gulf of Oman near Charbahar; update identifies the China-flagged LPG tanker GM2 (IMO 9194660), also listed as HONG GUI, struck by two projectiles from a US naval helicopter"
+            },
+            {
+              "url": "https://www.worldports.org/three-sinokor-vlccs-hit-in-latest-strait-of-hormuz-attacks/",
+              "source": "World Ports Organization, 24 November 2026: the Comoros-flagged LPG tanker GM 2, also identified as Hong Gui, was intercepted by US military forces at about 24 degrees 23 minutes north 060 degrees 55 minutes east; a helicopter told her not to proceed and her subsequent movements were unknown; UKMTO advisory 217-26"
+            },
+            {
+              "url": "https://www.vesselfinder.com/vessels/details/9194660",
+              "source": "VesselFinder vessel record for IMO 9194660: GM 2, LPG tanker built 2001, also listed as HONG GUI, Comoros flag, en route to Qasim port, Pakistan"
+            }
+          ]
+        },
+        "casualties": {
+          "status": "unknown",
+          "deaths": null,
+          "nationalities": []
+        },
+        "update": {
+          "at": "2026-12-02T13:45:44Z",
+          "text": "New record for an attack on a merchant ship absent from both stores. UKMTO did not name the vessel on 22 November; Clearwater Dynamics and the German Navy centre identified her as the LPG tanker GM2, also listed as HONG GUI, IMO 9194660, and reported two projectiles fired from a US naval helicopter during blockade enforcement, while the World Ports Organization reported only that a helicopter ordered her to stop. The IMO register confirms her as damaged in the Gulf of Oman that day. No source read reports a death, an injury or a crew count, so deaths are unknown rather than zero and no nationality is recorded. Flag is reported differently as Comoros, China or Mongolia; flags are not evidence of crew nationality.",
+          "sources": [
+            {
+              "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+              "source": "IMO highlighted confirmed incidents, 2 December 2026"
+            },
+            {
+              "url": "https://www.cwdynamics.com/alerts/alert/33665",
+              "source": "Clearwater Dynamics alert 034, 22 November 2026"
+            },
+            {
+              "url": "https://vda.org.tr/upload/duyuru/20261126_Security_Brief_SoH.pdf",
+              "source": "German Navy Shipping Centre Security Update Brief, 26 November 2026"
+            },
+            {
+              "url": "https://www.worldports.org/three-sinokor-vlccs-hit-in-latest-strait-of-hormuz-attacks/",
+              "source": "World Ports Organization, 24 November 2026"
             }
           ]
         }
