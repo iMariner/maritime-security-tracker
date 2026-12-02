@@ -23821,6 +23821,33 @@
           ]
         }
       ]
+    },
+    "INC-20261126-004": {
+      "casualties": {
+        "status": "unknown",
+        "deaths": null,
+        "nationalities": []
+      },
+      "updates": [
+        {
+          "at": "2026-12-02T07:32:00Z",
+          "text": "No new attack, and the casualty line is withdrawn. The ship in this row is FORTIS (IMO 8935407), the Russian flagged general cargo ship damaged by a drone in the Black Sea in mid October 2026 and already reviewed as INC-20261012-003. The Turkish reports of 26 November 2026 describe her tow through the Istanbul Strait, with both directions of strait traffic suspended, on her way to the Aliaga recycling yards after she was declared a total loss; they do not describe a second strike. The details match the October record: 108 metres, built 1985, 3,300 tonnes of chickpeas loaded at Novorossiysk for Mersin, ten crew evacuated, and the drift to the coast off Giresun. No source reports nine Indian seafarers aboard, so that line is unsupported and the death count is recorded as unknown rather than zero. The scrapping decision is a later outcome of the October attack and does not change the death count.",
+          "sources": [
+            {
+              "url": "https://www.dha.com.tr/yerel-haberler/istanbul/istanbul-bogazinda-gemi-trafigi-fortis-isiml-2988943",
+              "source": "DHA (Demiroren Haber Ajansi), 26 November 2026: FORTIS, damaged in the October UAV attack in the Black Sea, towed through the Istanbul Strait, traffic suspended in both directions, ten crew evacuated after the attack"
+            },
+            {
+              "url": "https://www.haberport.com/haber/karadenizde-hasar-goren-nohut-yuklu-fortis-bogazdan-romorkor-esliginde-gecirildi/77099",
+              "source": "Haberport, 26 November 2026: 108 metre FORTIS, 3,300 tonnes of chickpeas, built 1985, 3,734 DWT, declared for scrapping and sent to Aliaga, KEGM tugs Kurtarma-3, Kurtarma-9 and Mehmetcik in escort"
+            },
+            {
+              "url": "https://turkishyards.com/news/fortis-aliaga-scrapping",
+              "source": "Turkish Yards, 26 November 2026, citing Deniz Haber: Fortis declared a total loss and towed through the Bosphorus for recycling at Aliaga"
+            }
+          ]
+        }
+      ]
     }
   },
   "audit": [
@@ -50769,6 +50796,40 @@
             {
               "url": "https://www.ukmto.org/recent-incidents",
               "source": "UKMTO warning 211-26, issued 18 November 2026 as a time-late report, 13NM north of Khasab, one crew member unaccounted for"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "comment_id": 7338363701,
+      "comment_url": "https://github.com/iMariner/maritime-security-tracker/issues/38#issuecomment-7338363701",
+      "author": "iMariner",
+      "received_at": "2026-12-02T07:35:16Z",
+      "incident_id": "INC-20261126-004",
+      "before": {},
+      "change": {
+        "incident_id": "INC-20261126-004",
+        "casualties": {
+          "status": "unknown",
+          "deaths": null,
+          "nationalities": []
+        },
+        "update": {
+          "at": "2026-12-02T07:32:00Z",
+          "text": "No new attack, and the casualty line is withdrawn. The ship in this row is FORTIS (IMO 8935407), the Russian flagged general cargo ship damaged by a drone in the Black Sea in mid October 2026 and already reviewed as INC-20261012-003. The Turkish reports of 26 November 2026 describe her tow through the Istanbul Strait, with both directions of strait traffic suspended, on her way to the Aliaga recycling yards after she was declared a total loss; they do not describe a second strike. The details match the October record: 108 metres, built 1985, 3,300 tonnes of chickpeas loaded at Novorossiysk for Mersin, ten crew evacuated, and the drift to the coast off Giresun. No source reports nine Indian seafarers aboard, so that line is unsupported and the death count is recorded as unknown rather than zero. The scrapping decision is a later outcome of the October attack and does not change the death count.",
+          "sources": [
+            {
+              "url": "https://www.dha.com.tr/yerel-haberler/istanbul/istanbul-bogazinda-gemi-trafigi-fortis-isiml-2988943",
+              "source": "DHA (Demiroren Haber Ajansi), 26 November 2026: FORTIS, damaged in the October UAV attack in the Black Sea, towed through the Istanbul Strait, traffic suspended in both directions, ten crew evacuated after the attack"
+            },
+            {
+              "url": "https://www.haberport.com/haber/karadenizde-hasar-goren-nohut-yuklu-fortis-bogazdan-romorkor-esliginde-gecirildi/77099",
+              "source": "Haberport, 26 November 2026: 108 metre FORTIS, 3,300 tonnes of chickpeas, built 1985, 3,734 DWT, declared for scrapping and sent to Aliaga, KEGM tugs Kurtarma-3, Kurtarma-9 and Mehmetcik in escort"
+            },
+            {
+              "url": "https://turkishyards.com/news/fortis-aliaga-scrapping",
+              "source": "Turkish Yards, 26 November 2026, citing Deniz Haber: Fortis declared a total loss and towed through the Bosphorus for recycling at Aliaga"
             }
           ]
         }
