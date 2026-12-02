@@ -23981,6 +23981,39 @@
           ]
         }
       ]
+    },
+    "INC-20261128-007": {
+      "casualties": {
+        "status": "unknown",
+        "deaths": null,
+        "nationalities": [],
+        "sources": [
+          {
+            "url": "https://mscio.eu/alerts/235",
+            "source": "MSCIO alert 235 (196/26), 28 November 2026: the boarding of the Marsa Virgo, the 19 crew in the citadel, and Operation Atalanta's confirmation that the pirates left and all crew were safe; the reviewed record for this attack is INC-20261128-004"
+          }
+        ]
+      },
+      "updates": [
+        {
+          "at": "2026-12-02T20:02:00Z",
+          "text": "Duplicate record check, no separate attack. This row describes the same boarding as INC-20261128-004: six armed men boarded a cargo ship about 64 nautical miles south west of Balhaf, Yemen, at 06:30 UTC on 28 November 2026, the 19 crew took refuge in the citadel, the boarders left and the crew regained control, and EU NAVFOR Operation Atalanta confirmed through military units that all crew were safe. That attack is already reviewed, with the vessel identity, both reported positions and a zero death count, on INC-20261128-004, which was built from a row in which the place name SW BALHAF had been read as a ship name. The vessel is the Panama flagged container ship MARSA VIRGO; this row's flag line says UAE, which is where her owner, Marsa Ocean Shipping, is based, not her flag. No source read gives the crew's nationalities and none is inferred from the flag. The casualty line here is reset to unknown so that this unreviewed duplicate cannot count the same boarding a second time, and no verification is asserted for it.",
+          "sources": [
+            {
+              "url": "https://mscio.eu/alerts/235",
+              "source": "MSCIO alert 235 (196/26), 28 November 2026: piracy incident at 06:55 UTC in 12 52N 047 58E about 120NM north west of Bosaso, six armed pirates, crew in the citadel, no injuries reported; update records Operation Atalanta confirming the pirates left and all crew safe with control regained"
+            },
+            {
+              "url": "https://gcaptain.com/pirates-abandon-containership-in-gulf-of-aden-all-crew-safe",
+              "source": "gCaptain, 30 November 2026: the Panama flagged containership Marsa Virgo was boarded on 28 November about 64 nautical miles south west of Balhaf, per UKMTO, and JMIC's 29 November advisory confirmed she resumed her voyage"
+            },
+            {
+              "url": "https://abcnews.com/International/wireStory/armed-men-hijack-uae-owned-cargo-ship-off-138500176",
+              "source": "Associated Press via ABC News, 28 November 2026: Puntland maritime police named the vessel as the MV Marsa Virgo, Panama flagged, owned by the UAE based Marsa Ocean Shipping, with six armed men aboard"
+            }
+          ]
+        }
+      ]
     }
   },
   "audit": [
@@ -51375,6 +51408,46 @@
             {
               "url": "https://www.sanmarinortv.sm/news/comunicati-c9/nave-di-san-marino-colpita-sul-mar-nero-il-resoconto-del-registro-navale-del-titano-a297294",
               "source": "San Marino Ship Register statement, 15 October 2026: WINE TRADER, IMO 8808707, hit by drones at anchor off Sulina, 12 crew, nine Beninese, two Croatian and one Bosnian"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "comment_id": 7356962003,
+      "comment_url": "https://github.com/iMariner/maritime-security-tracker/issues/38#issuecomment-7356962003",
+      "author": "iMariner",
+      "received_at": "2026-12-02T19:56:24Z",
+      "incident_id": "INC-20261128-007",
+      "before": {},
+      "change": {
+        "incident_id": "INC-20261128-007",
+        "casualties": {
+          "status": "unknown",
+          "deaths": null,
+          "nationalities": [],
+          "sources": [
+            {
+              "url": "https://mscio.eu/alerts/235",
+              "source": "MSCIO alert 235 (196/26), 28 November 2026: the boarding of the Marsa Virgo, the 19 crew in the citadel, and Operation Atalanta's confirmation that the pirates left and all crew were safe; the reviewed record for this attack is INC-20261128-004"
+            }
+          ]
+        },
+        "update": {
+          "at": "2026-12-02T20:02:00Z",
+          "text": "Duplicate record check, no separate attack. This row describes the same boarding as INC-20261128-004: six armed men boarded a cargo ship about 64 nautical miles south west of Balhaf, Yemen, at 06:30 UTC on 28 November 2026, the 19 crew took refuge in the citadel, the boarders left and the crew regained control, and EU NAVFOR Operation Atalanta confirmed through military units that all crew were safe. That attack is already reviewed, with the vessel identity, both reported positions and a zero death count, on INC-20261128-004, which was built from a row in which the place name SW BALHAF had been read as a ship name. The vessel is the Panama flagged container ship MARSA VIRGO; this row's flag line says UAE, which is where her owner, Marsa Ocean Shipping, is based, not her flag. No source read gives the crew's nationalities and none is inferred from the flag. The casualty line here is reset to unknown so that this unreviewed duplicate cannot count the same boarding a second time, and no verification is asserted for it.",
+          "sources": [
+            {
+              "url": "https://mscio.eu/alerts/235",
+              "source": "MSCIO alert 235 (196/26), 28 November 2026: piracy incident at 06:55 UTC in 12 52N 047 58E about 120NM north west of Bosaso, six armed pirates, crew in the citadel, no injuries reported; update records Operation Atalanta confirming the pirates left and all crew safe with control regained"
+            },
+            {
+              "url": "https://gcaptain.com/pirates-abandon-containership-in-gulf-of-aden-all-crew-safe",
+              "source": "gCaptain, 30 November 2026: the Panama flagged containership Marsa Virgo was boarded on 28 November about 64 nautical miles south west of Balhaf, per UKMTO, and JMIC's 29 November advisory confirmed she resumed her voyage"
+            },
+            {
+              "url": "https://abcnews.com/International/wireStory/armed-men-hijack-uae-owned-cargo-ship-off-138500176",
+              "source": "Associated Press via ABC News, 28 November 2026: Puntland maritime police named the vessel as the MV Marsa Virgo, Panama flagged, owned by the UAE based Marsa Ocean Shipping, with six armed men aboard"
             }
           ]
         }
