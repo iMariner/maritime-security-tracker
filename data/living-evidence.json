@@ -23848,6 +23848,33 @@
           ]
         }
       ]
+    },
+    "INC-20261126-006": {
+      "casualties": {
+        "status": "unknown",
+        "deaths": null,
+        "nationalities": []
+      },
+      "updates": [
+        {
+          "at": "2026-12-02T07:34:00Z",
+          "text": "Unnamed cluster row, not one verified attack, and the casualty line is withdrawn. The IMO register of confirmed incidents lists no vessel on 26 November 2026, and UKMTO published no attack warning dated that day: its 26 November notice concerned a cargo vessel and military forces in the Gulf of Oman, without an attack. The two Hormuz strikes it reported on 25 November are recorded separately, the tanker hit 18 nautical miles east of Khasab being KUN PENG (INC-20261125-010). The Jordanian seafarer whose body was recovered was the crew member missing from the 17 November attack on NAVIG8 MESSI, so that casualty line belongs to INC-20261118-001 and the count here is set to unknown. The row stays unreviewed until one identified vessel and date can be established.",
+          "sources": [
+            {
+              "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+              "source": "IMO highlighted confirmed incidents, read 2 December 2026: no vessel listed on 26 November 2026"
+            },
+            {
+              "url": "https://www.ukmto.org/recent-incidents",
+              "source": "UKMTO recent incidents, read 2 December 2026: 26 November notice on a cargo vessel and military forces in the Gulf of Oman; 25 November reports of a tanker struck 18NM east of Khasab and an explosion near a tanker 50NM west of Dubai"
+            },
+            {
+              "url": "https://adnocls.ae/en/news-and-media/press-releases/2026/26-november-update",
+              "source": "ADNOC Logistics & Services, 26 November 2026: the Jordanian crew member missing from the 17 November attack found deceased"
+            }
+          ]
+        }
+      ]
     }
   },
   "audit": [
@@ -50830,6 +50857,40 @@
             {
               "url": "https://turkishyards.com/news/fortis-aliaga-scrapping",
               "source": "Turkish Yards, 26 November 2026, citing Deniz Haber: Fortis declared a total loss and towed through the Bosphorus for recycling at Aliaga"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "comment_id": 7338386355,
+      "comment_url": "https://github.com/iMariner/maritime-security-tracker/issues/38#issuecomment-7338386355",
+      "author": "iMariner",
+      "received_at": "2026-12-02T07:36:23Z",
+      "incident_id": "INC-20261126-006",
+      "before": {},
+      "change": {
+        "incident_id": "INC-20261126-006",
+        "casualties": {
+          "status": "unknown",
+          "deaths": null,
+          "nationalities": []
+        },
+        "update": {
+          "at": "2026-12-02T07:34:00Z",
+          "text": "Unnamed cluster row, not one verified attack, and the casualty line is withdrawn. The IMO register of confirmed incidents lists no vessel on 26 November 2026, and UKMTO published no attack warning dated that day: its 26 November notice concerned a cargo vessel and military forces in the Gulf of Oman, without an attack. The two Hormuz strikes it reported on 25 November are recorded separately, the tanker hit 18 nautical miles east of Khasab being KUN PENG (INC-20261125-010). The Jordanian seafarer whose body was recovered was the crew member missing from the 17 November attack on NAVIG8 MESSI, so that casualty line belongs to INC-20261118-001 and the count here is set to unknown. The row stays unreviewed until one identified vessel and date can be established.",
+          "sources": [
+            {
+              "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx",
+              "source": "IMO highlighted confirmed incidents, read 2 December 2026: no vessel listed on 26 November 2026"
+            },
+            {
+              "url": "https://www.ukmto.org/recent-incidents",
+              "source": "UKMTO recent incidents, read 2 December 2026: 26 November notice on a cargo vessel and military forces in the Gulf of Oman; 25 November reports of a tanker struck 18NM east of Khasab and an explosion near a tanker 50NM west of Dubai"
+            },
+            {
+              "url": "https://adnocls.ae/en/news-and-media/press-releases/2026/26-november-update",
+              "source": "ADNOC Logistics & Services, 26 November 2026: the Jordanian crew member missing from the 17 November attack found deceased"
             }
           ]
         }
