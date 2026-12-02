@@ -110,6 +110,64 @@
   },
   {
     "region": "Black Sea",
+    "date_utc": "2026-12-01",
+    "summary": "Dva Mayora reports that Russia's defence ministry confirmed a dry-cargo vessel was struck in the Black Sea south-east of Odesa on 1 December, saying it was carrying military cargo to Ukraine. No vessel name, weapon, damage or casualty details are given.",
+    "official_source_cited": null,
+    "conflicting": false,
+    "confidence": 0.6,
+    "vessel_name": null,
+    "imo": null,
+    "flag": null,
+    "vessel_type": "general cargo",
+    "vessel_category": "merchant",
+    "lat": 46.49,
+    "lon": 30.74,
+    "location_text": "Black Sea, south-east of Odesa, Ukraine",
+    "attack_type": "other",
+    "damage": "Russian defence ministry says the dry-cargo vessel was struck",
+    "casualties": null,
+    "attribution_claimed": "Russia's defence ministry (per Dva Mayora)",
+    "independent_evidence": false,
+    "id": "INC-20261201-003",
+    "sources": [
+      {
+        "url": "https://t.me/dva_majors/102853",
+        "source": "Dva Mayora",
+        "source_type": "telegram",
+        "side": "ru",
+        "kind": "osint",
+        "published_at": "2026-12-01T17:30:40+00:00",
+        "title": null
+      },
+      {
+        "url": "https://t.me/mod_russia/69525",
+        "source": "Russian Ministry of Defence",
+        "source_type": "telegram",
+        "side": "ru",
+        "kind": "official",
+        "published_at": "2026-12-01T14:54:40+00:00",
+        "title": null
+      },
+      {
+        "url": "https://t.me/mod_russia/69509",
+        "source": "Russian Ministry of Defence",
+        "source_type": "telegram",
+        "side": "ru",
+        "kind": "official",
+        "published_at": "2026-12-01T05:30:44+00:00",
+        "title": null
+      }
+    ],
+    "first_seen": "2026-12-02T00:16:42Z",
+    "last_updated": "2026-12-02T00:16:47Z",
+    "verification_issue": 526,
+    "verdict": null,
+    "published_in": [],
+    "status": "claimed",
+    "position_approx": true
+  },
+  {
+    "region": "Black Sea",
     "date_utc": "2026-11-30",
     "summary": "A market report says Russian forces hit a dry-cargo vessel near Odesa, one of at least five commercial vessels reportedly attacked, as Black Sea shipping risks intensified. No vessel name, weapon, damage or casualty details are given.",
     "official_source_cited": null,
@@ -244,12 +302,13 @@
       }
     ],
     "first_seen": "2026-11-30T14:19:30Z",
-    "last_updated": "2026-12-01T04:58:03Z",
+    "last_updated": "2026-12-02T00:17:00Z",
     "verification_issue": 518,
     "verdict": null,
     "published_in": [],
-    "status": "claimed",
-    "position_approx": true
+    "status": "merged",
+    "position_approx": true,
+    "merged_into": "INC-20261130-006"
   },
   {
     "region": "Strait of Hormuz",
@@ -416,7 +475,7 @@
   {
     "region": "Strait of Hormuz",
     "date_utc": "2026-11-30",
-    "summary": "Seatrade Maritime reports that three tankers and a tug were attacked in the Strait of Hormuz amid an exchange of strikes between Saudi Arabia and the Houthis. No vessel names, exact dates, weapons, damage or casualty details are given.",
+    "summary": "Seatrade Maritime reported that three tankers and a tug were attacked in the Strait of Hormuz amid an exchange of strikes between Saudi Arabia and the Houthis. TradeWinds separately reported that Iran struck a tanker and a tug in the Strait of Hormuz, with no vessel names or damage details given.",
     "official_source_cited": null,
     "conflicting": false,
     "confidence": 0.5,
@@ -431,7 +490,7 @@
     "attack_type": "other",
     "damage": null,
     "casualties": null,
-    "attribution_claimed": null,
+    "attribution_claimed": "Iran (per headline)",
     "independent_evidence": false,
     "id": "INC-20261130-006",
     "sources": [
@@ -452,15 +511,52 @@
         "kind": "media",
         "published_at": "2026-11-30T16:47:11Z",
         "title": "Four vessels hit in Hormuz as Houthis threaten Saudi ports"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQnYxTTRrdEY1SndSSXpuZWRRbkVZelJNRm9iS1YxSUFjVUZTbFh4b1Z4THhDQkFDSUdnd1o0bG0xbWtrUF9TUlRURkM4dzc4MzkwMjA2M0tEVTVBZjBPc0UzTjgyWVlyeEctRDJfazczYnFFX2JLVWhZeWNaV3cyNmVhQkhYTGhpQTdhWUxycmpacTlzOHRLY2tDNG1ldGM?oc=5",
+        "source": "TradeWinds News",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-30T12:29:30Z",
+        "title": "Iran strikes tanker and tug in Strait of Hormuz - TradeWinds News"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9salYtS3VzUm05U3ZxYy1EMlEzZG5ESHJmRzNFajVwVm0tWmNIZHpWaTl4RUUxcFFUcHZIbEtwT3FyckRLamp3V3E5bGRzVEM2VE1lYzJRQW9ic3d1MUZMb3JBLTVaQQ?oc=5",
+        "source": "7deniz Haber",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-30T14:54:00Z",
+        "title": "Hürmüz Boğazı'nda tankere saldırı - 7deniz Haber"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUzlfZmFQSnhiWWVScnQ1MW5ycE5UZXJKUUgtWHgydlZnV2g4UVQwbml1NDdaSi1jRkpRREpZLTBpV2dBS1Z2VzVtWVJNTGgxT01NWVdpU0NlNENKYnd3OFV3YVJLSk1ZbUNjZUpYOS1oVzR3NHhtZVhITUpmZHdYelJxRGJYal9zelFaZTAxRE1XbTBONWRYWE85VmQ0a1dVUmdKQg?oc=5",
+        "source": "TradeWinds News",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-30T12:29:30Z",
+        "title": "Iran strikes tanker and tug in Strait of Hormuz - TradeWinds News"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUXhQX0VNcG1ueXV5Znh0Vk85SXo4ZnVqUzZmM1ktdkZubEh2R3FrV0FNbFgtZ0JIdC10RXhyY3kxbXpLSVJwQXV0V1d3SHhIblBQZG5OLTZvM0diVVBVaUwwcHBaVzIwellodktsandFQUpaaHExc0hJLVlOelRRX3lYVHM1WkHSAVdBVV95cUxPVlNHcFJsVk85TGlLNkdzMzFZeUlCVGlHZXV2TllvdnRlS2ZaMThERVZCYWFhcC14Tlc2d0xic3ktT1JoZ2FZNU9SNnVjbjFVYnVRVEV1d0E?oc=5",
+        "source": "Mersin Haber",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-30T12:06:00Z",
+        "title": "Hürmüz Boğazı'nda Tankere Yönelik Saldırı Olayı Gerçekleşti - Mersin Haber"
       }
     ],
     "first_seen": "2026-12-01T04:57:48Z",
-    "last_updated": "2026-12-01T04:57:48Z",
+    "last_updated": "2026-12-02T00:17:00Z",
     "verification_issue": 525,
     "verdict": null,
     "published_in": [],
     "status": "claimed",
-    "position_approx": true
+    "position_approx": true,
+    "date_approx": false
   },
   {
     "region": "Black Sea",
@@ -722,13 +818,14 @@
       }
     ],
     "first_seen": "2026-11-29T12:28:56Z",
-    "last_updated": "2026-11-30T02:55:36Z",
+    "last_updated": "2026-12-02T00:16:48Z",
     "verification_issue": 507,
     "verdict": null,
     "published_in": [],
-    "status": "claimed",
+    "status": "merged",
     "date_approx": false,
-    "position_approx": true
+    "position_approx": true,
+    "merged_into": "INC-20261128-014"
   },
   {
     "region": "Black Sea",
@@ -1175,7 +1272,7 @@
       }
     ],
     "first_seen": "2026-11-30T14:19:50Z",
-    "last_updated": "2026-12-01T04:58:07Z",
+    "last_updated": "2026-12-02T00:17:00Z",
     "verification_issue": 520,
     "verdict": null,
     "published_in": [],
@@ -1256,12 +1353,13 @@
       }
     ],
     "first_seen": "2026-12-01T04:57:30Z",
-    "last_updated": "2026-12-01T04:57:30Z",
+    "last_updated": "2026-12-02T00:17:00Z",
     "verification_issue": null,
     "verdict": null,
     "published_in": [],
-    "status": "confirmed",
-    "position_approx": true
+    "status": "merged",
+    "position_approx": true,
+    "merged_into": "INC-20261128-014"
   },
   {
     "region": "Strait of Hormuz",
@@ -1337,12 +1435,13 @@
       }
     ],
     "first_seen": "2026-11-28T21:52:13Z",
-    "last_updated": "2026-11-28T21:52:13Z",
+    "last_updated": "2026-12-02T00:16:48Z",
     "verification_issue": 502,
     "verdict": null,
     "published_in": [],
-    "status": "claimed",
-    "position_approx": true
+    "status": "merged",
+    "position_approx": true,
+    "merged_into": "INC-20261128-014"
   },
   {
     "region": "Strait of Hormuz",
@@ -1414,12 +1513,13 @@
       }
     ],
     "first_seen": "2026-11-28T04:55:48Z",
-    "last_updated": "2026-11-29T12:29:07Z",
+    "last_updated": "2026-12-02T00:16:48Z",
     "verification_issue": 495,
     "verdict": null,
     "published_in": [],
-    "status": "reported",
-    "position_approx": true
+    "status": "merged",
+    "position_approx": true,
+    "merged_into": "INC-20261128-014"
   },
   {
     "region": "Strait of Hormuz",
@@ -1869,7 +1969,7 @@
       }
     ],
     "first_seen": "2026-11-28T14:29:03Z",
-    "last_updated": "2026-12-01T04:58:07Z",
+    "last_updated": "2026-12-02T00:17:00Z",
     "verification_issue": 499,
     "verdict": null,
     "published_in": [],
@@ -2217,7 +2317,7 @@
       }
     ],
     "first_seen": "2026-11-28T21:51:57Z",
-    "last_updated": "2026-12-01T04:58:07Z",
+    "last_updated": "2026-12-02T00:17:00Z",
     "verification_issue": 501,
     "verdict": null,
     "published_in": [],
@@ -2259,12 +2359,13 @@
       }
     ],
     "first_seen": "2026-11-30T02:55:43Z",
-    "last_updated": "2026-11-30T02:55:43Z",
+    "last_updated": "2026-12-02T00:16:48Z",
     "verification_issue": 515,
     "verdict": null,
     "published_in": [],
-    "status": "claimed",
-    "position_approx": true
+    "status": "merged",
+    "position_approx": true,
+    "merged_into": "INC-20261128-014"
   },
   {
     "region": "Strait of Hormuz",
@@ -2299,12 +2400,13 @@
       }
     ],
     "first_seen": "2026-11-30T02:55:43Z",
-    "last_updated": "2026-11-30T02:55:43Z",
+    "last_updated": "2026-12-02T00:16:48Z",
     "verification_issue": 516,
     "verdict": null,
     "published_in": [],
-    "status": "claimed",
-    "position_approx": true
+    "status": "merged",
+    "position_approx": true,
+    "merged_into": "INC-20261128-014"
   },
   {
     "region": "Gulf of Aden",
@@ -2355,6 +2457,199 @@
     "status": "merged",
     "merged_into": "INC-20261128-004",
     "position_approx": true
+  },
+  {
+    "region": "Strait of Hormuz",
+    "date_utc": "2026-11-28",
+    "summary": "The IMO lists BRITOIL 80 (IMO 9538672) as hit at 10NM northeast of Dibba, UAE on 28 November 2026. Damaged.",
+    "official_source_cited": "IMO confirmed incidents list",
+    "conflicting": false,
+    "confidence": 1.0,
+    "vessel_name": "BRITOIL 80",
+    "imo": "9538672",
+    "flag": null,
+    "vessel_type": "tug",
+    "vessel_category": "merchant",
+    "lat": 26.55,
+    "lon": 56.35,
+    "location_text": "10NM northeast of Dibba, UAE",
+    "attack_type": "other",
+    "damage": "Damaged.",
+    "casualties": "one person missing, two injured",
+    "attribution_claimed": "Iran said the US carried out the drone strike",
+    "independent_evidence": true,
+    "id": "INC-20261128-014",
+    "sources": [
+      {
+        "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx#9538672-2026-11-28",
+        "source": "IMO (confirmed incidents list)",
+        "source_type": "official",
+        "side": "neutral",
+        "kind": "official",
+        "published_at": "2026-12-02T00:16:48Z",
+        "title": "IMO confirmed incident: BRITOIL 80 (IMO 9538672)"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1lRm1rMGhiN01WSGZwaWtmU3h5bC1QS01tcGRFMENncFRJQ1pQZEV6bTFIemJDbDRoLVhNcjRiNXpMR0ktdGdNbUVQQQ?oc=5",
+        "source": "The New Region",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-29T07:26:03Z",
+        "title": "Iran says US drone struck vessel in Strait of Hormuz - The New Region"
+      },
+      {
+        "url": "https://t.me/rian_ru/350656",
+        "source": "RIA Novosti",
+        "source_type": "telegram",
+        "side": "ru",
+        "kind": "media",
+        "published_at": "2026-11-29T10:15:50+00:00",
+        "title": null
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTkFpT0ZlNFdvbW5BSURCRnN4UmdndV9WS0FEVGxuaXhCNFYwVVRpcThSRmh6RE9heWdFX2tSVU9yTWN0czJwWWw1em51eGtHWklock1ZckxNZjgtckpnRW9uRmNkVW9ydmp1TWRVRERCMHNmYXUzdkk3RU94RERPTUw5QW10a3JRNkpXUQ?oc=5",
+        "source": "The Daily Tribunal",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-29T09:21:23Z",
+        "title": "US drone struck fishing vessel in Hormuz, Iran claims - The Daily Tribunal"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVVpLLWVZX0FicEZocXNhQzY2aFREZ1ZGQXpNT2hrTW9iLXZoX0doQnZ2azVBRlZ5SE53aU91YzNtOEptQ1Y2S016eW9xUkdrVFBMTkVCbXBZbUxnb3NsRTRTOFNyYnY3b2ZrbklVUzBkeW92MDZnX2xzX0Yxb1Z4cmhYYkEzVnFjeWFzblY1UWhrQQ?oc=5",
+        "source": "The New Region",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-29T07:26:03Z",
+        "title": "Iran says US drone struck vessel in Strait of Hormuz - The New Region"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMF9CNnR0VmJxb3BRamUtR2ZqTEFTNkthRjhvbjhSZ0xsZF9LdFMtUnVDTzdLamNjX2l2MUVyNWc1aGJZNGJtbXJwTjg2Uk1qQVVHbDhIbVA3Zkx3WmpYM1FlUm8zSE1ZY0tvb1VhREZUYTYzV2Rjd0xtZnltM0lORDBRaV8xXzl5b3l1WjZXWDZObkM0WDl0Y016QkxrTlc3NEg2UnBmRkY?oc=5",
+        "source": "Tehran Times",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-29T21:15:25Z",
+        "title": "Strike on Iranian boat, two tanker explosions amid rising tensions in Strait of Hormuz - Tehran Times"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNS2F4UzU5TjZnMEt3U1FMTDV6RXlfUGJmWndFeHdOel9VU2N1VjZhTmMzNy1BVGhiQWRiNW1xa3V4X2M2X3FSY3dSVlFqaDl6aDRuQTB4TTFOQzROMEpwUklGZmxkaVJjM0l5d0trVDRibXA3TDJrZUZiR09QYngxWW9GV1dobGJvUXB1NE1LaHlTYW56Mmo0bHZybTAzLU5ERlpPa1AxdTZIMWJsZXlSaVJWRXJJLUJjNXh3eVZjX050R3JCbDhuZ1lUemgzdmtrV0UzQkRUdGxaVkZ4cUYtQ1RTYTgzenB2UkFLbDdtYVQzRlpTRFp1Ymc2Ql96X0hw0gGGAkFVX3lxTFBwY1hCQnhvS012OXBGdDFCY3UwT2xuRGVMbzk0R0taMlhRaHJrMDRkZXZBSG43NWQyeWJybW4zUERyaXVHWXdULWxnRl9GUnlqbVpwa1dtb290RVZTN0Zab21fQ2NON1BUVEN6aGxSYXRFVDFBUktDRFVqYTNYTXVQbTl2OThfeFZkSFp1TnZhRDVtXzlIekk0dHMzU1c3amp0a0dUeDFWMV9NbVktTnY3Y1FQc3BZenM0QVFsQ0xRRzBtUUtyMllyM3BTa0NaRlNXRFN2QUJUbUlTRG1pSjlxc3k3Rnd4Ums5MF9jS2g2NWR5UlFyZ0FUWW45dkdYNnVlU25DWHc?oc=5",
+        "source": "The Times of India",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T06:11:28Z",
+        "title": "Xi To Enter Iran War? US Navy Strikes Chinese-Owned Vessel In Hormuz; 'Trump Crosses Red Line' - The Times of India"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeHM3RXdLOFh1cWNhdHlUZHNiM0ZvTGdxZWhWVVlHUjRnQ2dtbWw3Y2VFdEkxMFlzczdqQW15QlpBVEV5MTRDTmt1dk5UYmZ5VnNQMG0zbi1lLXYtcnhqNy1lalQ1SklpczBPak9hWlR6SWc3T2syXy1INkRhVWhpd1pzUHBWMklEd2JsNXdkUUZFMGN3V1dVdnJJOGJDQTgxSDhzakpqRVhZbG83NGVlNU5fWkg?oc=5",
+        "source": "thechronicle.com.ph",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T03:06:49Z",
+        "title": "US military rejects Iranian claims of tanker seizures, carrier attack and Hormuz tolls - thechronicle.com.ph"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMmZCblNhR1JJdzUwZmJkNWpBTEluT2FNaUd0QVRLZEtDQlBPMnhhOGE0YUIwRVpEcmJId2NLaEJTeE9BakJVcTlVMW1qeXAwY3NxRERmNm9ZTzNnVXFkekRjMmJfZEpwdG1oT2x1X1VmUUt1SmNYV0dpZnplcE9CSWg4RzlhRmZEMTFJS0RXNlo0VkJjYXJ5SGZWX09ReWR1endacHRR?oc=5",
+        "source": "The Diplomatic Insight",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T07:57:57Z",
+        "title": "CENTCOM Denies Iranian Claims of Tanker Seizures, Aircraft Carrier Attack and Hormuz Tolls - The Diplomatic Insight"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbDVjSGNULWt0X19qZnJydjBUdzI0Z3RneE1jNTA0d3Jxejdabld6WGRHWjgtd0RfYWFpald4bHNvN1o3V0h6WGVNLXoydW5uV242S0JfdkZRaHNYUlFhaUU4a3FFemhadHJxMnpEUm1GMUNJZTBWUzdVeXE2ZUVfRGVDQkVUTktjRDlieTY0dXRscm9U?oc=5",
+        "source": "The Sun Nigeria",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T07:48:54Z",
+        "title": "US blasts Tehran over ‘fabricated’ tanker, carrier, $2.5m Hormuz toll claims - The Sun Nigeria"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSE9JbnVwUE82cXpGLV9WZnZNR21NUlY2eTVQcVBMdFNZX2RTaGlYTW9IMmhLdXNUYzJocXdCcXZOdDBqWG8ySTA2Y1NucGhOUERiLUFCQmpnUWRyek8wQnVRZklITU5MU3R1d0d0akEtOGNwR0N0T3VUc0RIZnhlTW5zS2owdVBBSFpaWEZkdDFPTGl3ZVBGYl9fZnBGMmJELTJmYkxZWmVTcnktLWZIVkd3UFdZaWZIbVEtV3o1TVRiQkJGNFRJM3B3RFgtb01WalNwY25IaDRRVDjSAeABQVVfeXFMUDg2QmgzLWFibWhDX0hZbXpYa19BckMtNmIyZEZyNHNzdHFzR3l4RWFvZlZ1SDYxX3JlN3JvUVpjU1duQkFubXhJdjlsOUdFMHRqVjVGamZFWkxfaUJCeTZFbi1uUDY4R0pMVzFkSy01YzdfbEhXZk1Kbjd6a3dadkREOUxMTXplRGJyQTg1UVFhOWNaQ0lGb2czaTJORlBaQUJwU3NtelRVdldhcjYyZmc1Q1ZuTHFmVmVHMGh1QjBuYy1jbXVnRE5meThqdzNlZFZJbEpLd2drdDNVZ2tmMGQ?oc=5",
+        "source": "Middle East Monitor",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T09:47:00Z",
+        "title": "US Central Command denies Iranian commander’s claims about seized tankers, carrier strike, Hormuz toll - Middle East Monitor"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4RnVoTDgtMldsUGxXU0pvSWdlSUJqRkhJSmFzYXRSdm9YVjhiM0cxUmdicE1hYmpwVGNSNjFLUUFIQ2ZlM1poMWtneW5OTzYta205c3ppd0htVGtmdzY2dGY4RC14dlFHdTV1U1pIOU16dDZpRi14b2pzaFRNUTA?oc=5",
+        "source": "NewsCord",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T21:45:12Z",
+        "title": "US Central Command denies Iranian commander's claims about seized tankers, carrier strike, Hormuz toll - NewsCord"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOTlGWjlEeGYtdkpEckRTT3pFMDk3OER0NVZaNVhVS1dOazRXMU14VVR1QlhkV0daYlUxLWtNR1dRdHphU0Rxd2hETExKNmtlNl80ekNXN2Fpa1hCY3ZreEQ5c0VYYVgycFEtX1c4UkdweGRqVWZfWkdMbkJUTl9CNTZKQzBhMGdGWjBjS0VKajZlWU9yWkE2WWxPWW8wZjlUMTVNT0tmdw?oc=5",
+        "source": "EnergyNow.com",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T18:55:04Z",
+        "title": "New Attacks Reported on Ships Near Hormuz as Trump Discusses Iran with Xi - EnergyNow.com"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMDkwVmRyeVVoMDB2N3dYVFFmeERKajZmVWJLWWRaM2ZKMV8zODdGSGFEOHpqWEpHSG1wM1JpOW5CMUV3angxLUtSNzRTMGFwSmJPQUNuUzFnZWUwTlIwRFNpcWk4OE9nZ1l0N2ZvamxZVl9zSE1lVWpyNWthdmJEUXlpeDQtaWd0R0lTbXZ5OWhzbTBNbVd5bC1sTVk2T3dvazFMWTZvUzlybTNOTmRGYWlTM280Ynl5?oc=5",
+        "source": "EnergyNow.com",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T16:09:11Z",
+        "title": "Oil Prices Jump 6% as Iran Sets UAE Oil Port Ablaze, Strikes Vessels in Strait of Hormuz - EnergyNow.com"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaTIwN1RzUHdlVlFfRTlXZ1prUVZLUXJtVzhXX3FhVTB5NjZPTzZ5M0NMX0JhOUxmOGhuZzc1YWhxRUF6dVRmaTZKajRwakpaZjhieXMycV8zcHRwNWJoeWRHNDVRaEFDb19OUzZCeUZoMDZjVmg5ODlOYk9zdXlwaldBOEZZLWl5UEx6LTdGbkl4U283Nm9KRmxTY0ZLU0hRd3hMamlmYTUzajQ4N2ZpUlc1U1VtWHB6TWs2NWRWVHRXcTVwZ01OeG9rcS0?oc=5",
+        "source": "dikGAZETE.com",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-27T19:23:00Z",
+        "title": "ABD, Ablukayı Aşmaya Çalışan Yük Gemisine Hava Saldırısı Düzenledi - dikGAZETE.com"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aaVFVVjk0TUVMbUZfRGhRcmIxUnVoeGZ1aXVSWWpMeHZLNVhFdl9sdXcyOG0zNDNfQUZnaVpiTEprTzZuQlFuTkpKb3ViX1dGNWc?oc=5",
+        "source": "Iran International",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-27T17:23:05Z",
+        "title": "وزارة الحرب الأميركية: استهداف سفينة حاولت خرق الحصار البحري المفروض على إيران - Iran International"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV1hvcFlOczQySkxzejNhUXBpQ2RKMzJ5SnBYY3I0SkYwSFVQcTIxRTQ1LTJFbk1ZbUNxMEhXN2tVMTViNGNoMU03MEQtM2NZQWtLeXJRVnlqSHRXdlNGUTd5Rlp5bHZPUzFyTzFNQm5UeXVJZ3haZEZWU0JWRTllLVBYR3lBdmk5Umc?oc=5",
+        "source": "Haberler.com",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-28T11:14:55Z",
+        "title": "The ship trying to break the Iran blockade was hit from the air! The US shared those moments - Haberler.com"
+      },
+      {
+        "url": "https://www.ukmto.org/recent-incidents",
+        "source": "UKMTO",
+        "source_type": "official",
+        "side": "neutral",
+        "kind": "official",
+        "published_at": "2026-12-01T04:33:02Z",
+        "title": "Missed: UKMTO #227 2026-11-28"
+      }
+    ],
+    "first_seen": "2026-12-02T00:16:48Z",
+    "last_updated": "2026-12-02T00:17:00Z",
+    "verification_issue": null,
+    "verdict": null,
+    "published_in": [],
+    "status": "confirmed",
+    "date_approx": false
   },
   {
     "region": "Black Sea",
@@ -2492,13 +2787,14 @@
       }
     ],
     "first_seen": "2026-11-28T21:52:13Z",
-    "last_updated": "2026-11-30T02:55:43Z",
+    "last_updated": "2026-12-02T00:16:48Z",
     "verification_issue": 504,
     "verdict": null,
     "published_in": [],
-    "status": "reported",
+    "status": "merged",
     "position_approx": true,
-    "status_changed_at": "2026-11-30T02:55:43Z"
+    "status_changed_at": "2026-11-30T02:55:43Z",
+    "merged_into": "INC-20261128-014"
   },
   {
     "region": "Black Sea",
@@ -2539,6 +2835,55 @@
     "verdict": null,
     "published_in": [],
     "status": "claimed",
+    "position_approx": true
+  },
+  {
+    "region": "Strait of Hormuz",
+    "date_utc": "2026-11-27T00:00:00Z",
+    "summary": "The IMO lists LEADER (IMO 9403542) as hit at 6NM north of Khasab, UAE on 27 November 2026. Damaged.",
+    "official_source_cited": "IMO confirmed incidents list",
+    "conflicting": false,
+    "confidence": 1.0,
+    "vessel_name": "LEADER",
+    "imo": "9403542",
+    "flag": null,
+    "vessel_type": null,
+    "vessel_category": "merchant",
+    "lat": 26.3,
+    "lon": 56.4,
+    "location_text": "6NM north of Khasab, UAE",
+    "attack_type": "other",
+    "damage": "Damaged.",
+    "casualties": null,
+    "attribution_claimed": "Iran",
+    "independent_evidence": true,
+    "id": "INC-20261127-013",
+    "sources": [
+      {
+        "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx#9403542-2026-11-27",
+        "source": "IMO (confirmed incidents list)",
+        "source_type": "official",
+        "side": "neutral",
+        "kind": "official",
+        "published_at": "2026-12-02T00:16:48Z",
+        "title": "IMO confirmed incident: LEADER (IMO 9403542)"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU3BGdU5KMkwwNVNINnRuYnZBdWZpYUNjSHlXSGh2MWJWck1INVRtbXNyS2t5WXZPRGxlVEpGcnM5NUkyQnlmNEtLazBSM2dFcDROdVJ1RC1Bd1haYUlXbnphM2tzenhjNm1PQUNnRkNRYi1SNVBxX2RsNTJhY19vVUU4ejhtRlRlUkdpcmxvd1YtRXZ1dVBuaVBLWQ?oc=5",
+        "source": "EnergyNow.com",
+        "source_type": "news",
+        "side": "unknown",
+        "kind": "media",
+        "published_at": "2026-11-27T21:31:43Z",
+        "title": "Iran Declares Strait of Hormuz Closed as ‘Unauthorised’ Vessel Hit - EnergyNow.com"
+      }
+    ],
+    "first_seen": "2026-12-02T00:16:48Z",
+    "last_updated": "2026-12-02T00:16:48Z",
+    "verification_issue": null,
+    "verdict": null,
+    "published_in": [],
+    "status": "confirmed",
     "position_approx": true
   },
   {
@@ -2932,12 +3277,13 @@
       }
     ],
     "first_seen": "2026-11-29T12:29:14Z",
-    "last_updated": "2026-11-29T12:29:14Z",
+    "last_updated": "2026-12-02T00:16:48Z",
     "verification_issue": 511,
     "verdict": null,
     "published_in": [],
-    "status": "claimed",
-    "position_approx": true
+    "status": "merged",
+    "position_approx": true,
+    "merged_into": "INC-20261127-013"
   },
   {
     "region": "Strait of Hormuz",
