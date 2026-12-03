@@ -24014,6 +24014,73 @@
           ]
         }
       ]
+    },
+    "INC-20261202-001": {
+      "casualties": {
+        "status": "confirmed",
+        "deaths": 0,
+        "sources": [
+          {
+            "url": "https://www.ukmto.org/-/media/ukmto/products/20261202-ukmto_warning_229-26.pdf",
+            "source": "UKMTO warning 229-26, 2 December 2026: LNG tanker struck by an unknown projectile, crew reported safe"
+          },
+          {
+            "url": "https://www.reuters.com/world/middle-east/lng-tanker-hit-by-projectile-strait-hormuz-ukmto-says-2026-12-02/",
+            "source": "Reuters, 2 December 2026: India's shipping minister said all crew, including two Indian seafarers, were safe and accounted for"
+          }
+        ],
+        "nationalities": [
+          {
+            "nationality": "Indian",
+            "status": "confirmed",
+            "deaths": 0,
+            "sources": [
+              {
+                "url": "https://www.reuters.com/world/middle-east/lng-tanker-hit-by-projectile-strait-hormuz-ukmto-says-2026-12-02/",
+                "source": "Reuters, 2 December 2026: Sarbananda Sonowal said the Liberia-flagged MT GLASGOW carried two Indian seafarers and that all crew were safe"
+              }
+            ]
+          }
+        ]
+      },
+      "verification": {
+        "status": "verified",
+        "checked_at": "2026-12-03T02:05:36Z",
+        "vessel_name": "GLASGOW",
+        "date_utc": "2026-12-02",
+        "vessel_type": "LNG carrier",
+        "region": "Strait of Hormuz",
+        "location_text": "Strait of Hormuz, outbound, in the vicinity of Khasab, Oman",
+        "attack_type": "Projectile strike, weapon not identified",
+        "summary": "GLASGOW, a Liberia-flagged LNG carrier, was struck by an unidentified projectile while transiting the Strait of Hormuz outbound on 2 December 2026. UKMTO issued warning 229-26 the same day after a verified report of an LNG tanker struck by an unknown projectile, with the crew reported safe and damage assessment and environmental impact unknown. India's Minister of Ports, Shipping and Waterways, Sarbananda Sonowal, named the vessel as MT GLASGOW and said all crew, including the two Indian seafarers aboard, were safe and accounted for. No injury figure and no attribution have been published.",
+        "sources": [
+          {
+            "url": "https://www.ukmto.org/-/media/ukmto/products/20261202-ukmto_warning_229-26.pdf",
+            "source": "UKMTO warning 229-26, 2 December 2026"
+          },
+          {
+            "url": "https://www.reuters.com/world/middle-east/lng-tanker-hit-by-projectile-strait-hormuz-ukmto-says-2026-12-02/",
+            "source": "Reuters, 2 December 2026, quoting UKMTO and India's shipping minister"
+          }
+        ],
+        "date_note": "UKMTO warning 229-26 carries the incident date 2 December 2026 and no event time; the day is kept as the attack date and no time is invented."
+      },
+      "updates": [
+        {
+          "at": "2026-12-03T02:05:36Z",
+          "text": "First review of this row, checked against the UKMTO warning itself and Reuters. Identity rests on the Indian shipping minister's public statement naming the Liberia-flagged LNG tanker MT GLASGOW, which Reuters reports; UKMTO names no vessel but records an LNG tanker struck outbound by an unknown projectile with the crew safe. Deaths are recorded as zero, not unknown, because both the warning and the minister state the crew were safe and accounted for; no injury count has been published, so none is inferred. Damage and environmental impact were unknown to UKMTO at the time of the warning, and no group has claimed the strike. The duplicate row INC-20261202-002 repeats the same crew-safe statement without naming a vessel; it is left unreviewed and must not be counted as a second attack.",
+          "sources": [
+            {
+              "url": "https://www.ukmto.org/-/media/ukmto/products/20261202-ukmto_warning_229-26.pdf",
+              "source": "UKMTO warning 229-26, 2 December 2026"
+            },
+            {
+              "url": "https://www.reuters.com/world/middle-east/lng-tanker-hit-by-projectile-strait-hormuz-ukmto-says-2026-12-02/",
+              "source": "Reuters, 2 December 2026, quoting UKMTO and India's shipping minister"
+            }
+          ]
+        }
+      ]
     }
   },
   "audit": [
@@ -51448,6 +51515,80 @@
             {
               "url": "https://abcnews.com/International/wireStory/armed-men-hijack-uae-owned-cargo-ship-off-138500176",
               "source": "Associated Press via ABC News, 28 November 2026: Puntland maritime police named the vessel as the MV Marsa Virgo, Panama flagged, owned by the UAE based Marsa Ocean Shipping, with six armed men aboard"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "comment_id": 7365078469,
+      "comment_url": "https://github.com/iMariner/maritime-security-tracker/issues/38#issuecomment-7365078469",
+      "author": "iMariner",
+      "received_at": "2026-12-03T02:05:41Z",
+      "incident_id": "INC-20261202-001",
+      "before": {},
+      "change": {
+        "incident_id": "INC-20261202-001",
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-12-03T02:05:36Z",
+          "vessel_name": "GLASGOW",
+          "date_utc": "2026-12-02",
+          "vessel_type": "LNG carrier",
+          "region": "Strait of Hormuz",
+          "location_text": "Strait of Hormuz, outbound, in the vicinity of Khasab, Oman",
+          "attack_type": "Projectile strike, weapon not identified",
+          "summary": "GLASGOW, a Liberia-flagged LNG carrier, was struck by an unidentified projectile while transiting the Strait of Hormuz outbound on 2 December 2026. UKMTO issued warning 229-26 the same day after a verified report of an LNG tanker struck by an unknown projectile, with the crew reported safe and damage assessment and environmental impact unknown. India's Minister of Ports, Shipping and Waterways, Sarbananda Sonowal, named the vessel as MT GLASGOW and said all crew, including the two Indian seafarers aboard, were safe and accounted for. No injury figure and no attribution have been published.",
+          "sources": [
+            {
+              "url": "https://www.ukmto.org/-/media/ukmto/products/20261202-ukmto_warning_229-26.pdf",
+              "source": "UKMTO warning 229-26, 2 December 2026"
+            },
+            {
+              "url": "https://www.reuters.com/world/middle-east/lng-tanker-hit-by-projectile-strait-hormuz-ukmto-says-2026-12-02/",
+              "source": "Reuters, 2 December 2026, quoting UKMTO and India's shipping minister"
+            }
+          ],
+          "date_note": "UKMTO warning 229-26 carries the incident date 2 December 2026 and no event time; the day is kept as the attack date and no time is invented."
+        },
+        "casualties": {
+          "status": "confirmed",
+          "deaths": 0,
+          "sources": [
+            {
+              "url": "https://www.ukmto.org/-/media/ukmto/products/20261202-ukmto_warning_229-26.pdf",
+              "source": "UKMTO warning 229-26, 2 December 2026: LNG tanker struck by an unknown projectile, crew reported safe"
+            },
+            {
+              "url": "https://www.reuters.com/world/middle-east/lng-tanker-hit-by-projectile-strait-hormuz-ukmto-says-2026-12-02/",
+              "source": "Reuters, 2 December 2026: India's shipping minister said all crew, including two Indian seafarers, were safe and accounted for"
+            }
+          ],
+          "nationalities": [
+            {
+              "nationality": "Indian",
+              "status": "confirmed",
+              "deaths": 0,
+              "sources": [
+                {
+                  "url": "https://www.reuters.com/world/middle-east/lng-tanker-hit-by-projectile-strait-hormuz-ukmto-says-2026-12-02/",
+                  "source": "Reuters, 2 December 2026: Sarbananda Sonowal said the Liberia-flagged MT GLASGOW carried two Indian seafarers and that all crew were safe"
+                }
+              ]
+            }
+          ]
+        },
+        "update": {
+          "at": "2026-12-03T02:05:36Z",
+          "text": "First review of this row, checked against the UKMTO warning itself and Reuters. Identity rests on the Indian shipping minister's public statement naming the Liberia-flagged LNG tanker MT GLASGOW, which Reuters reports; UKMTO names no vessel but records an LNG tanker struck outbound by an unknown projectile with the crew safe. Deaths are recorded as zero, not unknown, because both the warning and the minister state the crew were safe and accounted for; no injury count has been published, so none is inferred. Damage and environmental impact were unknown to UKMTO at the time of the warning, and no group has claimed the strike. The duplicate row INC-20261202-002 repeats the same crew-safe statement without naming a vessel; it is left unreviewed and must not be counted as a second attack.",
+          "sources": [
+            {
+              "url": "https://www.ukmto.org/-/media/ukmto/products/20261202-ukmto_warning_229-26.pdf",
+              "source": "UKMTO warning 229-26, 2 December 2026"
+            },
+            {
+              "url": "https://www.reuters.com/world/middle-east/lng-tanker-hit-by-projectile-strait-hormuz-ukmto-says-2026-12-02/",
+              "source": "Reuters, 2 December 2026, quoting UKMTO and India's shipping minister"
             }
           ]
         }
