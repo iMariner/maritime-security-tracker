@@ -24108,6 +24108,33 @@
           ]
         }
       ]
+    },
+    "INC-20261120-007": {
+      "casualties": {
+        "status": "unknown",
+        "deaths": null,
+        "nationalities": []
+      },
+      "updates": [
+        {
+          "at": "2026-12-03T02:05:36Z",
+          "text": "Duplicate row, no separate attack. The damaged ship reported on 20 November as heading for Turkey for scrapping, with an Albanian national missing, is the Palau-flagged bulk carrier AROYAT (IMO 9151395), struck by drones off Novorossiysk on 27 September 2026 and already reviewed as HIST-BS-20260927-AROYAT, where one crew member is recorded missing. Albanian outlets named the missing second engineer as Albanian; Turkish maritime outlets, including the one this row follows, describe him as a Turkish seafarer. No authority has published a crew list, so the casualty line in this row is withdrawn and no nationality is asserted here or inferred from the crew split. Reports on 20 November said the ship had passed the Bosphorus towards Aliaga for dismantling and that a further search of the engine room and accommodation had found nothing; that is a follow-up on the 27 September attack, not a new incident, and the missing count stays with the reviewed historical record.",
+          "sources": [
+            {
+              "url": "https://voxnews.al/english/dy-muaj-nga-zhdukja-mister-fati-i-shqiptarit-erkan-nika-qe-ndodhej-ne-anijen-e-goditur-nga-nje-dron-ukrainas-i129063",
+              "source": "Vox News Albania, 20 November 2026: Aroyat through the Bosphorus towards Aliaga, engine room search found nothing, Albanian second engineer missing"
+            },
+            {
+              "url": "https://denizde.com.tr/en/haberler/aroyat-gemisine-karadeniz-de-saldiri-turk-muhendis-hala-kayi",
+              "source": "Denizde.com.tr, updated 30 November 2026: Palau-flagged Aroyat struck by three drones off Novorossiysk on 27 September 2026, 16 crew, Turkish second engineer missing"
+            },
+            {
+              "url": "https://www.denizhaber.net/novorossiyskde-turk-sahipli-gemi-vuruldu-muhendis-kayip-haber-126370.htm",
+              "source": "Deniz Haber, 29 September 2026: crew reportedly seven Egyptian, six Syrian and three Turkish; conflicting accounts of deaths; no official statement"
+            }
+          ]
+        }
+      ]
     }
   },
   "audit": [
@@ -51650,6 +51677,40 @@
             {
               "url": "https://internazionale.it/ultime-notizie-reuters/2026/11/18/lpg-tanker-that-sank-off-bulgaria-on-tuesday-was-hit-by-projectiles-official-says",
               "source": "Reuters, 18 November 2026: GAS HUSKY sank, all 19 crew rescued"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "comment_id": 7365118182,
+      "comment_url": "https://github.com/iMariner/maritime-security-tracker/issues/38#issuecomment-7365118182",
+      "author": "iMariner",
+      "received_at": "2026-12-03T02:07:50Z",
+      "incident_id": "INC-20261120-007",
+      "before": {},
+      "change": {
+        "incident_id": "INC-20261120-007",
+        "casualties": {
+          "status": "unknown",
+          "deaths": null,
+          "nationalities": []
+        },
+        "update": {
+          "at": "2026-12-03T02:05:36Z",
+          "text": "Duplicate row, no separate attack. The damaged ship reported on 20 November as heading for Turkey for scrapping, with an Albanian national missing, is the Palau-flagged bulk carrier AROYAT (IMO 9151395), struck by drones off Novorossiysk on 27 September 2026 and already reviewed as HIST-BS-20260927-AROYAT, where one crew member is recorded missing. Albanian outlets named the missing second engineer as Albanian; Turkish maritime outlets, including the one this row follows, describe him as a Turkish seafarer. No authority has published a crew list, so the casualty line in this row is withdrawn and no nationality is asserted here or inferred from the crew split. Reports on 20 November said the ship had passed the Bosphorus towards Aliaga for dismantling and that a further search of the engine room and accommodation had found nothing; that is a follow-up on the 27 September attack, not a new incident, and the missing count stays with the reviewed historical record.",
+          "sources": [
+            {
+              "url": "https://voxnews.al/english/dy-muaj-nga-zhdukja-mister-fati-i-shqiptarit-erkan-nika-qe-ndodhej-ne-anijen-e-goditur-nga-nje-dron-ukrainas-i129063",
+              "source": "Vox News Albania, 20 November 2026: Aroyat through the Bosphorus towards Aliaga, engine room search found nothing, Albanian second engineer missing"
+            },
+            {
+              "url": "https://denizde.com.tr/en/haberler/aroyat-gemisine-karadeniz-de-saldiri-turk-muhendis-hala-kayi",
+              "source": "Denizde.com.tr, updated 30 November 2026: Palau-flagged Aroyat struck by three drones off Novorossiysk on 27 September 2026, 16 crew, Turkish second engineer missing"
+            },
+            {
+              "url": "https://www.denizhaber.net/novorossiyskde-turk-sahipli-gemi-vuruldu-muhendis-kayip-haber-126370.htm",
+              "source": "Deniz Haber, 29 September 2026: crew reportedly seven Egyptian, six Syrian and three Turkish; conflicting accounts of deaths; no official statement"
             }
           ]
         }
