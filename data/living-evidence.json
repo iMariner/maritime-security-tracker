@@ -24081,6 +24081,33 @@
           ]
         }
       ]
+    },
+    "INC-20261124-011": {
+      "casualties": {
+        "status": "unknown",
+        "deaths": null,
+        "nationalities": []
+      },
+      "updates": [
+        {
+          "at": "2026-12-03T02:05:36Z",
+          "text": "Casualty line withdrawn: no Black Sea attack with eight Syrian sailors missing took place on or about 24 November 2026. The only report matching this row is Verify-Sy's account, published on 7 October 2026 and sourced to Bulgarian National Radio, of eight Syrian sailors missing from the cargo ship ALFA WATAN, attacked on the morning of 6 October 2026 and sunk in Bulgaria's exclusive economic zone, with the search halted at 17:00 without anyone found. That sinking is already reviewed as HIST-BS-20261006-ALFA-WATAN, with ten crew recorded missing, and as INC-20261006-001, where one death is recorded as a minimum; this row adds no separate event and no count is derived from it. The Black Sea sinkings around that date were BETUL 8 on 16 November, whose 12 crew were all rescued, and GAS HUSKY on 17 November, whose 19 crew were all rescued, neither with Syrian crew reported missing. The row is left unreviewed.",
+          "sources": [
+            {
+              "url": "https://www.verify-sy.com/ar/topic/regional-global/newsroom/syrian-sailors-alfa-watan",
+              "source": "Verify-Sy, 7 October 2026, citing Bulgarian National Radio: eight Syrian sailors missing from ALFA WATAN, sunk 6 October 2026"
+            },
+            {
+              "url": "https://kyivindependent.com/cargo-ship-sinks-in-bulgarias-black-sea-after-reported-drone-attack-all-12-crew-rescued",
+              "source": "The Kyiv Independent, 16 November 2026: BETUL 8 capsized, all 12 crew rescued"
+            },
+            {
+              "url": "https://internazionale.it/ultime-notizie-reuters/2026/11/18/lpg-tanker-that-sank-off-bulgaria-on-tuesday-was-hit-by-projectiles-official-says",
+              "source": "Reuters, 18 November 2026: GAS HUSKY sank, all 19 crew rescued"
+            }
+          ]
+        }
+      ]
     }
   },
   "audit": [
@@ -51589,6 +51616,40 @@
             {
               "url": "https://www.reuters.com/world/middle-east/lng-tanker-hit-by-projectile-strait-hormuz-ukmto-says-2026-12-02/",
               "source": "Reuters, 2 December 2026, quoting UKMTO and India's shipping minister"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "comment_id": 7365081410,
+      "comment_url": "https://github.com/iMariner/maritime-security-tracker/issues/38#issuecomment-7365081410",
+      "author": "iMariner",
+      "received_at": "2026-12-03T02:05:51Z",
+      "incident_id": "INC-20261124-011",
+      "before": {},
+      "change": {
+        "incident_id": "INC-20261124-011",
+        "casualties": {
+          "status": "unknown",
+          "deaths": null,
+          "nationalities": []
+        },
+        "update": {
+          "at": "2026-12-03T02:05:36Z",
+          "text": "Casualty line withdrawn: no Black Sea attack with eight Syrian sailors missing took place on or about 24 November 2026. The only report matching this row is Verify-Sy's account, published on 7 October 2026 and sourced to Bulgarian National Radio, of eight Syrian sailors missing from the cargo ship ALFA WATAN, attacked on the morning of 6 October 2026 and sunk in Bulgaria's exclusive economic zone, with the search halted at 17:00 without anyone found. That sinking is already reviewed as HIST-BS-20261006-ALFA-WATAN, with ten crew recorded missing, and as INC-20261006-001, where one death is recorded as a minimum; this row adds no separate event and no count is derived from it. The Black Sea sinkings around that date were BETUL 8 on 16 November, whose 12 crew were all rescued, and GAS HUSKY on 17 November, whose 19 crew were all rescued, neither with Syrian crew reported missing. The row is left unreviewed.",
+          "sources": [
+            {
+              "url": "https://www.verify-sy.com/ar/topic/regional-global/newsroom/syrian-sailors-alfa-watan",
+              "source": "Verify-Sy, 7 October 2026, citing Bulgarian National Radio: eight Syrian sailors missing from ALFA WATAN, sunk 6 October 2026"
+            },
+            {
+              "url": "https://kyivindependent.com/cargo-ship-sinks-in-bulgarias-black-sea-after-reported-drone-attack-all-12-crew-rescued",
+              "source": "The Kyiv Independent, 16 November 2026: BETUL 8 capsized, all 12 crew rescued"
+            },
+            {
+              "url": "https://internazionale.it/ultime-notizie-reuters/2026/11/18/lpg-tanker-that-sank-off-bulgaria-on-tuesday-was-hit-by-projectiles-official-says",
+              "source": "Reuters, 18 November 2026: GAS HUSKY sank, all 19 crew rescued"
             }
           ]
         }
